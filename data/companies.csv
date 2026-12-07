@@ -1,0 +1,854 @@
+name,slug,batch,industry,subindustry,website,pricing_url,status,model,entry_price_mo,currency,free_tier,trial,enterprise,plan_count
+/dev/fast,devfast,Winter 2026,B2B,B2B,https://dev.fast,,none,,,,,,,0
+10x Science,10x-science,Winter 2026,B2B,B2B,https://10xscience.com,,none,,,,,,,0
+21st,21st,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://21st.dev,https://21st.dev/pricing,public,hybrid,8,USD,true,false,false,6
+Aemon,aemon,Winter 2026,B2B,B2B,https://aemon.ai/,,none,,,,,,,0
+Agentic Fabriq,agentic-fabriq,Winter 2026,B2B,B2B -> Security,https://www.agenticfabriq.com,https://www.agenticfabriq.com/pricing,public,hybrid,50,USD,true,false,true,5
+Agentmart,agentmart,Winter 2026,Consumer,Consumer,https://agentmart.to,https://agentmart.to/pricing,public,unclear,,,true,false,false,4
+Alt-X,alt-x,Winter 2026,Fintech,Fintech,https://alt-x.co,,none,,,,,,,0
+Anchorhead,anchorhead,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://www.anchorhead.ai,,none,,,,,,,0
+ARC Prize Foundation,arc-prize-foundation,Winter 2026,Industrials,Industrials,https://arcprize.org/,,none,,,,,,,0
+Ashr,ashr,Winter 2026,B2B,B2B,https://ashr.io,,none,,,,,,,0
+Asimov,asimov,Winter 2026,Industrials,Industrials -> Manufacturing and Robotics,https://tryasimov.ai/,,none,,,,,,,0
+Aurorin CAD,aurorin-cad,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://aurorincad.com,,none,,,,,,,0
+AutoSitu,autositu,Winter 2026,B2B,B2B -> Legal,https://autositu.com/,,none,,,,,,,0
+Autumn,autumn-ai,Winter 2026,B2B,B2B -> Infrastructure,https://autumn.ai,https://www.autumn.ai/pricing,public,subscription,20,USD,false,false,true,6
+Avoice,avoice,Winter 2026,B2B,B2B,https://avoice.co/,https://www.avoice.co/pricing,public,hybrid,150,GBP,false,false,true,18
+AxionOrbital Space,axionorbital-space,Winter 2026,Industrials,Industrials -> Aviation and Space,https://axionorbital.space/,,none,,,,,,,0
+Axis,axis-2,Winter 2026,Fintech,Fintech,https://axisanalysis.com,,none,,,,,,,0
+Balance,getbalance,Winter 2026,B2B,B2B -> Finance and Accounting,https://getbalance.ai,,none,,,,,,,0
+BaseFrame,baseframe,Winter 2026,B2B,B2B,https://baseframe.co,,none,,,,,,,0
+Beacon Health,beacon-health,Winter 2026,Healthcare,Healthcare,https://www.beaconhealth.ai/,,none,,,,,,,0
+BeeSafe AI,beesafe-ai,Winter 2026,B2B,B2B -> Security,https://beesafe.ai/,,none,,,,,,,0
+Beyond Reach Labs,beyond-reach-labs,Winter 2026,Industrials,Industrials -> Aviation and Space,https://www.beyondreachlabs.com,,none,,,,,,,0
+Booko,booko,Winter 2026,B2B,B2B,https://booko.com,,none,,,,,,,0
+Brumby,brumby,Winter 2026,Industrials,Industrials -> Agriculture,https://brumby.com,,none,,,,,,,0
+Bubble Lab,bubble-lab,Winter 2026,B2B,B2B -> Operations,https://bubblelab.ai/,https://bubblelab.ai/pricing,public,hybrid,99,USD,false,true,false,8
+Burt,burt,Winter 2026,B2B,B2B -> Supply Chain and Logistics,https://www.burthq.com/,,none,,,,,,,0
+Button Computer,button-computer,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://buttoncomputer.com,,none,,,,,,,0
+Byteport,byteport,Winter 2026,B2B,B2B,https://byteport.com/,https://byteport.com/pricing,public,subscription,500,USD,false,false,true,2
+Cajal,cajal-technologies,Winter 2026,B2B,B2B,https://caj.al/,,none,,,,,,,0
+Canary,canary,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://www.runcanary.ai,,none,,,,,,,0
+Captain,captain,Winter 2026,B2B,B2B -> Infrastructure,https://captain.dev,https://www.captain.dev/pricing,public,usage-based,,,true,false,true,14
+Cardboard,cardboard,Winter 2026,B2B,B2B,https://cardboard.ai,https://www.cardboard.ai/pricing,public,subscription,8,USD,true,false,false,9
+Cardinal,trycardinal-ai,Winter 2026,B2B,B2B,https://trycardinal.com,,none,,,,,,,0
+Caretta,caretta,Winter 2026,B2B,B2B -> Sales,https://www.caretta.so,https://caretta.so/pricing,public,per seat,99,USD,true,false,true,3
+Carrot Labs,carrot-labs,Winter 2026,B2B,B2B,https://superpenguin.ai/,https://superpenguin.ai/pricing,public,subscription,30,USD,true,true,true,4
+CatchBack Cards,catchback-cards,Winter 2026,Consumer,Consumer -> Gaming,https://catchbackcards.com,,none,,,,,,,0
+CellType,celltype,Winter 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://www.celltype.com,,none,,,,,,,0
+Chamber,chamber,Winter 2026,B2B,B2B -> Infrastructure,https://www.usechamber.io,https://www.usechamber.io/pricing,contact,contact sales,,,false,false,true,1
+Chasi,chasi,Winter 2026,B2B,B2B,https://chasi.ai/,,none,,,,,,,0
+ClaimGlide,claimglide,Winter 2026,Healthcare,Healthcare -> Healthcare Services,https://claimglide.com/,,none,,,,,,,0
+CodeWisp,codewisp,Winter 2026,Consumer,Consumer -> Gaming,https://codewisp.ai/,https://codewisp.ai/pricing,public,subscription,19,USD,true,false,true,4
+Cofia,cofia,Winter 2026,B2B,B2B -> Productivity,https://cofia.ai,,none,,,,,,,0
+Compresr,compresr,Winter 2026,B2B,B2B -> Infrastructure,https://compresr.ai,https://compresr.ai/pricing,contact,contact sales,,,false,false,true,1
+Condor Energy,condor-energy,Winter 2026,Industrials,Industrials -> Energy,https://www.condor.energy,,none,,,,,,,0
+Confluence Labs,confluence-labs,Winter 2026,B2B,B2B,https://confluence.sh,,none,,,,,,,0
+Congruent,congruent,Winter 2026,Industrials,Industrials,https://congruent.io,,none,,,,,,,0
+Constellation Space,constellation-space,Winter 2026,B2B,B2B -> Analytics,https://constellation.space/,,none,,,,,,,0
+Copperlane,copperlane,Winter 2026,Fintech,Fintech -> Credit and Lending,https://www.copperlane.ai,,none,,,,,,,0
+Corelayer,corelayer,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://www.corelayer.com,,none,,,,,,,0
+Corvera,corvera,Winter 2026,B2B,B2B -> Sales,https://corvera.ai/,,none,,,,,,,0
+Crosslayer Labs,crosslayer-labs,Winter 2026,B2B,B2B -> Security,https://www.crosslayerlabs.com/,,none,,,,,,,0
+Cumulus Labs,cumulus-labs,Winter 2026,B2B,B2B -> Infrastructure,https://cumuluslabs.io,,none,,,,,,,0
+DAIVIN!,daivin,Winter 2026,Industrials,Industrials -> Defense,https://www.daivin.tech/,,none,,,,,,,0
+Didit,didit,Winter 2026,B2B,B2B -> Infrastructure,https://didit.me/,https://didit.me/pricing/,public,hybrid,99,USD,true,true,true,8
+Ditto Biosciences,ditto-biosciences,Winter 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://www.dittobio.com/,,none,,,,,,,0
+Docura Health,docura-health,Winter 2026,Healthcare,Healthcare,https://docurahealth.com,,none,,,,,,,0
+Doomersion,doomersion,Winter 2026,Consumer,Consumer,https://doomersion.com/,,none,,,,,,,0
+EigenPal,eigenpal,Winter 2026,B2B,B2B -> Operations,https://www.eigenpal.com/,,none,,,,,,,0
+Emdash,emdash,Winter 2026,B2B,B2B -> Productivity,https://emdash.com,,none,,,,,,,0
+End Close,end-close,Winter 2026,B2B,B2B -> Finance and Accounting,https://endclose.com,,none,,,,,,,0
+Envariant,envariant,Winter 2026,B2B,B2B,https://envariant.ai/,,none,,,,,,,0
+Eos AI,eos-ai,Winter 2026,Healthcare,Healthcare,https://www.helloeos.ai/,,none,,,,,,,0
+Fed10,fed10,Winter 2026,B2B,B2B -> Legal,https://www.fed10.ai,,none,,,,,,,0
+Fenrock AI,fenrock-ai,Winter 2026,Fintech,Fintech -> Banking and Exchange,https://fenrock.ai/,,none,,,,,,,0
+Fern,fern-bot,Winter 2026,B2B,B2B -> Infrastructure,https://fern.bot,,none,,,,,,,0
+Fixture,fixture,Winter 2026,B2B,B2B -> Sales,https://fixture.ai,,none,,,,,,,0
+Foreman,foreman,Winter 2026,Real Estate and Construction,Real Estate and Construction,https://foreman.co,https://foreman.co/pricing,public,hybrid,249,USD,false,true,true,3
+Fort,fort,Winter 2026,Consumer,Consumer -> Consumer Electronics,https://fort.cx,,none,,,,,,,0
+Forum,forum,Winter 2026,Fintech,Fintech,https://www.forum.market/,,none,,,,,,,0
+FullSeam,fullseam,Winter 2026,B2B,B2B -> Finance and Accounting,https://fullseam.com,,none,,,,,,,0
+General Astronautics,generalastro,Winter 2026,Industrials,Industrials -> Aviation and Space,https://generalastro.com/,,none,,,,,,,0
+General Legal,general-legal,Winter 2026,B2B,B2B -> Legal,https://general.legal,https://general.legal/pricing,public,subscription,,,false,false,false,15
+Grade,grade,Winter 2026,Fintech,Fintech,https://usegrade.com,https://usegrade.com/pricing,public,usage-based,,,true,false,true,5
+GRU Space,gru-space,Winter 2026,Industrials,Industrials -> Aviation and Space,https://gru.space,,none,,,,,,,0
+Haladir,haladir,Winter 2026,B2B,B2B -> Supply Chain and Logistics,https://www.haladir.com/,,none,,,,,,,0
+Hlabs,hlabs,Winter 2026,Industrials,Industrials,https://www.hlaboratories.com,,none,,,,,,,0
+Human Archive,human-archive,Winter 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.humanarchive.ai/,,none,,,,,,,0
+IncidentFox,brownie,Winter 2026,B2B,B2B -> Infrastructure,https://incidentfox.ai,,none,,,,,,,0
+Instinct,instinct-xyz,Winter 2026,Fintech,Fintech,https://instinct.xyz,,none,,,,,,,0
+InventoryQuant,inventoryquant,Winter 2026,B2B,B2B,https://www.inventoryquant.com,,none,,,,,,,0
+Janeen,janeen,Winter 2026,Healthcare,Healthcare,https://janeen.care,,none,,,,,,,0
+Jinba,jinba,Winter 2026,B2B,B2B,https://jinba.io,,none,,,,,,,0
+Khotan,khotan,Winter 2026,B2B,B2B -> Supply Chain and Logistics,https://www.khotan.com/,,none,,,,,,,0
+Kita,kita,Winter 2026,Fintech,Fintech,https://www.kita.ai/,,none,,,,,,,0
+Klaus AI,klaus-ai,Winter 2026,B2B,B2B -> Infrastructure,https://klausai.com,,none,,,,,,,0
+Kyten Technologies,kyten-technologies,Winter 2026,Industrials,Industrials -> Manufacturing and Robotics,https://kytentech.com,,none,,,,,,,0
+Lance,lance,Winter 2026,B2B,B2B,https://www.lance.live,,none,,,,,,,0
+Laurence,laurence,Winter 2026,B2B,B2B -> Analytics,https://laurence.com,https://www.laurence.com/pricing,public,subscription,99,USD,false,true,true,3
+LegalOS,legalos,Winter 2026,B2B,B2B -> Legal,https://www.legalos.ai,,none,,,,,,,0
+Lexius,lexius,Winter 2026,B2B,B2B -> Security,https://www.lexius.ai,,none,,,,,,,0
+Lucent,lucent,Winter 2026,B2B,B2B,https://lucenthq.com,,none,,,,,,,0
+Luel,luel,Winter 2026,B2B,B2B -> Infrastructure,https://luel.ai,,none,,,,,,,0
+Mango Medical,mango-medical-inc,Winter 2026,Healthcare,Healthcare -> Healthcare IT,https://mangomedical.io,,none,,,,,,,0
+Mantis,mantis,Winter 2026,B2B,B2B -> Infrastructure,https://mantisbiotech.com/,,none,,,,,,,0
+Martini,martini,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://martini.film,https://www.martini.film/pricing,public,hybrid,30,USD,true,false,true,6
+Maven,maven,Winter 2026,B2B,B2B -> Infrastructure,https://trymaven.com,,none,,,,,,,0
+Maywood,maywood,Winter 2026,Fintech,Fintech -> Banking and Exchange,https://maywoodai.com/,,none,,,,,,,0
+Mendelia,mendelia,Winter 2026,Healthcare,Healthcare,https://mendelia.com/,,none,,,,,,,0
+Mendral,mendral,Winter 2026,B2B,B2B,https://mendral.com/,https://mendral.com/pricing,contact,contact sales,,,false,false,true,1
+Menza,menza,Winter 2026,B2B,B2B -> Analytics,https://menza.ai/,,none,,,,,,,0
+Milliray,milliray,Winter 2026,Industrials,Industrials -> Drones,https://milliray.com/,,none,,,,,,,0
+Mirabelle,mirabelle,Winter 2026,Consumer,Consumer -> Consumer Electronics,https://meetmirabelle.com,,none,,,,,,,0
+MochaCare,mochacare,Winter 2026,B2B,B2B -> Operations,https://www.mochacare.com/,,none,,,,,,,0
+Moda,moda,Winter 2026,B2B,B2B -> Infrastructure,https://moda.dev,,none,,,,,,,0
+Moritz,moritz,Winter 2026,B2B,B2B -> Legal,http://moritzlegal.com/,https://www.moritzlegal.com/pricing,public,unclear,,,false,false,false,4
+MouseCat,mousecat,Winter 2026,B2B,B2B,https://www.mousecat.ai,,none,,,,,,,0
+Ndea,ndea-com,Winter 2026,Industrials,Industrials,https://ndea.com,,none,,,,,,,0
+o11,o11,Winter 2026,B2B,B2B,https://o11.ai,,none,,,,,,,0
+OctaPulse,octapulse,Winter 2026,Industrials,Industrials -> Climate,https://www.tryoctapulse.com/,,none,,,,,,,0
+One Robot,one-robot,Winter 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.onerobot.io/,,none,,,,,,,0
+Opalite Health,opalite-health,Winter 2026,Healthcare,Healthcare,http://opalitehealth.com/,https://opalitehealth.com/pricing,contact,contact sales,,,false,false,true,2
+OpenSpec,openspec,Winter 2026,B2B,B2B,http://openspec.dev,,none,,,,,,,0
+Origami Robotics,origami-robotics,Winter 2026,Industrials,Industrials,https://www.origami-robotics.com,,none,,,,,,,0
+Origin,origin-bio,Winter 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://origin.bio/,,none,,,,,,,0
+Orthogonal,orthogonal,Winter 2026,B2B,B2B -> Infrastructure,https://orthogonal.com,,none,,,,,,,0
+Ossus,ossus,Winter 2026,B2B,B2B -> Infrastructure,https://www.ossus.com,,none,,,,,,,0
+Overdrive Health,overdrive-health,Winter 2026,Healthcare,Healthcare -> Healthcare Services,https://overdrive.health,,none,,,,,,,0
+Overshoot,overshoot,Winter 2026,B2B,B2B,https://overshoot.ai,,none,,,,,,,0
+Oximy,oximy,Winter 2026,B2B,B2B -> Infrastructure,https://oximy.com,,none,,,,,,,0
+Oxus,oxus,Winter 2026,B2B,B2B,https://oxus-ai.com/,,none,,,,,,,0
+Palus Finance,palus-finance,Winter 2026,Fintech,Fintech,https://palus.finance,,none,,,,,,,0
+Panta,panta,Winter 2026,Fintech,Fintech -> Insurance,https://pantainsure.com,,none,,,,,,,0
+Parameter,parameter,Winter 2026,B2B,B2B -> Security,https://parameter.ai?utm_source=ycombinator&utm_medium=referral&utm_campaign=parameter-profile,,none,,,,,,,0
+Patientdesk.ai,patientdeskai,Winter 2026,Healthcare,Healthcare -> Healthcare IT,https://patientdesk.ai/,https://www.patientdesk.ai/pricing,public,unclear,,,,,,0
+Pax Historia,pax-historia,Winter 2026,Consumer,Consumer -> Gaming,https://www.paxhistoria.co,,none,,,,,,,0
+Payna,payna,Winter 2026,B2B,B2B,https://payna.com/,,none,,,,,,,0
+Perfectly,perfectly,Winter 2026,B2B,B2B -> Recruiting and Talent,https://www.perfectly.so/,,none,,,,,,,0
+Piris Labs,pirislabs,Winter 2026,B2B,B2B -> Infrastructure,https://pirislabs.io/,,none,,,,,,,0
+Pocket,pocket,Winter 2026,Consumer,Consumer,https://heypocket.com/now,,none,,,,,,,0
+Pollen,pollen,Winter 2026,B2B,B2B -> Operations,https://www.pollen.cx/,,none,,,,,,,0
+Polymath,polymath,Winter 2026,B2B,B2B,https://polymathlabs.ai/,,none,,,,,,,0
+Polymorph,polymorph,Winter 2026,B2B,B2B -> Security,https://usepolymorph.com/,,none,,,,,,,0
+Prana,prana-health,Winter 2026,Healthcare,Healthcare -> Consumer Health and Wellness,https://pranadoc.com,,none,,,,,,,0
+Proximitty,proximitty,Winter 2026,Fintech,Fintech -> Credit and Lending,https://proximitty.ai,,none,,,,,,,0
+Q2Q,q2q,Winter 2026,B2B,B2B -> Finance and Accounting,https://www.tryq2q.com/,,none,,,,,,,0
+Quotient Labs,quotient-labs,Winter 2026,B2B,B2B -> Productivity,https://quotientlabs.com,,none,,,,,,,0
+RamAIn,ramain,Winter 2026,B2B,B2B,https://ramain.ai,https://ramain.ai/pricing,public,hybrid,1500,USD,false,false,true,6
+Reframe,usereframe,Winter 2026,B2B,"B2B -> Engineering, Product and Design",http://usereframe.ai,,none,,,,,,,0
+Remix,remix-3,Winter 2026,Consumer,Consumer,https://remix.re,,none,,,,,,,0
+Remy AI,remy-ai,Winter 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.tryremy.ai/,,none,,,,,,,0
+Ressl AI,ressl-ai,Winter 2026,B2B,B2B,https://ressl.ai,,none,,,,,,,0
+REV1,rev1,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://rev1.so,,none,,,,,,,0
+Revion,revion,Winter 2026,B2B,B2B,https://revion.inc,,none,,,,,,,0
+Rhizome AI,rhizome-ai,Winter 2026,B2B,B2B,https://rhizomeai.com/,https://rhizomeai.com/pricing,public,subscription,400,USD,true,false,true,5
+Robby,robby,Winter 2026,B2B,B2B -> Productivity,https://tryrobby.com,,none,,,,,,,0
+RoboDock,robodock,Winter 2026,Industrials,Industrials -> Energy,https://www.robodock.tech/,,none,,,,,,,0
+Rubric AI,rubric-ai,Winter 2026,B2B,B2B,,,none,,,,,,,0
+RunAnywhere,runanywhere,Winter 2026,B2B,B2B -> Infrastructure,https://www.runanywhere.ai/,,none,,,,,,,0
+Salus,salus,Winter 2026,B2B,B2B -> Infrastructure,https://www.usesalus.ai/,https://usesalus.ai/pricing,public,subscription,500,USD,false,false,true,3
+Samora AI,samora-ai,Winter 2026,B2B,B2B,https://samora.ai/,https://samora.ai/pricing,contact,contact sales,,,,,,0
+Scheduling Wizard,scheduling-wizard,Winter 2026,Healthcare,Healthcare -> Healthcare IT,https://www.schedulingwiz.com,,none,,,,,,,0
+Seeing Systems,seeing-systems,Winter 2026,Industrials,Industrials -> Defense,https://www.seeing-systems.com,,none,,,,,,,0
+Sentrial,sentrial,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://sentrial.com/,,none,,,,,,,0
+Sequence Markets,sequence-markets,Winter 2026,Fintech,Fintech,https://sequencemkts.com/,,none,,,,,,,0
+Servo7,servo7,Winter 2026,Industrials,Industrials -> Manufacturing and Robotics,https://servo7.com,,none,,,,,,,0
+Shofo,shofo,Winter 2026,B2B,B2B -> Infrastructure,https://shofo.ai/,,none,,,,,,,0
+shortkit,shortkit,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://www.shortkit.dev,https://www.shortkit.dev/pricing,contact,contact sales,,,false,false,true,2
+SideKit,sidekit,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://appsidekit.com,,none,,,,,,,0
+Signals,signals,Winter 2026,B2B,B2B,https://www.returnsignals.com,,none,,,,,,,0
+Sila,sila,Winter 2026,B2B,B2B -> Productivity,https://silahq.com,https://silahq.com/pricing,public,per seat,40,USD,true,false,true,4
+Sitefire,sitefire,Winter 2026,B2B,B2B -> Marketing,https://sitefire.ai,https://sitefire.ai/pricing,public,subscription,249,USD,false,true,true,3
+Skillsync,skillsync,Winter 2026,Consumer,Consumer -> Content,https://skillsync.com,https://skillsync.com/pricing,public,usage-based,,,true,false,true,3
+Sparkles,sparkles,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://sparkles.dev,https://sparkles.dev/pricing,public,subscription,50,USD,true,false,true,3
+Sponge,sponge,Winter 2026,B2B,B2B,https://paysponge.com/,,none,,,,,,,0
+SpotPay,spotpay,Winter 2026,Fintech,Fintech -> Consumer Finance,https://www.spotpay.ai/,,none,,,,,,,0
+Squid,squid,Winter 2026,Industrials,Industrials -> Energy,https://squid.energy,,none,,,,,,,0
+Standard Physics,standard-physics,Winter 2026,Industrials,Industrials,https://standardphysics.com/,,none,,,,,,,0
+Stilta,stilta,Winter 2026,B2B,B2B,https://stilta.com,,none,,,,,,,0
+Strand AI,strand-ai,Winter 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://strandai.com,,none,,,,,,,0
+Synthetic Sciences,synthetic-sciences,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://syntheticsciences.ai/,,none,,,,,,,0
+Talking Computers,talking-computers,Winter 2026,B2B,B2B,https://talkingcomputers.ai,,none,,,,,,,0
+TensorTest,tensortest,Winter 2026,B2B,B2B,https://tensortest.com,,none,,,,,,,0
+Tepali,tepali,Winter 2026,B2B,B2B,https://tepali.com,https://www.tepali.com/pricing,contact,contact sales,,,false,false,true,1
+Terminal Use,terminal-use,Winter 2026,B2B,B2B -> Operations,https://www.terminaluse.com/,,none,,,,,,,0
+Terranox AI,terranox-ai,Winter 2026,Industrials,Industrials -> Energy,https://terranox.ai,,none,,,,,,,0
+The Token Company,the-token-company,Winter 2026,B2B,B2B,https://thetokencompany.com,,none,,,,,,,0
+Traverse,traverse,Winter 2026,B2B,B2B,https://www.traverse.so,,none,,,,,,,0
+Travo,travo,Winter 2026,Real Estate and Construction,Real Estate and Construction,https://www.travoai.com/,,none,,,,,,,0
+Turnstone,turnstone,Winter 2026,B2B,B2B,https://myturnstone.ai,,none,,,,,,,0
+Unifold,unifold,Winter 2026,Fintech,Fintech -> Payments,https://unifold.io,,none,,,,,,,0
+Unisson,unisson,Winter 2026,B2B,B2B -> Productivity,https://www.unisson.ai,,none,,,,,,,0
+Valence,valence,Winter 2026,Fintech,Fintech -> Consumer Finance,https://valence.trade,,none,,,,,,,0
+Valgo,valgo,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://valgo.ai,,none,,,,,,,0
+Vector Legal,vector-legal,Winter 2026,B2B,B2B -> Legal,https://vectorlegal.com,,none,,,,,,,0
+Vela,vela,Winter 2026,B2B,B2B,https://tryvela.ai,,none,,,,,,,0
+Velum Labs,velum-labs,Winter 2026,B2B,B2B,https://www.velum-labs.com/,,none,,,,,,,0
+Ventura,ventura,Winter 2026,Industrials,Industrials,https://www.ventura.ai,,none,,,,,,,0
+Verdex,verdex,Winter 2026,Fintech,Fintech -> Insurance,https://www.verdexai.com/,,none,,,,,,,0
+Visibl Semiconductors,visibl-semiconductors,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://visiblsemi.com,,none,,,,,,,0
+Voltair,voltair,Winter 2026,Industrials,Industrials -> Drones,https://voltairlabs.com/,,none,,,,,,,0
+Voxel Energy,voxel-energy,Winter 2026,Industrials,Industrials -> Energy,https://voxelenergy.com/,,none,,,,,,,0
+VOYGR,voygr,Winter 2026,B2B,B2B,https://voygr.tech,,none,,,,,,,0
+Wayco,wayco,Winter 2026,B2B,B2B -> Infrastructure,https://wayco.ai,,none,,,,,,,0
+Wideframe,wideframe,Winter 2026,B2B,B2B,https://wideframe.com,https://try.wideframe.com/pricing/,public,subscription,100,USD,false,false,true,3
+Zatanna,zatanna,Winter 2026,B2B,"B2B -> Engineering, Product and Design",https://www.zatanna.ai/,,none,,,,,,,0
+ZeroSettle,zerosettle,Winter 2026,B2B,B2B -> Infrastructure,https://zerosettle.io,,none,,,,,,,0
+Zymbly,zymbly,Winter 2026,B2B,B2B,https://www.zymbly.com,,none,,,,,,,0
+9 Mothers,9-mothers-corporation,Spring 2026,Industrials,Industrials -> Defense,https://9mothers.com,,none,,,,,,,0
+AbInitio Bio,abinitio-bio,Spring 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://www.abinitio-bio.com,,none,,,,,,,0
+Adialante,adialante,Spring 2026,Healthcare,Healthcare -> Diagnostics,http://www.adialante.com,,none,,,,,,,0
+Advanced Metal Research,advanced-metal-research,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://advancedmetalresearch.com/,,none,,,,,,,0
+Aernata,aernata,Spring 2026,Industrials,Industrials -> Energy,https://aernata.com,,none,,,,,,,0
+AgentPhone,agentphone,Spring 2026,B2B,B2B -> Infrastructure,https://agentphone.ai/,https://agentphone.ai/pricing,public,usage-based,,,false,false,true,28
+AGI Deployment Company,agi-deployment-company,Spring 2026,B2B,B2B -> Operations,https://agideploy.co,,none,,,,,,,0
+AICE,aice,Spring 2026,Industrials,Industrials -> Defense,https://aicepower.com,,none,,,,,,,0
+Akkari,akkari,Spring 2026,B2B,B2B,https://akkari.io/,,none,,,,,,,0
+Alchemize,alchemize,Spring 2026,B2B,B2B -> Supply Chain and Logistics,https://tryalchemize.com,,none,,,,,,,0
+Allowance,allowance,Spring 2026,Fintech,Fintech -> Payments,https://useallowance.com/,,none,,,,,,,0
+Amboras,amboras,Spring 2026,B2B,B2B,https://amboras.com,https://www.amboras.com/pricing,public,subscription,49,USD,true,true,false,5
+Andco,andco,Spring 2026,B2B,B2B -> Legal,http://www.useandco.com,,none,,,,,,,0
+ANORIA,anoria,Spring 2026,Consumer,Consumer -> Consumer Electronics,https://www.anoria.com,,none,,,,,,,0
+Antinuous,antinuous,Spring 2026,B2B,B2B,https://www.antinuous.com/,https://antinuous.com/pricing,public,subscription,20,USD,true,true,false,4
+"Apollo Atomics, Inc.",apollo-atomics-inc,Spring 2026,Industrials,Industrials -> Energy,https://apolloatomics.com/,,none,,,,,,,0
+AquaShield,aquashield,Spring 2026,Real Estate and Construction,Real Estate and Construction,https://aquashieldai.com,,none,,,,,,,0
+Arctic Health,arctic-health,Spring 2026,Healthcare,Healthcare -> Healthcare Services,https://arctic.health,,none,,,,,,,0
+Arden,arden,Spring 2026,B2B,B2B -> Supply Chain and Logistics,https://ardentech.ai/,,none,,,,,,,0
+Ardent,ardent,Spring 2026,B2B,B2B -> Infrastructure,https://tryardent.com,https://www.tryardent.com/pricing,public,hybrid,250,USD,true,false,true,5
+Arga Labs,arga-labs,Spring 2026,B2B,B2B,https://www.argalabs.com/,https://www.argalabs.com/pricing,public,subscription,1250,USD,true,false,true,4
+Arlo Industries,arlo-industries,Spring 2026,Industrials,Industrials -> Defense,https://arlo1.com/,,none,,,,,,,0
+Armature,armature,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://armature.tech,https://armature.tech/pricing,public,hybrid,5000,USD,true,false,true,4
+Arzana,arzana,Spring 2026,B2B,B2B -> Operations,https://www.arzana.com/,,none,,,,,,,0
+Asendia AI,asendia-ai,Spring 2026,B2B,B2B,https://asendia.ai/,,none,,,,,,,0
+Aseon Labs,aseon-labs,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.aseonlabs.com/,,none,,,,,,,0
+Aster,asterlab,Spring 2026,B2B,B2B -> Productivity,https://www.asterlab.ai/,https://www.asterlab.ai/pricing,public,subscription,20,USD,true,false,true,4
+Astraea,astraea,Spring 2026,B2B,B2B,https://tryastraea.com,,none,,,,,,,0
+Atrisa,atrisa,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://atrisa.ai,,none,,,,,,,0
+Autostep,autostep,Spring 2026,B2B,B2B -> Operations,https://autostep.ai/,,none,,,,,,,0
+Auxos,auxos,Spring 2026,B2B,B2B,https://www.useauxos.com,,none,,,,,,,0
+Avea Robotics,avea-robotics,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.avearobotics.com,https://www.avearobotics.com/pricing,public,hybrid,200,USD,true,false,true,4
+BayMachines,baymachines,Spring 2026,Industrials,Industrials -> Defense,https://baymachines.com,,none,,,,,,,0
+BioStack Platforms,biostack-platforms,Spring 2026,Healthcare,Healthcare,https://www.getbiostack.com/,,none,,,,,,,0
+Callab AI,callab-ai,Spring 2026,B2B,B2B -> Operations,https://callab.ai,,none,,,,,,,0
+CharacterQuilt,characterquilt,Spring 2026,B2B,B2B -> Marketing,https://characterquilt.com,https://www.characterquilt.com/pricing,contact,contact sales,,,false,false,true,3
+Chert,chert,Spring 2026,B2B,B2B,https://www.trychert.com/,https://chert.dev/pricing,public,subscription,25,USD,true,true,false,3
+Chronicle Labs,chronicle-labs,Spring 2026,B2B,B2B,https://chronicle-labs.com,,none,,,,,,,0
+Cignara,cignara,Spring 2026,B2B,B2B,https://cignara.com/,,none,,,,,,,0
+Clara,clara-2,Spring 2026,Healthcare,Healthcare -> Consumer Health and Wellness,http://askclara.com,https://askclara.com/pricing,public,subscription,25,USD,false,false,false,3
+Cohesion,cohesion,Spring 2026,B2B,B2B -> Finance and Accounting,https://cohesionplatform.com/,,none,,,,,,,0
+Complir,complir,Spring 2026,B2B,B2B -> Retail,https://complir.io/,,none,,,,,,,0
+Current,current,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://joincurrent.io,https://joincurrent.io/pricing,public,hybrid,20,USD,true,false,false,3
+Dayjob,dayjob,Spring 2026,B2B,B2B -> Supply Chain and Logistics,https://www.getdayjob.ai,,none,,,,,,,0
+decuff,decuff,Spring 2026,Consumer,Consumer -> Consumer Electronics,https://decuff.ai,,none,,,,,,,0
+Deep Interactions,deep-interactions,Spring 2026,B2B,B2B,https://deepinteractions.ai/,,none,,,,,,,0
+Discovered Materials,discovered-materials,Spring 2026,Industrials,Industrials,https://discoveredmaterials.com,,none,,,,,,,0
+Dispatch,dispatch,Spring 2026,Industrials,Industrials -> Aviation and Space,https://dispatch.space/,,none,,,,,,,0
+Drafted,drafted,Spring 2026,Consumer,Consumer,https://www.drafted.ai/,https://www.drafted.ai/pricing,public,subscription,9.99,USD,true,false,false,4
+Dreach,dreach,Spring 2026,B2B,B2B -> Sales,https://dreach.ai,https://dreach.ai/pricing,contact,contact sales,,,false,false,true,1
+e2e,e2e,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://e2e.com,,none,,,,,,,0
+Eden Robotics,eden-robotics,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.edenrobotics.ai,,none,,,,,,,0
+Eightsend (formerly CentralComs),eightsend,Spring 2026,B2B,B2B -> Marketing,https://eightsend.com/,https://eightsend.com/eightsend/pricing,public,hybrid,20,USD,false,true,false,5
+elbic (formerly KugelAudio),elbic,Spring 2026,B2B,B2B -> Infrastructure,https://elbic.com/,https://elbic.com/pricing/,public,hybrid,20,EUR,true,false,true,11
+Elyra,elyra,Spring 2026,B2B,B2B,https://www.elyrasystems.com/,,none,,,,,,,0
+Enjamb Labs,enjamb-labs,Spring 2026,B2B,B2B,https://www.enjamb.ai,,none,,,,,,,0
+Expanse,expanse,Spring 2026,B2B,B2B -> Infrastructure,https://expanse.sh,,none,,,,,,,0
+FinalDose,finaldose,Spring 2026,Healthcare,Healthcare -> Therapeutics,https://finaldose.ai/,,none,,,,,,,0
+flowscope,flowscope,Spring 2026,B2B,B2B,https://flowscope.com,,none,,,,,,,0
+FluxCap,fluxcap,Spring 2026,B2B,B2B -> Legal,https://www.fluxcap.com/,,none,,,,,,,0
+Foaster,foaster,Spring 2026,B2B,B2B,https://foaster.ai,,none,,,,,,,0
+Foresight,foresight,Spring 2026,B2B,B2B -> Analytics,https://foresight.tt/,https://foresight.tt/pricing,contact,contact sales,,,,,,0
+Framewise Health,framewise-health,Spring 2026,Healthcare,Healthcare,https://framewisehealth.com,,none,,,,,,,0
+Fuchsia,fuchsia,Spring 2026,B2B,B2B,https://getfuchsia.ai/,,none,,,,,,,0
+GBrain,gbrain,Spring 2026,B2B,B2B -> Productivity,https://gbrain.io,https://gbrain.io/pricing,public,subscription,49,USD,false,false,true,3
+General Aviation Company,general-aviation-company,Spring 2026,Industrials,Industrials -> Aviation and Space,https://generalaviation.com,,none,,,,,,,0
+General Instinct,general-instinct,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://general-instinct.com/,,none,,,,,,,0
+Gojiberry AI,gojiberry-ai,Spring 2026,B2B,B2B -> Sales,https://www.gojiberry.ai,,none,,,,,,,0
+GovGuard,govguard,Spring 2026,Government,Government,https://govguard.com,,none,,,,,,,0
+Gravy,gravy,Spring 2026,Fintech,Fintech -> Consumer Finance,https://gravy.finance,,none,,,,,,,0
+Harbor,runharbor,Spring 2026,Healthcare,Healthcare,https://runharbor.com/,https://runharbor.com/pricing,public,subscription,2000,USD,true,false,true,3
+Hedge,hedge,Spring 2026,Fintech,Fintech -> Insurance,https://www.hedgespecialty.com/,,none,,,,,,,0
+Hessian,hessian,Spring 2026,B2B,B2B,https://hessian.sh,https://hessian.sh/pricing,contact,contact sales,,,,,,0
+"HEVN, inc",hevn-inc,Spring 2026,Fintech,Fintech,https://gethevn.com,https://gethevn.com/pricing,public,subscription,25,USD,false,false,true,3
+Hexa,hexa,Spring 2026,B2B,B2B -> Supply Chain and Logistics,https://www.hexaagents.com,,none,,,,,,,0
+HeyClicky,heyclicky,Spring 2026,Consumer,Consumer,https://heyclicky.com/,,none,,,,,,,0
+Hub Labs,hub-labs,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://hub.xyz,,none,,,,,,,0
+Humwork,humwork,Spring 2026,B2B,B2B,https://humwork.ai,,none,,,,,,,0
+Huscarl,huscarl,Spring 2026,Fintech,Fintech -> Insurance,https://www.huscarl.io/,,none,,,,,,,0
+Hyper,hyper-4,Spring 2026,B2B,B2B -> Productivity,https://heyhyper.ai,https://heyhyper.ai/pricing,public,subscription,25,USD,true,false,true,5
+Imperfect,imperfect,Spring 2026,Consumer,Consumer,https://imperfect.co,,none,,,,,,,0
+Infera,infera,Spring 2026,Healthcare,Healthcare -> Industrial Bio,https://www.infera.bio,,none,,,,,,,0
+InLoop Robotics,inloop-robotics,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://inloop-robotics.com/,,none,,,,,,,0
+InstaAgent,instaagent,Spring 2026,B2B,B2B -> Marketing,https://instaagent.com,,none,,,,,,,0
+InstaBox,instabox,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://instabox.sh/,https://instabox.sh/pricing,public,hybrid,20,USD,true,false,true,16
+Intelligence Factory,intelligence-factory,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://intelligence-factory.com,,none,,,,,,,0
+Interfaze,interfaze,Spring 2026,B2B,B2B -> Infrastructure,https://interfaze.ai,https://interfaze.ai/pricing,public,usage-based,,,false,false,true,5
+Inth,inth,Spring 2026,B2B,B2B -> Infrastructure,https://inth.com,https://inth.com/pricing,public,hybrid,36,USD,true,false,true,9
+jo,jo,Spring 2026,Consumer,Consumer,https://askjo.ai,,none,,,,,,,0
+Juno,juno-chat,Spring 2026,Healthcare,Healthcare -> Consumer Health and Wellness,https://junocompanion.com/,,none,,,,,,,0
+KelAI,kelai,Spring 2026,Fintech,Fintech -> Asset Management,https://kelai.ai,,none,,,,,,,0
+Keyframe Labs,keyframe-labs,Spring 2026,B2B,B2B,https://keyframelabs.com,https://keyframelabs.com/pricing,public,hybrid,50,USD,true,false,true,6
+Kimpton,kimpton,Spring 2026,Fintech,Fintech -> Asset Management,https://kimpton.ai,,none,,,,,,,0
+Kinect,kinect,Spring 2026,B2B,B2B,https://www.trykinect.ai/,,none,,,,,,,0
+Kinro,kinro,Spring 2026,Fintech,Fintech -> Insurance,https://www.kinro.com/,,none,,,,,,,0
+Klaimee,klaimee,Spring 2026,Fintech,Fintech -> Insurance,https://www.klaimee.ai,,none,,,,,,,0
+Klarify,klarify,Spring 2026,Healthcare,Healthcare -> Healthcare IT,https://www.klarify.ca/,,none,,,,,,,0
+Korso,korso,Spring 2026,B2B,B2B -> Infrastructure,https://korsoai.com/,,none,,,,,,,0
+Kuli,kuli,Spring 2026,B2B,B2B -> Marketing,https://kuli.one,,none,,,,,,,0
+Lab0,lab0,Spring 2026,B2B,B2B,https://lab0.ai,,none,,,,,,,0
+Lamina Labs,lamina-labs,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://laminalabs.ai,,none,,,,,,,0
+Lattice Health,lattice-health,Spring 2026,Healthcare,Healthcare,https://www.latticehealthai.com/,,none,,,,,,,0
+LightSprint,lightsprint,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://lightsprint.ai,https://lightsprint.ai/pricing,public,per seat,40,USD,true,false,true,3
+Limrun,limrun,Spring 2026,B2B,B2B -> Infrastructure,https://lim.run,https://limrun.com/pricing,public,hybrid,16,USD,true,false,true,36
+Linzumi,linzumi,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://linzumi.com,,none,,,,,,,0
+Lumius,lumius,Spring 2026,Healthcare,Healthcare -> Medical Devices,https://www.lumius-imaging.com,,none,,,,,,,0
+Madrone,madrone,Spring 2026,Industrials,Industrials -> Energy,https://madrone.cool/,,none,,,,,,,0
+Manicule,manicule,Spring 2026,B2B,B2B -> Marketing,https://manicule.com,https://manicule.com/pricing,public,subscription,79,USD,true,false,true,6
+Maquoketa Research,maquoketa-research,Spring 2026,B2B,B2B,https://www.maquoketa.net,,none,,,,,,,0
+Masterpiece,masterpiece,Spring 2026,Fintech,Fintech -> Credit and Lending,https://masterpiecelabs.xyz/,,none,,,,,,,0
+Memoir,memoir,Spring 2026,B2B,B2B,https://www.memoirmeet.com/,,none,,,,,,,0
+Memory Store,memory-store,Spring 2026,B2B,B2B -> Infrastructure,https://memory.store,,none,,,,,,,0
+Minicor,minicor,Spring 2026,B2B,B2B -> Infrastructure,https://minicor.com,,none,,,,,,,0
+Miso Labs,miso-labs,Spring 2026,B2B,B2B -> Infrastructure,https://misolabs.ai,https://www.misolabs.ai/pricing,public,hybrid,20,USD,false,false,true,6
+Mochatrade,mochatrade,Spring 2026,Fintech,Fintech -> Consumer Finance,https://www.mochatrade.com,,none,,,,,,,0
+Modern,modern,Spring 2026,B2B,B2B -> Operations,https://getmodern.ai,,none,,,,,,,0
+Multiplier,multiplier,Spring 2026,B2B,B2B,https://multiplier.ai,,none,,,,,,,0
+Netter,netter,Spring 2026,B2B,B2B -> Analytics,https://netter.ai,,none,,,,,,,0
+Nine Fives,nine-fives,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://ninefives.com/,,none,,,,,,,0
+Oddpool,oddpool,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://www.oddpool.com,https://www.oddpool.com/pricing,public,subscription,30,USD,true,false,true,4
+Ontora,ontora,Spring 2026,B2B,B2B -> Operations,https://ontora.com,,none,,,,,,,0
+OpenWork,openwork,Spring 2026,B2B,B2B -> Productivity,https://openworklabs.com,https://openworklabs.com/pricing,public,per seat,10,USD,true,false,true,5
+Ornadyne,ornadyne,Spring 2026,Industrials,Industrials -> Drones,https://ornadyne.com/,,none,,,,,,,0
+Pairio,pairio,Spring 2026,B2B,B2B,https://pairio.com,,none,,,,,,,0
+Panacea,panacea,Spring 2026,Healthcare,Healthcare -> Healthcare Services,https://withpanacea.com,,none,,,,,,,0
+Paper Star,paper-star,Spring 2026,B2B,B2B,https://echoecho.ai/,,none,,,,,,,0
+Paradev (formerly Superset),paradev,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://paradev.com/,https://paradev.com/pricing,public,hybrid,20,USD,true,false,true,6
+Parrot,useparrot,Spring 2026,B2B,B2B,https://www.useparrot.com/,,none,,,,,,,0
+Pavoot,pavoot,Spring 2026,B2B,B2B -> Marketing,https://pavoot.com,https://pavoot.com/pricing,public,subscription,49,USD,false,false,true,6
+"PerfectBit, Inc.",perfectbit-inc,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://perfectbit.ai,,none,,,,,,,0
+PLAN0 AI,plan0-ai,Spring 2026,Real Estate and Construction,Real Estate and Construction,https://plan0.ai/,,none,,,,,,,0
+Plena Health,plena-health,Spring 2026,Healthcare,Healthcare -> Healthcare Services,https://www.plena.health/,,none,,,,,,,0
+Ploy,ploy,Spring 2026,B2B,B2B,https://ploy.ai,https://ploy.ai/pricing,public,subscription,50,USD,true,false,true,4
+primitive,primitive,Spring 2026,B2B,B2B -> Infrastructure,https://primitive.dev,https://www.primitive.dev/pricing.md,public,hybrid,13,USD,true,false,false,14
+Prism,tryprism,Spring 2026,B2B,B2B -> Recruiting and Talent,https://tryprism.com/,https://tryprism.com/pricing,public,subscription,500,US$,false,false,false,2
+Probe,probe,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://useprobe.ai/,https://www.useprobe.ai/pricing,public,hybrid,249,USD,true,false,true,5
+ProjectX,projectx,Spring 2026,B2B,B2B -> Infrastructure,https://www.projectx.cloud/,,none,,,,,,,0
+Prototyping.io,prototypingio,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.prototyping.io,,none,,,,,,,0
+PumpGTM,pumpgtm,Spring 2026,B2B,B2B -> Marketing,https://pumpgtm.com/,https://pumpgtm.com/pricing,public,subscription,75,USD,false,true,true,5
+Rainbrand,rainbrand,Spring 2026,B2B,B2B,https://rainbrand.com,https://www.rainbrand.com/pricing,public,hybrid,20,USD,false,false,true,8
+RASPIRE,raspire,Spring 2026,B2B,B2B -> Security,https://raspire.com/,,none,,,,,,,0
+ReasonBlocks,reasonblocks,Spring 2026,B2B,B2B,https://reasonblocks.com/,,none,,,,,,,0
+Regbase,regbase,Spring 2026,B2B,B2B -> Legal,https://regbase.com,,none,,,,,,,0
+RentAHuman,rentahuman,Spring 2026,Consumer,Consumer -> Job and Career Services,https://rentahuman.ai,,none,,,,,,,0
+Replicas,replicas,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://replicas.dev,https://replicas.dev/pricing,public,hybrid,50,USD,true,true,true,10
+Result,result,Spring 2026,Consumer,Consumer,https://result.dev/,,none,,,,,,,0
+Revnu,revnu,Spring 2026,B2B,B2B -> Marketing,https://revnu.com,https://revnu.com/pricing,public,subscription,99,USD,false,true,true,2
+River Markets,river-markets,Spring 2026,Fintech,Fintech,https://www.rivermarkets.com,,none,,,,,,,0
+Rudus,rudus,Spring 2026,Real Estate and Construction,Real Estate and Construction -> Construction,http://rudus.ai/,,none,,,,,,,0
+Runtime,runtime,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://www.runtm.com/,,none,,,,,,,0
+Saffron,saffron,Spring 2026,B2B,B2B -> Recruiting and Talent,https://www.trysaffron.ai/,,none,,,,,,,0
+Saudara AI,saudara-ai,Spring 2026,B2B,B2B,https://saudara.ai,,none,,,,,,,0
+Savant,savant,Spring 2026,B2B,B2B -> Productivity,https://heysavant.com/,,none,,,,,,,0
+Sazabi,sazabi,Spring 2026,B2B,B2B -> Infrastructure,https://www.sazabi.com/,https://www.sazabi.com/pricing,public,hybrid,50,USD,false,false,true,9
+Scope,scope,Spring 2026,B2B,B2B,https://tryscope.com,,none,,,,,,,0
+Sherpa,sherpa,Spring 2026,B2B,B2B,https://www.withsherpa.ai/,https://www.withsherpa.ai/pricing,public,subscription,49,USD,false,true,true,3
+shotwell.ai,shotwellai,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,http://shotwell.ai/,,none,,,,,,,0
+Silmaril,silmaril,Spring 2026,B2B,B2B,https://silmaril.security,,none,,,,,,,0
+Smartbase,smartbase,Spring 2026,B2B,B2B -> Operations,https://www.smartbase.so/,,none,,,,,,,0
+smol machines,smol-machines,Spring 2026,B2B,B2B -> Infrastructure,https://smolmachines.com/,https://smolmachines.com/pricing,public,hybrid,20,USD,true,false,true,9
+Soria,soria,Spring 2026,Fintech,Fintech -> Asset Management,https://www.soriaanalytics.com/,,none,,,,,,,0
+StableBrowse,stablebrowse,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://stablebrowse.ai/,,none,,,,,,,0
+Standard Gaussian,standard-gaussian,Spring 2026,Fintech,Fintech,http://standardgaussian.com/,,none,,,,,,,0
+Standard Signal,standard-signal,Spring 2026,Fintech,Fintech -> Asset Management,https://standardsignal.com,,none,,,,,,,0
+Standout,standout,Spring 2026,B2B,B2B -> Recruiting and Talent,https://standout.work,,none,,,,,,,0
+Superlog,superlog,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://superlog.sh/,https://superlog.sh/pricing,public,hybrid,100,USD,false,false,true,5
+Surtr Defense Systems,surtr-defense-systems,Spring 2026,Industrials,Industrials -> Defense,https://surtrdefense.com,,none,,,,,,,0
+Synphony,synphony,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.synphony.co/,,none,,,,,,,0
+Tago Health (formerly BentoLabs AI),tago-health,Spring 2026,B2B,B2B,https://tagohealth.com,,none,,,,,,,0
+Taiga,taiga,Spring 2026,Healthcare,Healthcare -> Healthcare Services,https://taigabilling.com,,none,,,,,,,0
+Tasklet,tasklet-2,Spring 2026,B2B,B2B -> Productivity,https://tasklet.ai,https://tasklet.ai/pricing,public,subscription,25,USD,true,false,false,5
+tday.com,tdaycom,Spring 2026,B2B,B2B -> Marketing,https://tday.com,https://tday.com/pricing,public,subscription,39,USD,true,true,true,4
+Teaflask,teaflask,Spring 2026,B2B,B2B,https://teaflask.com,https://teaflask.com/pricing,public,contact sales,,,true,false,true,2
+Tenet Industries,tenet-industries,Spring 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.tenetindustries.com,,none,,,,,,,0
+Thomas,thomas,Spring 2026,B2B,B2B,https://madebythomas.ai,,none,,,,,,,0
+Tolmo,tolmo,Spring 2026,B2B,B2B -> Security,https://www.tolmo.com,,none,,,,,,,0
+Totalis,totalis,Spring 2026,Fintech,Fintech -> Consumer Finance,https://www.totalis.trade,,none,,,,,,,0
+transload,transload,Spring 2026,B2B,B2B -> Supply Chain and Logistics,https://www.transload.ai,,none,,,,,,,0
+Trellis,trellistech,Spring 2026,B2B,B2B -> Operations,https://trellistech.com,https://www.trellistech.com/pricing,public,hybrid,10,USD,false,true,false,12
+Twolabs,twolabs,Spring 2026,B2B,B2B -> Infrastructure,https://twolabs.ai,,none,,,,,,,0
+Userlens,userlens,Spring 2026,B2B,B2B -> Productivity,https://userlens.io,https://userlens.io/pricing,public,subscription,100,USD,true,true,true,4
+ValCtrl,valctrl,Spring 2026,Fintech,Fintech -> Banking and Exchange,https://valctrl.com,,none,,,,,,,0
+Vespin,vespin,Spring 2026,B2B,"B2B -> Engineering, Product and Design",https://www.vespin.dev/,,none,,,,,,,0
+Voquill,voquill,Spring 2026,Healthcare,Healthcare,https://voquill.com/,,none,,,,,,,0
+Wakeshift,wakeshift,Spring 2026,B2B,B2B -> Productivity,https://wakeshift.ai,https://wakeshift.ai/pricing,public,hybrid,29,USD,true,false,true,4
+Walter,walter,Spring 2026,B2B,B2B -> Operations,https://www.walter.one,,none,,,,,,,0
+Wato,wato,Spring 2026,B2B,B2B -> Infrastructure,https://www.watolabs.com/,,none,,,,,,,0
+Wealor,wealor,Spring 2026,Fintech,Fintech -> Asset Management,https://wealor.ai/,,none,,,,,,,0
+YouArt,youart,Spring 2026,B2B,B2B -> Marketing,https://youart.ai,https://youart.ai/pricing,public,subscription,11,USD,true,false,true,7
+Zibra Labs,zibra-labs,Spring 2026,B2B,B2B -> Infrastructure,https://zibralabs.ai/,,none,,,,,,,0
+Zolvo,zolvo,Spring 2026,Fintech,Fintech -> Credit and Lending,https://zolvo.com/,,none,,,,,,,0
+6thSense,6thsense,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://6thsense.dev,,none,,,,,,,0
+83 Sciences,83-sciences,Summer 2026,Industrials,Industrials,https://83sciences.ai,,none,,,,,,,0
+Aerogen Systems,aerogen-systems,Summer 2026,Industrials,Industrials,https://www.aerogensystems.com/,,none,,,,,,,0
+Agency Tool Company,agency-tool-company,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://agencytool.com,,none,,,,,,,0
+Agentcard,agentcard,Summer 2026,Fintech,Fintech,https://www.agentcard.com,https://agentcard.com/pricing,public,hybrid,5000,USD,true,false,true,6
+Agnost AI,agnost-ai,Summer 2026,B2B,B2B -> Analytics,https://agnost.ai,https://agnost.ai/pricing/,public,subscription,499,USD,true,true,true,3
+Akon Labs,akon-labs,Summer 2026,B2B,B2B,https://akonlabs.com,https://www.akonlabs.com/pricing,public,unclear,,,true,false,true,4
+Aktoria Robotics,aktoria-robotics,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://aktoria.com/,,none,,,,,,,0
+Allia Health,allia-health,Summer 2026,Healthcare,Healthcare -> Healthcare Services,https://allia.health/,,none,,,,,,,0
+Alloovium,alloovium,Summer 2026,Real Estate and Construction,Real Estate and Construction -> Construction,https://www.alloovium.com/en,,none,,,,,,,0
+Almanac,almanac,Summer 2026,B2B,B2B,https://usealmanac.com,https://usealmanac.com/pricing,public,subscription,20,USD,false,true,false,1
+Amorphic Labs,amorphic-labs,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://www.agentmuxer.com,,none,,,,,,,0
+"Applied Electrodynamics, Inc.",applied-electrodynamics-inc,Summer 2026,Industrials,Industrials,https://www.ae-dyn.com/,,none,,,,,,,0
+Arbital,arbital,Summer 2026,Fintech,Fintech -> Consumer Finance,https://www.arbital.xyz,,none,,,,,,,0
+Archal,archal,Summer 2026,B2B,B2B -> Infrastructure,https://www.archal.ai/,,none,,,,,,,0
+Assemble,assemble,Summer 2026,B2B,B2B,https://www.assemble.ai/,,none,,,,,,,0
+Async,withasync,Summer 2026,B2B,B2B,https://withasync.com,,none,,,,,,,0
+Atlas Discovery,atlas-discovery,Summer 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://atlasdiscovery.bio,,none,,,,,,,0
+Atlia,atlia,Summer 2026,Real Estate and Construction,Real Estate and Construction -> Housing and Real Estate,https://www.atlia.com,,none,,,,,,,0
+Atomarine,atomarine,Summer 2026,Industrials,Industrials -> Energy,https://atomarine.co,,none,,,,,,,0
+Audun,audun,Summer 2026,Fintech,Fintech,https://audun.co,,none,,,,,,,0
+"Autoresearch, Inc.",autoresearch-inc,Summer 2026,B2B,B2B -> Infrastructure,https://autoresearch.inc,,none,,,,,,,0
+Avoca Systems,avoca-systems,Summer 2026,Healthcare,Healthcare,https://avocasystems.com,,none,,,,,,,0
+Axelrod,axelrod,Summer 2026,B2B,B2B,https://axelrodlabs.com/,,none,,,,,,,0
+Baud,baud,Summer 2026,Industrials,Industrials,https://baudlabs.ai,,none,,,,,,,0
+Bear,bear-inc,Summer 2026,B2B,B2B -> Finance and Accounting,https://bear.inc/,,none,,,,,,,0
+Belvedir,belvedir,Summer 2026,B2B,B2B,https://belvedir.ai/,,none,,,,,,,0
+Bernard,bernard,Summer 2026,B2B,B2B -> Operations,https://bernardhq.com/,,none,,,,,,,0
+Billow AI Labs,billow-ai-labs,Summer 2026,B2B,B2B -> Finance and Accounting,https://thebillow.ai/,https://thebillow.ai/pricing,contact,contact sales,,,false,false,true,2
+Bizmark,bizmark,Summer 2026,B2B,B2B,https://bizmark.ai,,none,,,,,,,0
+Bloomy,bloomy,Summer 2026,Education,Education,https://bloomylearning.com/,,none,,,,,,,0
+Callbook AI,callbook-ai,Summer 2026,B2B,B2B,https://callbook.ai,,none,,,,,,,0
+Capto,capto,Summer 2026,B2B,B2B,https://gocapto.com/,,none,,,,,,,0
+CarSignal,carsignal,Summer 2026,B2B,B2B,https://www.trycarsignal.com,https://trycarsignal.com/pricing,public,subscription,199,USD,false,false,false,1
+Caution,caution,Summer 2026,B2B,B2B -> Infrastructure,https://caution.co,https://caution.co/pricing.html,public,hybrid,210,USD,false,false,true,12
+Click,click,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://www.useclick.ai,https://useclick.ai/pricing,public,subscription,199,USD,true,false,true,3
+COACH,ai-coach,Summer 2026,B2B,B2B -> Sales,https://www.getcoach.com/,,none,,,,,,,0
+CoArena,coarena,Summer 2026,B2B,"B2B -> Engineering, Product and Design",http://coarena.ai,,none,,,,,,,0
+Codag,codag,Summer 2026,B2B,B2B -> Infrastructure,https://codag.ai/,https://codag.ai/pricing.html,public,hybrid,499,USD,true,false,true,10
+Computable,computable,Summer 2026,Fintech,Fintech,https://getcomputable.com,https://www.getcomputable.com/pricing,public,hybrid,199,USD,true,true,false,5
+Conifer,conifer,Summer 2026,B2B,B2B,https://www.conifer.build,,none,,,,,,,0
+Context.dev,contextdev,Summer 2026,B2B,B2B -> Infrastructure,https://context.dev,https://www.context.dev/pricing,public,hybrid,20,USD,true,false,true,12
+Control Seat,control-seat,Summer 2026,Industrials,Industrials,https://www.controlseat.com,https://controlseat.com/pricing,contact,contact sales,,,,,,0
+Cosmic Robotics,cosmic-robotics,Summer 2026,Industrials,Industrials,https://www.cosmicrobotics.com/,,none,,,,,,,0
+Cova,cova,Summer 2026,Healthcare,Healthcare,https://cova.care/,,none,,,,,,,0
+CueBench,cuebench,Summer 2026,B2B,B2B,https://cuebench.dev,,none,,,,,,,0
+Daqstra,daqstra,Summer 2026,B2B,B2B,https://www.daqstra.com,,none,,,,,,,0
+Datoric,datoric,Summer 2026,B2B,B2B,https://www.datoric.com,,none,,,,,,,0
+Dawn Industries,dawn-industries,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.dawnxr.com,,none,,,,,,,0
+Decawork,decawork,Summer 2026,B2B,B2B -> Infrastructure,https://decawork.ai/,,none,,,,,,,0
+DeepReach Inc.,deepreach-inc,Summer 2026,B2B,B2B,http://www.deepreach.ai,,none,,,,,,,0
+Denta,denta,Summer 2026,Fintech,Fintech -> Insurance,https://denta.com,,none,,,,,,,0
+Derya,derya,Summer 2026,B2B,B2B -> Supply Chain and Logistics,http://usederya.com,,none,,,,,,,0
+Dipole Labs,dipole-labs,Summer 2026,Industrials,Industrials,https://dipolelabs.com/,,none,,,,,,,0
+Dock,dock,Summer 2026,B2B,B2B,https://trydock.ai,https://trydock.ai/pricing,public,per seat,100,USD,false,false,true,3
+Donkey,donkey,Summer 2026,B2B,B2B -> Supply Chain and Logistics,https://donkey.trade,,none,,,,,,,0
+Dream,dream,Summer 2026,B2B,B2B,https://www.pingdream.com/,,none,,,,,,,0
+Duet Machines,duet-machines,Summer 2026,B2B,B2B -> Infrastructure,https://duetmachines.com,,none,,,,,,,0
+Earendil Robotics,earendil-robotics,Summer 2026,Industrials,Industrials -> Defense,https://earendil.io,,none,,,,,,,0
+Edgerun,edgerun,Summer 2026,Industrials,Industrials -> Defense,https://edgerun.com,,none,,,,,,,0
+EdotEnv,edotenv,Summer 2026,B2B,B2B,https://edotenv.com,,none,,,,,,,0
+Edviro,edviro,Summer 2026,B2B,B2B -> Infrastructure,https://edviroenergy.com,,none,,,,,,,0
+Egoist Machines,egoist-machines,Summer 2026,B2B,B2B -> Productivity,https://ink.ego.ist/,https://ink.ego.ist/plans,public,subscription,19,USD,true,true,true,4
+Ekho Labs,ekho-labs,Summer 2026,B2B,B2B -> Supply Chain and Logistics,https://ekholabs.com/,,none,,,,,,,0
+Ekpa,ekpa,Summer 2026,Fintech,Fintech -> Asset Management,https://goekpa.com/,,none,,,,,,,0
+Elite,elite,Summer 2026,Healthcare,Healthcare -> Healthcare IT,https://elitehq.ai/,,none,,,,,,,0
+Enact,enact,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://enact.company,,none,,,,,,,0
+Erinys,erinys,Summer 2026,B2B,B2B -> Legal,https://erinys.ai,,none,,,,,,,0
+Ethos Space Resources,ethos-space-resources,Summer 2026,Industrials,Industrials -> Aviation and Space,https://ethos-space.com,,none,,,,,,,0
+Evergrove,evergrove,Summer 2026,Healthcare,Healthcare,https://www.evergrovelabs.com/,,none,,,,,,,0
+Executor,executor,Summer 2026,B2B,B2B -> Infrastructure,https://executor.sh,https://executor.sh/pricing,public,per seat,15,USD,true,true,true,3
+Exosat,exosat,Summer 2026,Industrials,Industrials -> Aviation and Space,https://www.exosat.com,,none,,,,,,,0
+Experiential Labs,experiential-labs,Summer 2026,B2B,B2B -> Infrastructure,https://experientiallabs.ai,https://www.experientiallabs.ai/pricing,public,subscription,20,USD,true,false,true,5
+Fabraix,fabraix,Summer 2026,B2B,B2B -> Security,https://fabraix.com,https://fabraix.com/pricing,public,contact sales,,,true,false,true,4
+Financial Datasets,financial-datasets,Summer 2026,B2B,B2B,https://financialdatasets.ai/,https://www.financialdatasets.ai/pricing,public,hybrid,200,USD,false,false,true,9
+Floracene,floracene,Summer 2026,Healthcare,Healthcare,https://www.floracene.com/,,none,,,,,,,0
+Florin,florin,Summer 2026,Fintech,Fintech -> Insurance,https://florin.inc,,none,,,,,,,0
+FlowManual,flowmanual,Summer 2026,Real Estate and Construction,Real Estate and Construction -> Construction,https://flowmanual.com/,https://flowmanual.com/pricing,public,contact sales,,,true,true,true,2
+Frontier Computing,frontier-computing,Summer 2026,Industrials,Industrials,https://frontier.site,,none,,,,,,,0
+Gamgee,gamgee,Summer 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://gamgee.io/,,none,,,,,,,0
+General Context Labs,general-context-labs,Summer 2026,Consumer,Consumer -> Gaming,https://generalcontextlabs.com,,none,,,,,,,0
+GitCafe,gitcafe,Summer 2026,B2B,B2B -> Infrastructure,https://git.cafe,https://git.cafe/pricing,public,hybrid,20,USD,true,false,true,4
+Glen,glen,Summer 2026,B2B,B2B -> Productivity,https://www.tryglen.com/,,none,,,,,,,0
+Graphify Labs,graphify-labs,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://graphify.com/,https://graphify.com/pricing,public,hybrid,15,USD,true,true,true,5
+Greypoint Industries,greypoint-industries,Summer 2026,Industrials,Industrials -> Defense,https://greypointindustries.com/,,none,,,,,,,0
+Grip,grip,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.griprobotics.ai,,none,,,,,,,0
+Grocalo,grocalo,Summer 2026,Consumer,Consumer -> Content,https://grocalo.com/,,none,,,,,,,0
+GUILD,guild,Summer 2026,Industrials,Industrials -> Defense,https://www.guildai.co,,none,,,,,,,0
+Gutgutgoose,gutgutgoose,Summer 2026,Healthcare,Healthcare,https://gutgutgoose.com/,,none,,,,,,,0
+hardware intelligence,hardware-intelligence,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://hardwareintelligence.ai,,none,,,,,,,0
+Hebbian Robotics,hebbian-robotics,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://hebbianrobotics.com/,,none,,,,,,,0
+HERA,manufacturingintelligence,Summer 2026,Industrials,Industrials,https://www.manufacturingintelligence.org,,none,,,,,,,0
+Hilstart,hilstart,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://hilstart.io/,,none,,,,,,,0
+Hop Aero,hop-aero,Summer 2026,Industrials,Industrials -> Defense,https://hopaero.com,,none,,,,,,,0
+Hoplite,hoplite,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://hoplite.sh,https://hoplite.sh/pricing,public,per seat,20,USD,true,false,true,4
+Hubble,hubble-ai,Summer 2026,Healthcare,Healthcare -> Healthcare IT,https://hubble.ai/,,none,,,,,,,0
+HyperProbe,hyperprobe,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://hyperprobe.co,https://www.hyperprobe.co/pricing,public,subscription,99,USD,true,false,true,3
+Illume Labs,illume-labs,Summer 2026,Healthcare,Healthcare -> Consumer Health and Wellness,https://www.illumelabs.ai,https://www.illumelabs.ai/pricing,public,subscription,10,USD,true,true,false,3
+IMPACT Drones,impact-drones,Summer 2026,Industrials,Industrials -> Defense,https://www.impact-drones.com,,none,,,,,,,0
+Induction Labs,induction-labs,Summer 2026,B2B,B2B -> Infrastructure,https://inductionlabs.com,,none,,,,,,,0
+Inkbox,inkbox,Summer 2026,B2B,B2B -> Infrastructure,https://inkbox.ai,https://inkbox.ai/pricing,public,hybrid,30,USD,true,false,true,16
+Insurf,insurf,Summer 2026,Healthcare,Healthcare,https://www.insurf.io,,none,,,,,,,0
+Isengard Industries Inc,isengard-industries-inc,Summer 2026,Industrials,Industrials -> Defense,http://isengardindustries.com/,,none,,,,,,,0
+Jcode,jcode,Summer 2026,Consumer,Consumer,https://jcode.sh/,https://jcode.sh/pricing,public,hybrid,10,USD,true,true,true,11
+Kara,kara,Summer 2026,Industrials,Industrials,https://karalabs.ai/,,none,,,,,,,0
+Kebra,kebra,Summer 2026,B2B,B2B -> Operations,https://kebra.com,,none,,,,,,,0
+Lamb Labs,lamb-labs,Summer 2026,B2B,B2B,http://lamb-labs.com,,none,,,,,,,0
+LATO,lato,Summer 2026,B2B,B2B,https://www.latolabs.io/,,none,,,,,,,0
+LemonLime,lemonlime,Summer 2026,B2B,B2B,https://www.lemonlime.com/,https://lemonlime.com/pricing,public,subscription,999,USD,false,false,false,2
+Levocred AI,levocred-ai,Summer 2026,Fintech,Fintech,https://levocred.com/,,none,,,,,,,0
+Litmus,litmus-hiring,Summer 2026,B2B,B2B,https://litmushiring.com/,,none,,,,,,,0
+Locke,locke,Summer 2026,B2B,B2B,https://locke.inc,,none,,,,,,,0
+Luca IQ,luca-iq,Summer 2026,B2B,B2B -> Finance and Accounting,https://lucaiq.com/,,none,,,,,,,0
+Lumeria,lumeria,Summer 2026,Healthcare,Healthcare -> Consumer Health and Wellness,https://lumeria.com,,none,,,,,,,0
+machine0,machine0,Summer 2026,B2B,B2B -> Infrastructure,https://machine0.io,https://machine0.io/pricing,public,usage-based,,,false,false,false,26
+Magma,magma,Summer 2026,B2B,B2B -> Infrastructure,https://magmahq.ai,,none,,,,,,,0
+Maingen,maingen,Summer 2026,Industrials,Industrials -> Energy,https://www.maingen.com/,,none,,,,,,,0
+Manifold,manifold-2,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.manifoldindustries.ai/,,none,,,,,,,0
+Marble,joinmarble,Summer 2026,B2B,B2B,https://joinmarble.ai/,,none,,,,,,,0
+Marengo,marengo,Summer 2026,Industrials,Industrials -> Energy,https://marengox.com,,none,,,,,,,0
+Marker,marker,Summer 2026,B2B,B2B -> Productivity,https://onmarker.com,,none,,,,,,,0
+Markov,markov,Summer 2026,B2B,B2B -> Infrastructure,https://www.markovstudios.com/,,none,,,,,,,0
+Mass Magnetics,mass-magnetics,Summer 2026,Industrials,Industrials -> Defense,https://massmagnetics.com/,,none,,,,,,,0
+Mentlio,mentlio,Summer 2026,B2B,B2B,https://mentlio.com,,none,,,,,,,0
+Meteoric,meteoric,Summer 2026,Industrials,Industrials -> Climate,https://meteoric.earth/,,none,,,,,,,0
+Mireye,mireye,Summer 2026,B2B,B2B -> Infrastructure,https://www.mireye.com/,https://www.mireye.com/pricing,public,hybrid,49,USD,true,false,false,21
+Mochi,mochi,Summer 2026,Consumer,Consumer -> Content,https://www.mochi.tv/,,none,,,,,,,0
+Molagri,molagri,Summer 2026,Industrials,Industrials -> Agriculture,https://molagri.com,,none,,,,,,,0
+Moonshot,moonshot-computer,Summer 2026,Consumer,Consumer,https://moonshot.computer/,,none,,,,,,,0
+Mosaic,mosaic-inc,Summer 2026,B2B,B2B,https://mosaic.inc,,none,,,,,,,0
+Most Robotic,most-robotic,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://mostrobotic.com/,,none,,,,,,,0
+Moving Atoms,moving-atoms,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://movingatoms.ai/,,none,,,,,,,0
+MusicArena,musicarena,Summer 2026,B2B,B2B,https://musicarena.io/,,none,,,,,,,0
+NebuSec,nebusec,Summer 2026,B2B,B2B -> Security,https://nebusec.ai,,none,,,,,,,0
+Neuromorphic,neuromorphic,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.neuromorphic.vision/,,none,,,,,,,0
+Neuron Industries,neuron-industries,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://neuronindustries.com,,none,,,,,,,0
+Nex,nex,Summer 2026,B2B,B2B -> Sales,https://nex.ai,https://nex.ai/pricing,public,subscription,49,USD,false,true,true,2
+Nori,noril1,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,http://norirobotics.com,,none,,,,,,,0
+Olam Labs,olam-labs,Summer 2026,B2B,B2B,https://olamlabs.ai,,none,,,,,,,0
+Omanta,omanta,Summer 2026,Healthcare,Healthcare,https://omanta.com/,,none,,,,,,,0
+OneCLI,onecli,Summer 2026,B2B,B2B -> Infrastructure,https://onecli.sh,https://onecli.sh/pricing,public,hybrid,20,USD,true,false,true,6
+OneTriangle,onetriangle,Summer 2026,B2B,B2B -> Infrastructure,https://onetriangle.ai/,,none,,,,,,,0
+Ooak Data,ooak-data,Summer 2026,B2B,B2B,https://ooakdata.com/,,none,,,,,,,0
+OpenRelay,openrelay,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://www.openrelay.inc,https://openrelay.inc/sandbox-pricing,public,usage-based,,,false,false,false,2
+OpenTag,opentag,Summer 2026,B2B,B2B,https://www.tryopentag.com/,https://www.tryopentag.com/pricing,public,subscription,50,USD,true,true,true,8
+OpenVector,openvector,Summer 2026,B2B,B2B -> Infrastructure,https://openvector.com,,none,,,,,,,0
+Orchestra,orchestra,Summer 2026,B2B,B2B -> Infrastructure,https://orchestra.ai/,,none,,,,,,,0
+Orikata Bio PBC,orikata-bio-pbc,Summer 2026,B2B,B2B -> Infrastructure,https://orikata.ai,,none,,,,,,,0
+OS3,os3,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://os3robotics.com/,,none,,,,,,,0
+Osmaura,osmaura,Summer 2026,B2B,B2B,https://osmaura.com,https://osmaura.com/pricing,contact,contact sales,,,false,false,true,3
+Osseus,osseus,Summer 2026,B2B,B2B,https://osseus.ai/,,none,,,,,,,0
+Pacific,pacific,Summer 2026,Industrials,Industrials,https://pacificmachines.com,,none,,,,,,,0
+Palette,palette-2,Summer 2026,B2B,B2B,https://palettelabs.com/,,none,,,,,,,0
+Palisade,palisade,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://palisade.run,,none,,,,,,,0
+Palisade,palisade-2,Summer 2026,B2B,B2B -> Security,https://palisade-ai.com/,,none,,,,,,,0
+Pango,pango,Summer 2026,B2B,B2B -> Retail,https://pango.ai/,https://pango.ai/pricing,contact,contact sales,,,false,false,true,1
+Parasma,parasma,Summer 2026,B2B,B2B -> Infrastructure,https://parasma.com,,none,,,,,,,0
+Peer,peer,Summer 2026,B2B,B2B -> Supply Chain and Logistics,https://peer-freight.com,,none,,,,,,,0
+Pennant,pennant,Summer 2026,Fintech,Fintech -> Asset Management,https://www.getpennant.ai,,none,,,,,,,0
+Perceptron ML,perceptron-ml,Summer 2026,B2B,B2B,https://perceptronml.com,,none,,,,,,,0
+Petrarch,petrarch,Summer 2026,B2B,B2B,https://petrarch.co/,,none,,,,,,,0
+Pluto,talentpluto,Summer 2026,B2B,B2B -> Recruiting and Talent,https://talentpluto.com,,none,,,,,,,0
+Poth Labs,poth-labs,Summer 2026,B2B,B2B,https://pothlabs.com,https://pothlabs.com/pricing,contact,contact sales,,,true,false,true,2
+Praxis Robotics,praxis-robotics,Summer 2026,Industrials,Industrials,https://www.praxisrobotics.io,,none,,,,,,,0
+"Prescience, Inc.",prescience-inc,Summer 2026,Healthcare,Healthcare,https://www.getprescience.com/,,none,,,,,,,0
+PRINCEPS,princeps,Summer 2026,Fintech,Fintech -> Insurance,https://princeps.dev,,none,,,,,,,0
+Prized,prized,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://prized.dev,https://prized.dev/pricing,public,hybrid,10,USD,false,false,true,14
+Prodigy Research,prodigy-research,Summer 2026,Fintech,Fintech,https://prodigy.markets,,none,,,,,,,0
+Proprio Robotics,proprio-robotics,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.propriorobotics.com/,,none,,,,,,,0
+ProvenMetal,provenmetal,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://provenmetal.com,,none,,,,,,,0
+Qlo,qlo,Summer 2026,Fintech,Fintech -> Insurance,https://www.getqlo.com/,,none,,,,,,,0
+Radley,radley,Summer 2026,Healthcare,Healthcare,https://radley.health/,,none,,,,,,,0
+Rapidfolio,rapidfolio,Summer 2026,B2B,B2B,https://rapidfolio.com/,,none,,,,,,,0
+Rasyn,rasyn,Summer 2026,Healthcare,Healthcare,https://www.rasyn.ai/,,none,,,,,,,0
+Rational,rational,Summer 2026,B2B,B2B -> Operations,https://rational.to,https://rational.to/ai-accounting-pricing.html,public,subscription,399,USD,false,false,true,2
+RealPact,realpact,Summer 2026,Real Estate and Construction,Real Estate and Construction -> Housing and Real Estate,https://realpact.ai,,none,,,,,,,0
+rekursiv.ai,rekursivai,Summer 2026,B2B,B2B -> Productivity,https://rekursiv.ai,,none,,,,,,,0
+Rex,rex-inc,Summer 2026,B2B,B2B -> Finance and Accounting,https://www.rex.inc,https://www.rex.inc/pricing,contact,contact sales,,,false,false,true,1
+Riften,riften,Summer 2026,B2B,B2B -> Infrastructure,https://riften.ai,,none,,,,,,,0
+Rindler,rindler,Summer 2026,B2B,"B2B -> Engineering, Product and Design",https://maxxwell.dev,,none,,,,,,,0
+Rise Reforming,rise-reforming,Summer 2026,Industrials,Industrials -> Climate,https://rise-reforming.com/home,,none,,,,,,,0
+Robocurve,robocurve,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://robocurve.org,,none,,,,,,,0
+RonanRx Inc.,ronanrx-inc,Summer 2026,Healthcare,Healthcare,https://ronanrx.com/,,none,,,,,,,0
+Salem Robotics Inc,salem-robotics-inc,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://salemroboticsinc.com,,none,,,,,,,0
+screenpipe,screenpipe,Summer 2026,B2B,B2B -> Productivity,https://screenpipe.com,,none,,,,,,,0
+Shielded,shielded,Summer 2026,B2B,B2B -> Finance and Accounting,https://www.shielded.com/,,none,,,,,,,0
+Shiraz AI,shiraz-ai,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://shiraz.ai,,none,,,,,,,0
+Sidekick,textsidekick,Summer 2026,B2B,B2B -> Operations,https://textsidekick.com/,,none,,,,,,,0
+Skymerse,skymerse,Summer 2026,Industrials,Industrials -> Aviation and Space,https://skymerse.com,,none,,,,,,,0
+Snowstone,snowstone,Summer 2026,B2B,B2B -> Operations,https://snowstone.ai,,none,,,,,,,0
+"SpaceFlow Technologies, Inc.",spaceflow-technologies-inc,Summer 2026,B2B,B2B -> Supply Chain and Logistics,https://spaceflow.tech,,none,,,,,,,0
+Spectre Intelligence,spectre-intelligence,Summer 2026,Fintech,Fintech -> Asset Management,https://www.spectreintelligence.ai,,none,,,,,,,0
+Speko,speko,Summer 2026,B2B,B2B -> Infrastructure,https://speko.com,https://speko.com/pricing,public,hybrid,,,false,false,true,7
+Standard Machines,standard-machines,Summer 2026,B2B,B2B,https://standardmachines.com,,none,,,,,,,0
+Stoa,stoa,Summer 2026,Fintech,Fintech,https://www.stoaexchange.com,,none,,,,,,,0
+Studio,studio,Summer 2026,B2B,B2B -> Analytics,https://trystudio.ai,,none,,,,,,,0
+SubVysion,subvysion,Summer 2026,Real Estate and Construction,Real Estate and Construction -> Construction,https://subvysion.com,,none,,,,,,,0
+Sunflower,sunflower,Summer 2026,Healthcare,Healthcare -> Healthcare Services,https://sunflowerclinic.com/,https://sunflowerclinic.com/pricing,public,subscription,64,USD,false,false,false,4
+Synapse Semiconductor,synapse-semiconductor,Summer 2026,Industrials,Industrials,https://synapsesemi.org,,none,,,,,,,0
+TareBio,tarebio,Summer 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://tarebio.com/,,none,,,,,,,0
+Tarifflo Inc.,tarifflo-inc,Summer 2026,B2B,B2B -> Supply Chain and Logistics,https://www.tarifflo.com,https://www.tarifflo.com/pricing,public,hybrid,150,USD,true,false,true,26
+tash,tash,Summer 2026,Consumer,Consumer,https://www.tradetash.com,,none,,,,,,,0
+Tenor,tenor,Summer 2026,B2B,B2B,https://heytenor.com/,,none,,,,,,,0
+Tensr,tensr,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://tensr.com/,,none,,,,,,,0
+Tokenless,tokenless,Summer 2026,B2B,B2B -> Infrastructure,https://usetokenless.com,,none,,,,,,,0
+Torus,torus,Summer 2026,Industrials,Industrials,https://www.usetorus.com,,none,,,,,,,0
+Touchmark,touchmark,Summer 2026,B2B,B2B -> Infrastructure,https://touchmark.ai,,none,,,,,,,0
+TovenAI,tovenai,Summer 2026,Fintech,Fintech -> Banking and Exchange,https://toven.ai,,none,,,,,,,0
+Traceforce,traceforce,Summer 2026,B2B,B2B -> Security,https://www.traceforce.ai,https://www.traceforce.ai/pricing,public,contact sales,,,true,true,true,2
+Tracer,tracer,Summer 2026,B2B,B2B,https://tracerml.ai,,none,,,,,,,0
+Trident,trident,Summer 2026,B2B,B2B -> Security,https://tridentsecurity.io/,,none,,,,,,,0
+Trope,trope,Summer 2026,B2B,B2B,https://trope.ai,,none,,,,,,,0
+TryNearby,trynearby,Summer 2026,B2B,B2B -> Marketing,https://trynearby.com,,none,,,,,,,0
+Tsenta,tsenta,Summer 2026,Consumer,Consumer -> Job and Career Services,https://tsenta.com,https://tsenta.com/pricing,public,subscription,19,USD,true,false,false,4
+Ultrasonium,ultrasonium,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://ultrasonium.com/,,none,,,,,,,0
+Verdant,verdant,Summer 2026,Government,Government,https://www.verdantapp.com/,,none,,,,,,,0
+Verdict Machine,verdict-machine,Summer 2026,B2B,B2B -> Security,https://verdictmachine.com,,none,,,,,,,0
+"Vernius Systems, Inc.",vernius-systems-inc,Summer 2026,Industrials,Industrials -> Defense,https://www.vernius.systems,,none,,,,,,,0
+Vestris,vestris,Summer 2026,Real Estate and Construction,Real Estate and Construction -> Housing and Real Estate,https://vestris.ai/,https://score.vestris.ai/pricing,public,unclear,,,false,false,true,3
+Waddle Labs,waddle-labs,Summer 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.waddlelabs.ai/,,none,,,,,,,0
+Waybill,waybill,Summer 2026,B2B,B2B -> Supply Chain and Logistics,https://www.waybill.to/,,none,,,,,,,0
+Whitespace,whitespace,Summer 2026,B2B,B2B -> Supply Chain and Logistics,https://whitespacehq.ai/,,none,,,,,,,0
+Wondering,wondering,Summer 2026,Consumer,Consumer,https://wondering.app,,none,,,,,,,0
+WonderTx,wondertx,Summer 2026,Healthcare,Healthcare -> Therapeutics,https://wondertx.ai/,,none,,,,,,,0
+Zaplar,zaplar,Summer 2026,B2B,B2B -> Operations,https://zaplar.com,,none,,,,,,,0
+Zomma,zomma,Summer 2026,B2B,B2B,https://zommalabs.com,,none,,,,,,,0
+0.security,0security,Fall 2026,B2B,B2B -> Security,https://0.security,,none,,,,,,,0
+Acyclic Labs,acyclic,Fall 2026,B2B,B2B -> Infrastructure,https://acyclic.dev,,none,,,,,,,0
+Adalat AI,adalat-ai,Fall 2026,Government,Government,https://adalat.ai/,,none,,,,,,,0
+Adside.ai,adsideai,Fall 2026,B2B,B2B -> Marketing,https://adside.ai,https://www.adside.ai/pricing,public,hybrid,990,USD,false,false,false,3
+Agent 37,agent-37,Fall 2026,B2B,B2B -> Infrastructure,https://www.agent37.com,https://www.agent37.com/pricing,public,usage-based,,,false,false,false,6
+Agent Relay,agent-relay,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://agentrelay.com,,none,,,,,,,0
+Ageospatial,ageospatial,Fall 2026,Fintech,Fintech -> Insurance,https://ageospatial.com/,,none,,,,,,,0
+Aikido Technologies,aikido-technologies,Fall 2026,Industrials,Industrials -> Energy,https://www.aikidotechnologies.com,,none,,,,,,,0
+Ailit,ailit,Fall 2026,Industrials,Industrials -> Energy,https://ailitrail.com/,,none,,,,,,,0
+Alkera AI,alkera-ai,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://alkera.ai,https://www.alkera.ai/pricing/,public,subscription,50,USD,true,false,true,4
+Altair Health,altair-health,Fall 2026,Healthcare,Healthcare -> Healthcare Services,https://www.altair-health.com,,none,,,,,,,0
+Ample Computer,ample-computer,Fall 2026,B2B,B2B -> Infrastructure,https://ample.computer/,https://ample.computer/pricing,public,subscription,20,USD,true,false,false,3
+antimattr,antimattr,Fall 2026,Consumer,Consumer -> Consumer Electronics,https://www.antimattr.one/project-mnemosyne,,none,,,,,,,0
+Antropi Robotics,antropi-robotics,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.antropi.world/,,none,,,,,,,0
+AnyAlpha,anyalpha,Fall 2026,Fintech,Fintech,https://anyalpha.ai/,,none,,,,,,,0
+Anywhere,anywhere,Fall 2026,Consumer,Consumer,http://anywhere.fenn.chat,,none,,,,,,,0
+Applied Kinetics,applied-kinetics,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://appliedkinetics.ai,,none,,,,,,,0
+Archangel Health,archangel-health,Fall 2026,Healthcare,Healthcare,https://www.archangelhealth.ai/,,none,,,,,,,0
+Archgen Labs,archgen-labs,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.archgenlabs.com,,none,,,,,,,0
+Armorer Labs,armorer-labs,Fall 2026,B2B,B2B -> Security,https://armorerlabs.com,,none,,,,,,,0
+Asakana,asakana,Fall 2026,B2B,B2B -> Supply Chain and Logistics,https://www.asakana.co/,,none,,,,,,,0
+Ascenix,ascenix,Fall 2026,Healthcare,Healthcare -> Healthcare IT,https://www.ascenix.co/,,none,,,,,,,0
+Asim,asim-group,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.asim-group.com,,none,,,,,,,0
+Aucert,aucert,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://www.aucert.ai/,,none,,,,,,,0
+Audora,audora,Fall 2026,Consumer,Consumer,https://audora.art,,none,,,,,,,0
+Aviern,aviern,Fall 2026,Industrials,Industrials -> Drones,https://aviern.com/,,none,,,,,,,0
+Avout,avout,Fall 2026,Fintech,Fintech,https://www.avoutcapital.com,,none,,,,,,,0
+Axiomat,axiomat,Fall 2026,B2B,B2B,https://www.axiomat.com,,none,,,,,,,0
+Axonnic,axonnic,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.axonnic.com,,none,,,,,,,0
+Bayworks,bayworks,Fall 2026,Industrials,Industrials -> Automotive,https://bayworks.app,,none,,,,,,,0
+BioDelivera,biodelivera,Fall 2026,Healthcare,Healthcare -> Therapeutics,https://biodelivera.ai/,,none,,,,,,,0
+Biomes,biomes,Fall 2026,B2B,B2B,https://biomes.co/,,none,,,,,,,0
+Blinka,blinka,Fall 2026,Fintech,Fintech -> Banking and Exchange,https://blinka.co,,none,,,,,,,0
+Boat,boat,Fall 2026,B2B,B2B -> Infrastructure,https://boat.dev,https://docs.boat.dev/pricing,public,hybrid,20,USD,false,true,true,9
+Boxes.dev,boxesdev,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://boxes.dev,https://boxes.dev/pricing,public,hybrid,19,USD,true,false,true,6
+ByteAsk,byteask,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://byteask.ai/,https://byteask.ai/pricing,public,hybrid,20,USD,true,false,true,6
+Caladh,caladh,Fall 2026,Industrials,Industrials -> Defense,https://caladh.com,,none,,,,,,,0
+Canos,canos,Fall 2026,Healthcare,Healthcare -> Diagnostics,https://www.canos.ai,,none,,,,,,,0
+Capveon,capveon,Fall 2026,Government,Government,https://capveon.ai,https://capveon.ai/pricing,contact,contact sales,,,false,true,true,4
+Caveman,caveman,Fall 2026,B2B,B2B,https://caveman.so,https://caveman.so/pricing,public,hybrid,20,USD,true,false,true,20
+Central Blue,central-blue,Fall 2026,Industrials,Industrials -> Aviation and Space,https://www.centralblue.ai/,,none,,,,,,,0
+Cesara,cesara,Fall 2026,Healthcare,Healthcare,https://cesara.com,,none,,,,,,,0
+ChampionEffect,championeffect,Fall 2026,B2B,B2B,https://championeffect.com,,none,,,,,,,0
+ChemPilot.ai,chempilotai,Fall 2026,Industrials,Industrials -> Defense,https://chempilot.ai/,,none,,,,,,,0
+ClaimKit,claimkit,Fall 2026,B2B,B2B -> Finance and Accounting,https://claimkit.co/,,none,,,,,,,0
+Clean,clean,Fall 2026,B2B,B2B,https://www.tryclean.ai/,,none,,,,,,,0
+Collar,collar,Fall 2026,B2B,B2B,https://usecollarai.com,,none,,,,,,,0
+Composal,composal,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://composal.com,,none,,,,,,,0
+Confetti,confetti,Fall 2026,Consumer,Consumer,https://confetti.build,https://confetti.build/pricing,public,subscription,29,USD,true,false,true,8
+Constor,constor,Fall 2026,Real Estate and Construction,Real Estate and Construction -> Construction,https://constor.ai,,none,,,,,,,0
+Contour,contourholdings,Fall 2026,Industrials,Industrials -> Energy,https://contourholdings.ai/,,none,,,,,,,0
+CONUS,conus,Fall 2026,Healthcare,Healthcare,https://www.conus-med.com,https://conus-med.com/en/pricing,public,per seat,,,true,false,true,5
+Covera,covera,Fall 2026,Fintech,Fintech -> Insurance,https://covera-agents.com,,none,,,,,,,0
+Cyclon,cyclon,Fall 2026,Consumer,Consumer -> Consumer Electronics,https://cyclon.ai/,,none,,,,,,,0
+Databuddy,databuddy,Fall 2026,B2B,B2B -> Analytics,https://www.databuddy.cc,https://www.databuddy.cc/pricing,public,hybrid,9.99,USD,true,false,true,14
+Decent,decent-com,Fall 2026,Fintech,Fintech -> Insurance,https://decent.com,,none,,,,,,,0
+DeepMark,deepmark,Fall 2026,B2B,B2B -> Security,https://www.deepmark.me,,none,,,,,,,0
+Degla Inc,degla-inc,Fall 2026,Industrials,Industrials -> Drones,https://degla.ai,,none,,,,,,,0
+Deploy Robotics,deploy-robotics,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://deployrobotics.co/,,none,,,,,,,0
+Dreamscale Labs,dreamscale-labs,Fall 2026,B2B,B2B -> Infrastructure,https://dreamscalelabs.com,,none,,,,,,,0
+Dualizer,dualizer,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://dualizer.com,,none,,,,,,,0
+Dydema,dydema,Fall 2026,Consumer,Consumer,https://dydema.com/,,none,,,,,,,0
+Elimentary,elimentary,Fall 2026,Fintech,Fintech,https://www.elimentary.com,,none,,,,,,,0
+Elithia,elithia,Fall 2026,B2B,B2B,https://elithia.com,,none,,,,,,,0
+Epsilab,epsilab-com,Fall 2026,B2B,B2B,https://www.epsilab.com,,none,,,,,,,0
+Ergodex AI,ergodex-ai,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://ergodex.ai,,none,,,,,,,0
+ernd,ernd,Fall 2026,Fintech,Fintech,https://ernd.ai/,,none,,,,,,,0
+Evardi,evardi,Fall 2026,Industrials,Industrials -> Energy,https://evardi.ai/,,none,,,,,,,0
+EveryApp,everyapp,Fall 2026,B2B,B2B,https://everyapp.com,https://everyapp.com/pricing,public,subscription,,,true,false,false,4
+Evident Machines,evident-machines,Fall 2026,B2B,B2B,https://evidentmachines.com/,,none,,,,,,,0
+Faraday,faraday,Fall 2026,Industrials,Industrials,https://faradaycompute.com,,none,,,,,,,0
+Fire Wallet,fire-wallet,Fall 2026,Fintech,Fintech,https://fire.co,,none,,,,,,,0
+FlashDrive,flashdrive,Fall 2026,B2B,B2B -> Infrastructure,https://flashdrive.com,https://flashdrive.com/pricing/,public,hybrid,20,USD,true,false,false,3
+Fleety,fleety,Fall 2026,B2B,B2B,https://usefleety.com,,none,,,,,,,0
+Foreshadow Industries,foreshadow-industries,Fall 2026,Industrials,Industrials,https://foreshadow-industries.ai/,,none,,,,,,,0
+Forward,useforward,Fall 2026,Fintech,Fintech -> Credit and Lending,https://www.useforward.co/,,none,,,,,,,0
+Frontrunner,frontrunner,Fall 2026,B2B,B2B -> Sales,https://usefr.com/,,none,,,,,,,0
+GatherHQ,gatherhq,Fall 2026,B2B,B2B -> Marketing,https://www.gatherhq.com,,none,,,,,,,0
+GodHands,godhands,Fall 2026,B2B,B2B -> Operations,https://godhands.ai,,none,,,,,,,0
+Gradon,gradon,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://heygradon.com/,,none,,,,,,,0
+Graphide,graphide,Fall 2026,B2B,B2B,https://graphide.com,https://graphide.com/pricing,public,usage-based,,,true,false,true,9
+GrayPass,graypass,Fall 2026,B2B,B2B -> Infrastructure,https://graypass.com/,,none,,,,,,,0
+Grep AI,grep-ai,Fall 2026,B2B,B2B -> Productivity,https://grep.ai,https://grep.ai/pricing,public,subscription,200,USD,true,false,true,5
+HABU,habu,Fall 2026,Real Estate and Construction,Real Estate and Construction,https://buildhabu.com,,none,,,,,,,0
+Halmos Labs,halmos-labs,Fall 2026,Healthcare,Healthcare -> Industrial Bio,https://halmoslabs.com/,,none,,,,,,,0
+Helios Intelligence,helios-intelligence,Fall 2026,Healthcare,Healthcare -> Consumer Health and Wellness,https://www.myhelios.com/,,none,,,,,,,0
+Hemlock,hemlock,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://hemlock.inc,,none,,,,,,,0
+herdr,herdr,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://herdr.dev/,,none,,,,,,,0
+Hesper AI,hesper-ai,Fall 2026,Fintech,Fintech -> Insurance,https://gethesperai.com,,none,,,,,,,0
+Hickory & Company,hickory-and-company,Fall 2026,B2B,B2B -> Operations,https://hickory.co,,none,,,,,,,0
+HillStar,hillstar,Fall 2026,Industrials,Industrials -> Energy,https://hillstar.ai,,none,,,,,,,0
+Hopper,hopper,Fall 2026,B2B,B2B -> Infrastructure,https://withhopper.com/,,none,,,,,,,0
+horizontal.,horizontal,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://horizontal-tech.com,,none,,,,,,,0
+Hue,hue,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://hue.run/,,none,,,,,,,0
+Hundred,hundred,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,http://hundred.systems/,,none,,,,,,,0
+HyperBench,hyperbench,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://hyperbench.ai/,,none,,,,,,,0
+Ignition Benefits,ignition-benefits,Fall 2026,Fintech,Fintech -> Insurance,https://www.ignitionbenefits.com/,,none,,,,,,,0
+Index Law,index-law,Fall 2026,B2B,B2B,https://indexlaw.com,,none,,,,,,,0
+Inflection Space Systems,inflection-space-systems,Fall 2026,Industrials,Industrials -> Aviation and Space,https://inflection-space.com/,,none,,,,,,,0
+Invertix,invertix,Fall 2026,Industrials,Industrials -> Energy,https://www.invertix.ai,,none,,,,,,,0
+isoquant,isoquant,Fall 2026,B2B,B2B,https://isoquant.ai/,,none,,,,,,,0
+Jinko,jinko,Fall 2026,B2B,B2B,https://gojinko.com,https://gojinko.com/pricing,public,usage-based,,,true,false,true,7
+Kailash Labs,kailash-labs,Fall 2026,B2B,B2B -> Analytics,https://www.kailashlabs.com/,,none,,,,,,,0
+Kairos Health,kairos-health,Fall 2026,Healthcare,Healthcare -> Healthcare IT,https://kairoshealthai.com,,none,,,,,,,0
+Kairox Systems,kairox-systems,Fall 2026,Industrials,Industrials -> Defense,http://www.kairoxsys.com/,,none,,,,,,,0
+Kanopy,kanopy,Fall 2026,Industrials,Industrials -> Energy,https://www.kanopy-ai.com/,,none,,,,,,,0
+Keres,keres,Fall 2026,Industrials,Industrials -> Defense,https://www.keresaero.com/,,none,,,,,,,0
+Kiwi,kiwi,Fall 2026,B2B,B2B -> Operations,https://withkiwi.ai/,,none,,,,,,,0
+Lantern AI,lantern-ai,Fall 2026,B2B,B2B -> Human Resources,https://lantern.md,,none,,,,,,,0
+Lark,lark-2,Fall 2026,Industrials,Industrials,https://larkagents.com,,none,,,,,,,0
+Latent,trylatent,Fall 2026,B2B,B2B,http://runlatent.ai/,https://runlatent.ai/pricing,public,hybrid,299,USD,true,false,true,10
+Letter,letter-dev,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://letter.dev,https://letter.dev/pricing,public,hybrid,100,USD,false,false,true,16
+Libra Robotics,libra-robotics,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.librabots.com/,,none,,,,,,,0
+Light Anchor,light-anchor,Fall 2026,Consumer,Consumer,https://lightanchor.ai,,none,,,,,,,0
+Limnion,limnion,Fall 2026,B2B,B2B -> Infrastructure,https://limnion.ai,,none,,,,,,,0
+Liquid Energy,liquid-energy,Fall 2026,Industrials,Industrials -> Energy,https://www.liquidenergy.world,,none,,,,,,,0
+Lux Foods,lux-foods,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.luxfoods.xyz,,none,,,,,,,0
+Lyon,lyon,Fall 2026,B2B,B2B -> Analytics,https://lyon.so,,none,,,,,,,0
+Mantle Machines,mantle-machines,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.mantlemachines.com/,,none,,,,,,,0
+Maritime,maritime,Fall 2026,B2B,B2B -> Infrastructure,https://maritime.sh/,https://maritime.sh/pricing,public,hybrid,20,USD,false,true,false,10
+Melty,melty-gg,Fall 2026,Consumer,Consumer -> Gaming,https://www.melty.gg,,none,,,,,,,0
+Metalcraft,metalcraft,Fall 2026,B2B,B2B,https://metalcraft.ai,,none,,,,,,,0
+Micora,micora,Fall 2026,Industrials,Industrials -> Energy,https://micora.com,,none,,,,,,,0
+Mirrors,mirrors,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://www.mirrors.dev,https://mirrors.dev/pricing,public,hybrid,299,USD,true,false,true,4
+Mnemonic Labs,mnemonic-labs,Fall 2026,B2B,B2B,https://mnemoniclabs.ai/,,none,,,,,,,0
+Mogura,mogura,Fall 2026,B2B,B2B,https://mogura.ai/,,none,,,,,,,0
+Munito AI,munito-ai,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://munito.ai,https://munito.ai/pricing,public,hybrid,15,USD,true,true,true,10
+Native,native,Fall 2026,B2B,B2B -> Marketing,https://native.no/,https://native.no/pricing,public,subscription,79,USD,true,false,true,5
+Neomatter,neomatter,Fall 2026,B2B,B2B -> Legal,https://neomatter.com,,none,,,,,,,0
+Nines,nines,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://ninesrobotics.ai/,,none,,,,,,,0
+Nitroduck,nitroduck,Fall 2026,Industrials,Industrials -> Agriculture,https://nitroduck.tech/,,none,,,,,,,0
+Nodus Compute,nodus-compute,Fall 2026,B2B,B2B,https://www.nodus-compute.ai/,https://nodus-compute.ai/pricing/,public,usage-based,,,false,false,false,31
+Nutation Research,nutation-research,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.nutationresearch.com/,,none,,,,,,,0
+Nxtcure Labs,nxtcure-labs,Fall 2026,Healthcare,Healthcare -> Therapeutics,https://nxtcure.com,,none,,,,,,,0
+Oasive,oasive,Fall 2026,Fintech,Fintech -> Asset Management,https://www.oasive.ai,,none,,,,,,,0
+Obia,obia,Fall 2026,Real Estate and Construction,Real Estate and Construction -> Housing and Real Estate,https://obia.io/,,none,,,,,,,0
+ObsessionDB,obsessiondb,Fall 2026,B2B,B2B -> Infrastructure,https://obsessiondb.com,https://obsessiondb.com/pricing,public,contact sales,,,true,false,true,2
+Odin Robotics,odin-robotics,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://odin-robotics.com,,none,,,,,,,0
+Open Actuation,open-actuation,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://openactuation.com,,none,,,,,,,0
+OpenCrawl,opencrawl,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://getopencrawl.com,,none,,,,,,,0
+OpenHack,openhack,Fall 2026,B2B,B2B -> Security,https://openhack.com,https://openhack.com/pricing,public,contact sales,,,true,false,true,2
+OpenLake Technologies,openlake-technologies,Fall 2026,B2B,B2B,https://openlakehq.com,,none,,,,,,,0
+OpenScaffold,openscaffold,Fall 2026,B2B,B2B,https://openscaffold.ai,https://openscaffold.ai/pricing,public,unclear,,,true,false,false,1
+OpEra,opera,Fall 2026,B2B,B2B -> Supply Chain and Logistics,https://operatechnologies.com,,none,,,,,,,0
+Orca Aerospace,orca-aerospace,Fall 2026,Industrials,Industrials -> Aviation and Space,https://orcaaerospace.com/,,none,,,,,,,0
+Ordo Labs,ordo-labs,Fall 2026,Healthcare,Healthcare -> Drug Discovery and Delivery,https://ordolabs.ai/,,none,,,,,,,0
+Organizely,organizely,Fall 2026,B2B,B2B -> Supply Chain and Logistics,https://organizely.io/,,none,,,,,,,0
+Orgo,orgo,Fall 2026,B2B,B2B -> Infrastructure,https://www.orgo.ai,,none,,,,,,,0
+ORO AI,oro-ai,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://www.oroagents.com,,none,,,,,,,0
+Outworld Labs,outworld-labs,Fall 2026,B2B,B2B,https://outworldlabs.com,,none,,,,,,,0
+Papaya,papaya,Fall 2026,B2B,B2B,https://papaya.fyi/,https://papaya.fyi/pricing,public,subscription,500,USD,true,false,true,3
+Particularity,particularity,Fall 2026,Government,Government,https://particularity.io,,none,,,,,,,0
+Perceptual Labs,perceptual-labs,Fall 2026,B2B,B2B -> Infrastructure,https://www.perceptuallabs.com/,,none,,,,,,,0
+Perit.AI,peritai,Fall 2026,B2B,B2B,https://www.perit.ai/,https://perit.ai/pricing,contact,contact sales,,,false,false,true,1
+Petrichor,petrichor,Fall 2026,B2B,B2B,https://petrichorbio.com/,,none,,,,,,,0
+Phone Harness,phone-harness,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://phone-harness.com/,,none,,,,,,,0
+Plek AI,plek-ai,Fall 2026,B2B,B2B,https://www.plek.ai/,,none,,,,,,,0
+Ploid,ploid,Fall 2026,B2B,B2B -> Sales,https://ploid.com,https://ploid.com/pricing,public,hybrid,200,USD,false,false,true,5
+Plover Labs,plover-labs,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://ploverlabs.ai/,,none,,,,,,,0
+Polemos Industries,polemos-industries,Fall 2026,Industrials,Industrials -> Defense,https://polemosindustries.com/,,none,,,,,,,0
+Pomerado,pomerado,Fall 2026,B2B,B2B -> Infrastructure,https://www.pomerado.ai,,none,,,,,,,0
+Praxis,praxis,Fall 2026,B2B,B2B -> Legal,https://runpraxis.ai,,none,,,,,,,0
+Preload,preload,Fall 2026,Healthcare,Healthcare -> Medical Devices,https://preload.ai,,none,,,,,,,0
+Primordiant,primordiant,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://primordiant.com,https://www.primordiant.com/pricing,public,hybrid,20,USD,true,false,true,4
+Proto,proto,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://www.prototypes.fun/,,none,,,,,,,0
+Quippy,quippy,Fall 2026,Consumer,Consumer,https://quippyapp.com,,none,,,,,,,0
+Quivly AI,quivly-ai,Fall 2026,B2B,B2B,https://www.quivly.ai/,https://www.quivly.ai/pricing,public,subscription,500,USD,false,true,true,3
+RATLOG,ratlog,Fall 2026,Industrials,Industrials -> Aviation and Space,https://www.ratlog.space/,,none,,,,,,,0
+Raven,ravenphone,Fall 2026,Consumer,Consumer -> Consumer Electronics,https://ravenphone.com,,none,,,,,,,0
+Reason,reason,Fall 2026,B2B,B2B -> Productivity,https://reason.bot,https://reason.bot/pricing,public,per seat,40,USD,true,true,false,3
+Reconero,reconero,Fall 2026,Government,Government,https://reconero.com,,none,,,,,,,0
+Redoubt Insurance,redoubt-insurance,Fall 2026,Fintech,Fintech -> Insurance,https://www.redoubt.insure,,none,,,,,,,0
+Reific,reific,Fall 2026,B2B,B2B -> Infrastructure,https://www.reific.com/,,none,,,,,,,0
+Repovive,repovive,Fall 2026,B2B,B2B,https://research.repovive.com,,none,,,,,,,0
+Resin Technologies,resin-technologies,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://resintechnologies.com/,,none,,,,,,,0
+Rezora IO,rezora-io,Fall 2026,B2B,B2B -> Operations,https://rezora.io/,https://rezora.io/pricing,public,hybrid,289,USD,false,false,false,3
+Rhem Labs,rhem-labs,Fall 2026,Healthcare,Healthcare -> Consumer Health and Wellness,https://rhem.ai,,none,,,,,,,0
+RightNow,rightnow,Fall 2026,B2B,B2B -> Infrastructure,https://www.rightnowai.co,https://www.rightnowai.co/pricing,contact,contact sales,,,,,,0
+River,rivereditor,Fall 2026,B2B,B2B,https://meetriver.com/,https://meetriver.com/pricing,public,per seat,14,USD,true,false,false,5
+Rodeo Robotics,rodeo-robotics,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://www.rodeorobotics.com/,,none,,,,,,,0
+Roma,roma,Fall 2026,B2B,B2B -> Productivity,https://roma.app,,none,,,,,,,0
+Routant,routant,Fall 2026,B2B,B2B -> Infrastructure,https://routant.ai/,,none,,,,,,,0
+RouterPlus,routerplus,Fall 2026,B2B,B2B,https://routerplus.com,,none,,,,,,,0
+Runtime,runtime-si,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://runtime.si/,,none,,,,,,,0
+Ryhla,ryhla,Fall 2026,Industrials,Industrials -> Energy,https://ryhla.ai,,none,,,,,,,0
+Rystic,rystic,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://rystic.ai,https://www.rystic.ai/pricing,public,hybrid,89.99,USD,true,true,true,4
+Saccade,saccade,Fall 2026,Healthcare,Healthcare -> Consumer Health and Wellness,https://saccade.health,,none,,,,,,,0
+SE3 Labs,se3-labs,Fall 2026,B2B,B2B,https://se3labs.ai,,none,,,,,,,0
+Sentient OS,sentient-os,Fall 2026,B2B,B2B -> Productivity,https://sentient-os.ai,,none,,,,,,,0
+Shepherd Robotics,shepherd-robotics,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://shepherdrobotics.ai/,,none,,,,,,,0
+Shire Intelligence,shire-intelligence,Fall 2026,B2B,B2B,https://shireintelligence.com/,,none,,,,,,,0
+Silica,silica,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://silicamachines.com/,,none,,,,,,,0
+Simantic,simantic,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://simantic.com,https://simantic.com/pricing,public,subscription,100,USD,true,false,true,3
+Simulithic,simulithic,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://simulithic.com,https://www.simulithic.com/pricing,contact,contact sales,,,false,false,true,3
+Sinter,sinter-systems,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://sinter.systems,,none,,,,,,,0
+Sintropix,sintropix,Fall 2026,B2B,B2B -> Finance and Accounting,https://sintropix.com/,,none,,,,,,,0
+Sona8,sona8,Fall 2026,B2B,B2B -> Operations,https://sona8.com,,none,,,,,,,0
+Spacesheep,spacesheep,Fall 2026,B2B,B2B -> Productivity,https://spacesheep.dev/,https://spacesheep.dev/plans,public,hybrid,4.5,USD,true,false,true,5
+Spine,spine,Fall 2026,B2B,B2B -> Human Resources,https://www.joinspine.ai/,,none,,,,,,,0
+Stacktrace,stacktrace,Fall 2026,B2B,B2B -> Infrastructure,https://stacktrace.ai,https://stacktrace.ai/pricing/,public,contact sales,,,true,false,true,3
+STASIS,stasis,Fall 2026,Consumer,Consumer -> Consumer Electronics,https://www.wearstasis.com/,,none,,,,,,,0
+Streamline Systems,streamline-systems,Fall 2026,Industrials,Industrials -> Defense,https://streamlinesystems.ltd/,,none,,,,,,,0
+Summer Engine,summer-engine,Fall 2026,Consumer,Consumer -> Gaming,https://www.summerengine.com,https://www.summerengine.com/pricing,public,subscription,20,USD,true,false,false,4
+Super Powers Mobility (SPM),super-powers-mobility-spm,Fall 2026,Industrials,Industrials -> Defense,https://www.spm.us,,none,,,,,,,0
+Superserve,superserve,Fall 2026,B2B,B2B -> Infrastructure,https://superserve.ai,https://www.superserve.ai/pricing/,public,hybrid,20,USD,false,true,true,6
+Sutrix,sutrix,Fall 2026,Healthcare,Healthcare -> Healthcare IT,https://www.sutrix.ai/,,none,,,,,,,0
+Synara,synara,Fall 2026,B2B,B2B -> Analytics,https://synaraops.com,,none,,,,,,,0
+Taan.ai,taanai,Fall 2026,B2B,B2B,https://taan.ai/,https://taan.ai/pricing,public,subscription,15,USD,false,false,true,3
+Talos,talos-us,Fall 2026,Industrials,Industrials -> Energy,https://www.talos-us.com/,,none,,,,,,,0
+Telamont,telamont,Fall 2026,Real Estate and Construction,Real Estate and Construction -> Construction,https://telamont.com,,none,,,,,,,0
+Terse,useterse,Fall 2026,B2B,B2B -> Infrastructure,https://www.useterse.ai/,https://www.useterse.ai/pricing,public,usage-based,,,false,false,false,2
+The Agentic Data Co.,the-agentic-data-co,Fall 2026,B2B,B2B,https://theagenticdatacompany.com,,none,,,,,,,0
+The Company Company,the-company-company,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://www.thecompany.company,,none,,,,,,,0
+The Subvocal Company,the-subvocal-company,Fall 2026,Consumer,Consumer -> Consumer Electronics,https://subvocal.company,,none,,,,,,,0
+Theo,theo,Fall 2026,B2B,B2B -> Marketing,https://theo.site/,https://theo.site/pricing,public,subscription,29.99,USD,false,true,true,4
+Theseus Robotics,theseus-robotics,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://theseus.bot/,,none,,,,,,,0
+Tilion,tilion,Fall 2026,B2B,B2B -> Infrastructure,https://tilion.com,https://tilion.com/pricing,public,hybrid,40,USD,true,false,true,8
+Tilo,tilo,Fall 2026,B2B,B2B -> Infrastructure,https://tilo.so,,none,,,,,,,0
+Tire Swing,tire-swing,Fall 2026,B2B,B2B,https://gettireswing.com,,none,,,,,,,0
+Topos,topos,Fall 2026,B2B,B2B,https://www.toposlab.com,,none,,,,,,,0
+Trepo,trepo,Fall 2026,Consumer,Consumer,https://hellotrepo.com/,,none,,,,,,,0
+TrueMile,truemile,Fall 2026,B2B,B2B -> Supply Chain and Logistics,https://TrueMile.AI/,,none,,,,,,,0
+twentyfour26,twentyfour26,Fall 2026,Industrials,Industrials -> Manufacturing and Robotics,https://twentyfour26.com/,,none,,,,,,,0
+UXDuck,uxduck,Fall 2026,Industrials,Industrials -> Drones,https://uxduck.com,https://uxduck.com/pricing,public,contact sales,,,true,false,true,3
+Veeza AI,veeza-ai,Fall 2026,Consumer,"Consumer -> Travel, Leisure and Tourism",https://veeza.ai,,none,,,,,,,0
+Verdun,verdun,Fall 2026,B2B,B2B -> Security,https://verdun.ai,,none,,,,,,,0
+Verno,verno,Fall 2026,Industrials,Industrials,https://verno-ai.com,,none,,,,,,,0
+Versine,versine,Fall 2026,Fintech,Fintech -> Consumer Finance,https://versine.com?utm_source=ycombinator,,none,,,,,,,0
+Vexo,vexo,Fall 2026,Consumer,Consumer -> Consumer Electronics,https://www.vexoai.com/,,none,,,,,,,0
+Viraj Aero,viraj-aero,Fall 2026,Industrials,Industrials -> Energy,https://www.viraj-aero.com/,,none,,,,,,,0
+Volaren,volaren,Fall 2026,Fintech,Fintech -> Asset Management,https://www.volaren.com,,none,,,,,,,0
+Vorelios,vorelios,Fall 2026,Industrials,Industrials,https://vorelios.com,,none,,,,,,,0
+Vorflux,vorflux,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://vorflux.ai,https://vorflux.com/pricing,public,usage-based,,,true,false,true,7
+Vouch,vouchwealth,Fall 2026,Fintech,Fintech -> Consumer Finance,https://vouchwealth.com/,,none,,,,,,,0
+Voyager,voyager,Fall 2026,B2B,B2B -> Marketing,https://voyager.so,https://voyager.so/pricing,public,subscription,19,USD,true,false,true,6
+Vyra,vyra,Fall 2026,Consumer,Consumer -> Content,https://usevyra.com,https://www.usevyra.com/pricing,public,subscription,24,USD,false,true,false,4
+Wingman Law,wingman-law,Fall 2026,B2B,B2B -> Legal,https://www.wingmanlaw.com,,none,,,,,,,0
+Workers IO,workers-io,Fall 2026,B2B,"B2B -> Engineering, Product and Design",https://workers.io,,none,,,,,,,0
+Yam,yam,Fall 2026,Consumer,Consumer -> Gaming,https://hiyam.ai/,https://www.hiyam.ai/pricing,public,subscription,9.99,USD,true,false,false,9

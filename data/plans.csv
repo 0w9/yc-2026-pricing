@@ -1,0 +1,1072 @@
+company,slug,batch,pricing_url,plan_name,price,currency,billing_period,price_unit,annual_price,free_tier,free_trial,contact_sales,is_base_plan
+21st,21st,Winter 2026,https://21st.dev/pricing,Builder,8,USD,month,per month,6,false,false,false,true
+21st,21st,Winter 2026,https://21st.dev/pricing,Builder + AI,20,USD,month,per month,15,false,false,false,true
+21st,21st,Winter 2026,https://21st.dev/pricing,Team,10,USD,month,per seat / month,7.5,false,false,false,true
+21st,21st,Winter 2026,https://21st.dev/pricing,Free,0,USD,,forever,,true,false,false,true
+21st,21st,Winter 2026,https://21st.dev/pricing,Team + AI,,USD,,"per seat / month, billed yearly",18.75,false,false,false,true
+21st,21st,Winter 2026,https://21st.dev/pricing,AI credit pack (+100 credits),5,USD,usage,per 100 credits,,false,false,false,false
+Agentic Fabriq,agentic-fabriq,Winter 2026,https://www.agenticfabriq.com/pricing,Free,,,,,,true,false,false,true
+Agentic Fabriq,agentic-fabriq,Winter 2026,https://www.agenticfabriq.com/pricing,Launch,50,USD,month,,,false,false,false,true
+Agentic Fabriq,agentic-fabriq,Winter 2026,https://www.agenticfabriq.com/pricing,Growth,300,USD,month,,,false,false,false,true
+Agentic Fabriq,agentic-fabriq,Winter 2026,https://www.agenticfabriq.com/pricing,Enterprise,,,,,,false,false,true,true
+Agentic Fabriq,agentic-fabriq,Winter 2026,https://www.agenticfabriq.com/pricing,Additional calls (add-on),2,USD,usage,"10,000 calls",,false,false,false,false
+Agentmart,agentmart,Winter 2026,https://agentmart.to/pricing,Free,,,,,,true,false,false,true
+Agentmart,agentmart,Winter 2026,https://agentmart.to/pricing,"Top-up pack — 1,000 credits",1,USD,one-time,pack,,false,false,false,false
+Agentmart,agentmart,Winter 2026,https://agentmart.to/pricing,"Top-up pack — 5,000 credits (Most popular)",5,USD,one-time,pack,,false,false,false,false
+Agentmart,agentmart,Winter 2026,https://agentmart.to/pricing,"Top-up pack — 10,000 credits",10,USD,one-time,pack,,false,false,false,false
+Autumn,autumn-ai,Winter 2026,https://www.autumn.ai/pricing,Hobby,20,USD,month,month,,false,false,false,true
+Autumn,autumn-ai,Winter 2026,https://www.autumn.ai/pricing,Growth,75,USD,month,month,,false,false,false,true
+Autumn,autumn-ai,Winter 2026,https://www.autumn.ai/pricing,Scale,280,USD,month,month,,false,false,false,true
+Autumn,autumn-ai,Winter 2026,https://www.autumn.ai/pricing,PMF,850,USD,month,month,,false,false,false,true
+Autumn,autumn-ai,Winter 2026,https://www.autumn.ai/pricing,Ultra,2400,USD,month,month,,false,false,false,true
+Autumn,autumn-ai,Winter 2026,https://www.autumn.ai/pricing,Enterprise,,,,,,false,false,true,true
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Specs Core,150,GBP,month,,,false,false,false,true
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Specs Pro,350,GBP,month,,,false,false,false,true
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Specs Team,500,GBP,month,,,false,false,false,true
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Core,200,GBP,month,,,false,false,false,true
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Pro,500,GBP,month,,,false,false,false,true
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Team,700,GBP,month,,,false,false,false,true
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Enterprise,,,,,,false,false,true,true
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Specs Core extra licence add-on,100,GBP,month,,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Specs Pro extra licence add-on,80,GBP,month,,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Specs Team extra licence add-on,60,GBP,month,,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Core extra Spec + Suite licence add-on,150,GBP,month,,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Pro extra Spec + Suite licence add-on,110,GBP,month,,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Team extra Spec + Suite licence add-on,90,GBP,month,,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Pro Suite seat add-on,30,GBP,month,seat,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Team Suite seat add-on,30,GBP,month,seat,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Pro Timesheet seat add-on,10,GBP,month,seat,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Full Suite Team Timesheet seat add-on,8,GBP,month,seat,,false,false,false,false
+Avoice,avoice,Winter 2026,https://www.avoice.co/pricing,Suite (without specification writing),55,GBP,month,person,,false,false,false,false
+Bubble Lab,bubble-lab,Winter 2026,https://bubblelab.ai/pricing,Gather,99,USD,month,,,false,false,false,true
+Bubble Lab,bubble-lab,Winter 2026,https://bubblelab.ai/pricing,Build,499,USD,month,,,false,true,false,true
+Bubble Lab,bubble-lab,Winter 2026,https://bubblelab.ai/pricing,Engage,799,USD,month,,,false,true,false,true
+Bubble Lab,bubble-lab,Winter 2026,https://bubblelab.ai/pricing,Enterprise,1499,USD,month,,,false,false,false,true
+Bubble Lab,bubble-lab,Winter 2026,https://bubblelab.ai/pricing,1% of payments processed,1,USD,usage,% of payments processed,,false,false,false,false
+Bubble Lab,bubble-lab,Winter 2026,https://bubblelab.ai/pricing,MCP full access add-on,99,USD,month,,,false,false,false,false
+Bubble Lab,bubble-lab,Winter 2026,https://bubblelab.ai/pricing,MCP for members: read add-on,99,USD,month,,,false,false,false,false
+Bubble Lab,bubble-lab,Winter 2026,https://bubblelab.ai/pricing,MCP for members: actions add-on,149,USD,month,,,false,false,false,false
+Byteport,byteport,Winter 2026,https://byteport.com/pricing,Growth,500,USD,month,per month,425,false,false,false,true
+Byteport,byteport,Winter 2026,https://byteport.com/pricing,Enterprise,,,,per month,,false,false,true,true
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Developer,0,USD,month,month,,true,false,false,true
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Enterprise,,,,,,false,false,true,true
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Indexing overage,0.02,USD,usage,per credit,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Backup Protection + Storage,0.44,USD,usage,"per 1,000 credits stored per month",,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Reranking,0.05,USD,usage,per 1M tokens,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Text Page,0.01,USD,usage,per page,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Spreadsheet Page,0.01,USD,usage,per page,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Basic Page,0.02,USD,usage,per page,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Advanced Page,0.05,USD,usage,per page,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Image,0.01,USD,usage,per image,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Audio,0.1,USD,usage,per minute,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Video,0.4,USD,usage,per minute,,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Email,0.01,USD,usage,"per 3,000 characters (plus attachments)",,false,false,false,false
+Captain,captain,Winter 2026,https://www.captain.dev/pricing,Copy Collection,0.2,USD,usage,per copy,,false,false,false,false
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Lite,8,USD,month,per month,96,false,false,false,true
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Lite — first-month promo,5,USD,month,first month,,false,false,false,false
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Lite (Mac app),0,USD,,,,true,false,false,true
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Starter,29,USD,month,per month,240,false,false,false,true
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Starter — first-month promo,9,USD,month,first month,,false,false,false,false
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Creator,59,USD,month,per month,468,false,false,false,true
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Creator — first-month promo,30,USD,month,first month,,false,false,false,false
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Pro,175,USD,month,per month,1500,false,false,false,true
+Cardboard,cardboard,Winter 2026,https://www.cardboard.ai/pricing,Pro — first-month promo,89,USD,month,first month,,false,false,false,false
+Caretta,caretta,Winter 2026,https://caretta.so/pricing,Basic,0,USD,,,,true,false,false,true
+Caretta,caretta,Winter 2026,https://caretta.so/pricing,Pro,99,USD,month,per seat,,false,false,false,true
+Caretta,caretta,Winter 2026,https://caretta.so/pricing,Enterprise,,,,per team,,false,false,true,true
+Carrot Labs,carrot-labs,Winter 2026,https://superpenguin.ai/pricing,Free,0,USD,month,,,true,false,false,true
+Carrot Labs,carrot-labs,Winter 2026,https://superpenguin.ai/pricing,Growth,30,USD,month,,,false,true,false,true
+Carrot Labs,carrot-labs,Winter 2026,https://superpenguin.ai/pricing,Pro,200,USD,month,,,false,true,false,true
+Carrot Labs,carrot-labs,Winter 2026,https://superpenguin.ai/pricing,Enterprise,,USD,,,,false,false,true,true
+Chamber,chamber,Winter 2026,https://www.usechamber.io/pricing,Custom,,,,,,false,false,true,true
+CodeWisp,codewisp,Winter 2026,https://codewisp.ai/pricing,Free,0,USD,month,,,true,false,false,true
+CodeWisp,codewisp,Winter 2026,https://codewisp.ai/pricing,Creator,19,USD,month,,192,false,false,false,true
+CodeWisp,codewisp,Winter 2026,https://codewisp.ai/pricing,Pro,29,USD,month,,300,false,false,false,true
+CodeWisp,codewisp,Winter 2026,https://codewisp.ai/pricing,Enterprise,,,,,,false,false,true,true
+Compresr,compresr,Winter 2026,https://compresr.ai/pricing,Enterprise,,,,,,false,false,true,true
+Didit,didit,Winter 2026,https://didit.me/pricing/,Free,0,USD,month,month,,true,false,false,true
+Didit,didit,Winter 2026,https://didit.me/pricing/,Growth,99,USD,month,month,1128,false,false,false,true
+Didit,didit,Winter 2026,https://didit.me/pricing/,Scale,299,USD,month,month,3408,false,true,false,true
+Didit,didit,Winter 2026,https://didit.me/pricing/,Enterprise,15000,USD,year,year,,false,false,true,true
+Didit,didit,Winter 2026,https://didit.me/pricing/,Full ID check (KYC),0.33,USD,usage,per finished session,,false,false,false,false
+Didit,didit,Winter 2026,https://didit.me/pricing/,AML screening,0.2,USD,usage,per person or company,,false,false,false,false
+Didit,didit,Winter 2026,https://didit.me/pricing/,Business verification (KYB),2,USD,usage,"per company, starting from",,false,false,false,false
+Didit,didit,Winter 2026,https://didit.me/pricing/,Payment check,0.001,USD,usage,per payment after the allowance,,false,false,false,false
+Foreman,foreman,Winter 2026,https://foreman.co/pricing,Foreman,249,USD,month,per month,,false,true,false,true
+Foreman,foreman,Winter 2026,https://foreman.co/pricing,Additional seat (add-on),20,USD,month,per additional seat per month,,false,false,false,false
+Foreman,foreman,Winter 2026,https://foreman.co/pricing,Larger teams (custom quote),,,,,,false,false,true,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,NDA,250,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,"Order form, DPA, or BAA review",250,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,"Your paper, negotiated",1500,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,"A customer’s own paper, negotiated",2500,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,New document drafted,1000,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Commercial-terms questions,500,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Offer letter,500,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Confidentiality and IP assignment,500,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Separation agreement,500,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,SAFE review,500,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Priced round — SeriesSeed.com documents,10000,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Priced round — NVCA documents,25000,USD,one-time,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Buy-side M&A,,,,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Sell-side M&A,,,,,,false,false,false,true
+General Legal,general-legal,Winter 2026,https://general.legal/pricing,Forward Deployment Add-on,2500,USD,month,,,false,false,false,false
+Grade,grade,Winter 2026,https://usegrade.com/pricing,Free,0,USD,,,,true,false,false,true
+Grade,grade,Winter 2026,https://usegrade.com/pricing,Payout fee — 3% of payout,3,USD,usage,% of payout,,false,false,false,false
+Grade,grade,Winter 2026,https://usegrade.com/pricing,Payout fee — 4% of payout,4,USD,usage,% of payout,,false,false,false,false
+Grade,grade,Winter 2026,https://usegrade.com/pricing,Payout fee — 5% of payout,5,USD,usage,% of payout,,false,false,false,false
+Grade,grade,Winter 2026,https://usegrade.com/pricing,Enterprise,,,,,,false,false,true,true
+Laurence,laurence,Winter 2026,https://www.laurence.com/pricing,Laurence Insights,99,USD,month,,990,false,true,false,true
+Laurence,laurence,Winter 2026,https://www.laurence.com/pricing,Laurence Ads,,,,performance-based fee,,false,false,false,true
+Laurence,laurence,Winter 2026,https://www.laurence.com/pricing,Laurence Enterprise,,,,,,false,false,true,true
+Martini,martini,Winter 2026,https://www.martini.film/pricing,Indie,0,USD,,,,true,false,false,true
+Martini,martini,Winter 2026,https://www.martini.film/pricing,Pro,30,USD,month,,,false,false,false,true
+Martini,martini,Winter 2026,https://www.martini.film/pricing,Studio,150,USD,month,,,false,false,false,true
+Martini,martini,Winter 2026,https://www.martini.film/pricing,Enterprise,,,,,,false,false,true,true
+Martini,martini,Winter 2026,https://www.martini.film/pricing,Olive credit,0.1,USD,usage,olive,,false,false,false,false
+Martini,martini,Winter 2026,https://www.martini.film/pricing,Top-up,10,USD,one-time,100 olives,,false,false,false,false
+Mendral,mendral,Winter 2026,https://mendral.com/pricing,One plan,,,,team size,,false,false,true,true
+Moritz,moritz,Winter 2026,https://www.moritzlegal.com/pricing,"Commercial contract, up to 25 pages, your paper",750,USD,one-time,per document,,false,false,false,true
+Moritz,moritz,Winter 2026,https://www.moritzlegal.com/pricing,"Up to 25 pages third-party paper, or 25+ pages your paper",1500,USD,one-time,per document,,false,false,false,true
+Moritz,moritz,Winter 2026,https://www.moritzlegal.com/pricing,"25+ pages, third-party paper",2500,USD,one-time,per document,,false,false,false,true
+Moritz,moritz,Winter 2026,https://www.moritzlegal.com/pricing,Enterprise · for volume (from),250,USD,one-time,per matter,,false,false,false,true
+Opalite Health,opalite-health,Winter 2026,https://opalitehealth.com/pricing,Opalite (deployment-based pricing),,,,,,false,false,true,true
+Opalite Health,opalite-health,Winter 2026,https://opalitehealth.com/pricing,LanguageLine public pay-as-you-go audio rate (third-party benchmark),3.95,USD,usage,minute,,false,false,false,false
+RamAIn,ramain,Winter 2026,https://ramain.ai/pricing,Platform,1500,USD,month,"per month; includes 150,000 credits",,false,false,false,true
+RamAIn,ramain,Winter 2026,https://ramain.ai/pricing,Enterprise,,USD,,,,false,false,true,true
+RamAIn,ramain,Winter 2026,https://ramain.ai/pricing,Additional credits,0.01,USD,usage,per credit,,false,false,false,false
+RamAIn,ramain,Winter 2026,https://ramain.ai/pricing,Junior agent hour,8,USD,usage,per agent hour,,false,false,false,false
+RamAIn,ramain,Winter 2026,https://ramain.ai/pricing,Senior agent hour,10,USD,usage,per agent hour,,false,false,false,false
+RamAIn,ramain,Winter 2026,https://ramain.ai/pricing,Veteran agent hour,12,USD,usage,per agent hour,,false,false,false,false
+Rhizome AI,rhizome-ai,Winter 2026,https://rhizomeai.com/pricing,Free,0,USD,,,,true,false,false,true
+Rhizome AI,rhizome-ai,Winter 2026,https://rhizomeai.com/pricing,Project,400,USD,month,,,false,false,false,true
+Rhizome AI,rhizome-ai,Winter 2026,https://rhizomeai.com/pricing,Professional,4000,USD,year,,,false,false,false,true
+Rhizome AI,rhizome-ai,Winter 2026,https://rhizomeai.com/pricing,Business,30000,USD,year,,,false,false,true,true
+Rhizome AI,rhizome-ai,Winter 2026,https://rhizomeai.com/pricing,Enterprise,,,,,,false,false,true,true
+Salus,salus,Winter 2026,https://usesalus.ai/pricing,Pilot,500,USD,month,,,false,false,false,true
+Salus,salus,Winter 2026,https://usesalus.ai/pricing,Partner,2500,USD,month,,,false,false,false,true
+Salus,salus,Winter 2026,https://usesalus.ai/pricing,Enterprise,,,,,,false,false,true,true
+shortkit,shortkit,Winter 2026,https://www.shortkit.dev/pricing,Basic,,,,,,false,false,true,true
+shortkit,shortkit,Winter 2026,https://www.shortkit.dev/pricing,Scale,,,,,,false,false,true,true
+Sila,sila,Winter 2026,https://silahq.com/pricing,Free,0,USD,,,,true,false,false,true
+Sila,sila,Winter 2026,https://silahq.com/pricing,Sila Pro Workspace,40,USD,month,per seat,400,false,false,false,true
+Sila,sila,Winter 2026,https://silahq.com/pricing,Sila Max Workspace,100,USD,month,per seat,1000,false,false,false,true
+Sila,sila,Winter 2026,https://silahq.com/pricing,Enterprise,,,,per user,,false,false,true,true
+Sitefire,sitefire,Winter 2026,https://sitefire.ai/pricing,Lite,249,USD,month,per month,,false,true,false,true
+Sitefire,sitefire,Winter 2026,https://sitefire.ai/pricing,Pro,499,USD,month,per month,,false,true,false,true
+Sitefire,sitefire,Winter 2026,https://sitefire.ai/pricing,Enterprise,,,,,,false,false,true,true
+Skillsync,skillsync,Winter 2026,https://skillsync.com/pricing,Free,0,USD,,,,true,false,false,true
+Skillsync,skillsync,Winter 2026,https://skillsync.com/pricing,Teams,,,,,,false,false,true,true
+Skillsync,skillsync,Winter 2026,https://skillsync.com/pricing,Skillsync sale fee,10,USD,usage,% of sale,,false,false,false,false
+Sparkles,sparkles,Winter 2026,https://sparkles.dev/pricing,Free,0,USD,,100 credits,,true,false,false,true
+Sparkles,sparkles,Winter 2026,https://sparkles.dev/pricing,Credits,50,USD,month,500 credits,,false,false,false,true
+Sparkles,sparkles,Winter 2026,https://sparkles.dev/pricing,Enterprise,,,,,,false,false,true,true
+Tepali,tepali,Winter 2026,https://www.tepali.com/pricing,Tepali,,,,,,false,false,true,true
+Wideframe,wideframe,Winter 2026,https://try.wideframe.com/pricing/,Wideframe — first month promo,20,USD,month,first month,,false,false,false,false
+Wideframe,wideframe,Winter 2026,https://try.wideframe.com/pricing/,Wideframe,100,USD,month,,,false,false,false,true
+Wideframe,wideframe,Winter 2026,https://try.wideframe.com/pricing/,Enterprise,,,,per team,,false,false,true,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,"Local number, US or Canada",3,USD,usage,"per number, per month",,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,Number lookup,0.006,USD,usage,per lookup,,false,false,false,false
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,"Calls, your agent over webhook",0.13,USD,usage,"per minute, billed per second",,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,"Calls, hosted agent",0.22,USD,usage,"per minute, billed per second",,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,Call recording add-on,5,USD,usage,"per account, per month",,false,false,false,false
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,"SIP trunk, inbound",0.0037,USD,usage,per minute,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,"SIP trunk, outbound",0.0198,USD,usage,per minute,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,"SMS, outbound or inbound",0.02,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,"MMS, outbound or inbound",0.03,USD,usage,per message,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,RCS text,0.013,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,RCS media or rich card,0.031,USD,usage,per message,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,WhatsApp,0,USD,usage,per message,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Afghanistan,0.5,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Albania,0.13,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — American Samoa,0.21,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Andorra,0.17,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Angola,0.34,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Anguilla,0.27,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Antigua and Barbuda,0.27,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Argentina,0.12,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Armenia,0.33,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Aruba,0.31,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Australia,0.06,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,International SMS — Austria,0.15,USD,usage,per segment,,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,iMessage inbound-only line,150,USD,usage,"per line, per month",,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,iMessage dedicated line,250,USD,usage,"per line, per month",,false,false,false,true
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,iMessage specific area code add-on,75,USD,one-time,one time,,false,false,false,false
+AgentPhone,agentphone,Spring 2026,https://agentphone.ai/pricing,Enterprise,,,,,,false,false,true,true
+Amboras,amboras,Spring 2026,https://www.amboras.com/pricing,Free,0,USD,,,,true,true,false,true
+Amboras,amboras,Spring 2026,https://www.amboras.com/pricing,Basic,49,USD,month,per month,39,false,false,false,true
+Amboras,amboras,Spring 2026,https://www.amboras.com/pricing,Pro,105,USD,month,per month,84,false,false,false,true
+Amboras,amboras,Spring 2026,https://www.amboras.com/pricing,Advanced,299,USD,month,per month,239,false,false,false,true
+Amboras,amboras,Spring 2026,https://www.amboras.com/pricing,Plus,2499,USD,month,per month,,false,false,false,true
+Antinuous,antinuous,Spring 2026,https://antinuous.com/pricing,Free,0,USD,month,,,true,false,false,true
+Antinuous,antinuous,Spring 2026,https://antinuous.com/pricing,Pro,20,USD,month,,,false,true,false,true
+Antinuous,antinuous,Spring 2026,https://antinuous.com/pricing,Max,100,USD,month,,,false,false,false,true
+Antinuous,antinuous,Spring 2026,https://antinuous.com/pricing,Ultra,200,USD,month,,,false,false,false,true
+Ardent,ardent,Spring 2026,https://www.tryardent.com/pricing,Starter,0,USD,,,,true,false,false,true
+Ardent,ardent,Spring 2026,https://www.tryardent.com/pricing,Scale,250,USD,month,,,false,false,false,true
+Ardent,ardent,Spring 2026,https://www.tryardent.com/pricing,Enterprise,,,,,,false,false,true,true
+Ardent,ardent,Spring 2026,https://www.tryardent.com/pricing,Compute,0.4,USD,usage,CU-hr,,false,false,false,false
+Ardent,ardent,Spring 2026,https://www.tryardent.com/pricing,Storage,0.7,USD,usage,GB-mo,,false,false,false,false
+Arga Labs,arga-labs,Spring 2026,https://www.argalabs.com/pricing,Free,0,USD,month,,,true,false,false,true
+Arga Labs,arga-labs,Spring 2026,https://www.argalabs.com/pricing,Pro,1250,USD,month,,,false,false,false,true
+Arga Labs,arga-labs,Spring 2026,https://www.argalabs.com/pricing,Team,3500,USD,month,,,false,false,false,true
+Arga Labs,arga-labs,Spring 2026,https://www.argalabs.com/pricing,Enterprise,,,,,,false,false,true,true
+Armature,armature,Spring 2026,https://armature.tech/pricing,Growth,5000,USD,month,month,,false,false,false,true
+Armature,armature,Spring 2026,https://armature.tech/pricing,Free,0,USD,,,,true,false,false,true
+Armature,armature,Spring 2026,https://armature.tech/pricing,Free plan extra credits (overage),50,USD,usage,"1,000 credits",,false,false,false,false
+Armature,armature,Spring 2026,https://armature.tech/pricing,Custom,,,,,,false,false,true,true
+Aster,asterlab,Spring 2026,https://www.asterlab.ai/pricing,Free,0,USD,,,,true,false,false,true
+Aster,asterlab,Spring 2026,https://www.asterlab.ai/pricing,Pro,20,USD,month,,,false,false,false,true
+Aster,asterlab,Spring 2026,https://www.asterlab.ai/pricing,Max,100,USD,month,,,false,false,false,true
+Aster,asterlab,Spring 2026,https://www.asterlab.ai/pricing,Enterprise,,,,,,false,false,true,true
+Avea Robotics,avea-robotics,Spring 2026,https://www.avearobotics.com/pricing,Demo,0,USD,month,,,true,false,false,true
+Avea Robotics,avea-robotics,Spring 2026,https://www.avearobotics.com/pricing,Deploy,200,USD,month,per robot,,false,false,false,true
+Avea Robotics,avea-robotics,Spring 2026,https://www.avearobotics.com/pricing,Deploy teleop,0.9,USD,usage,per teleop hour,,false,false,false,false
+Avea Robotics,avea-robotics,Spring 2026,https://www.avearobotics.com/pricing,Scale,,,,,,false,false,true,true
+CharacterQuilt,characterquilt,Spring 2026,https://www.characterquilt.com/pricing,Campaigns,,,,,,false,false,true,true
+CharacterQuilt,characterquilt,Spring 2026,https://www.characterquilt.com/pricing,AI Marketing Team,,,,,,false,false,true,true
+CharacterQuilt,characterquilt,Spring 2026,https://www.characterquilt.com/pricing,Enterprise,,,,,,false,false,true,true
+Chert,chert,Spring 2026,https://chert.dev/pricing,Free,0,USD,,24-hour trial,,true,true,false,true
+Chert,chert,Spring 2026,https://chert.dev/pricing,Shared,25,USD,month,,,false,false,false,true
+Chert,chert,Spring 2026,https://chert.dev/pricing,Dedicated,250,USD,month,per line,,false,false,false,true
+Clara,clara-2,Spring 2026,https://askclara.com/pricing,Basic,25,USD,month,,,false,false,false,true
+Clara,clara-2,Spring 2026,https://askclara.com/pricing,Standard,50,USD,month,,,false,false,false,true
+Clara,clara-2,Spring 2026,https://askclara.com/pricing,Concierge,150,USD,month,,,false,false,false,true
+Current,current,Spring 2026,https://joincurrent.io/pricing,Free,0,USD,,,0,true,false,false,true
+Current,current,Spring 2026,https://joincurrent.io/pricing,Cloud,20,USD,month,a month and up,16,false,false,false,true
+Current,current,Spring 2026,https://joincurrent.io/pricing,Rented cloud machines (past the credit),0.5,USD,usage,per machine hour,,false,false,false,false
+Drafted,drafted,Spring 2026,https://www.drafted.ai/pricing,Free,0,USD,,,,true,false,false,true
+Drafted,drafted,Spring 2026,https://www.drafted.ai/pricing,Dreamer,9.99,USD,month,,,false,false,false,true
+Drafted,drafted,Spring 2026,https://www.drafted.ai/pricing,Pro,124.99,USD,month,,,false,false,false,true
+Drafted,drafted,Spring 2026,https://www.drafted.ai/pricing,Pro Scale,249.99,USD,month,,,false,false,false,true
+Dreach,dreach,Spring 2026,https://dreach.ai/pricing,Per recruiter,,,,per recruiter,,false,false,true,true
+Eightsend (formerly CentralComs),eightsend,Spring 2026,https://eightsend.com/eightsend/pricing,Starter,20,USD,month,,,false,true,false,true
+Eightsend (formerly CentralComs),eightsend,Spring 2026,https://eightsend.com/eightsend/pricing,Pro,149,USD,month,,,false,true,false,true
+Eightsend (formerly CentralComs),eightsend,Spring 2026,https://eightsend.com/eightsend/pricing,Scale,249,USD,month,,,false,true,false,true
+Eightsend (formerly CentralComs),eightsend,Spring 2026,https://eightsend.com/eightsend/pricing,Free trial,0,USD,,,,false,true,false,false
+Eightsend (formerly CentralComs),eightsend,Spring 2026,https://eightsend.com/eightsend/pricing,"Top-up add-on — 2,500 credits",25,USD,usage,"2,500 credits",,false,false,false,false
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Hobby,0,EUR,month,month,,true,false,false,true
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Pro,20,EUR,month,month,,false,false,false,true
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Enterprise,,EUR,,,,false,false,true,true
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Fluid 1,0.05,EUR,usage,per minute of conversation,,false,false,false,false
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Kugel 3.5,0.0525,EUR,usage,per minute of generated audio,,false,false,false,false
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Kugel 3,0.07,EUR,usage,per minute of generated audio,,false,false,false,false
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Kugel Ear 1,0.48,EUR,usage,per hour of audio,,false,false,false,false
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Clarity,0.0015,EUR,usage,per minute of input audio,,false,false,false,false
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Pro call minutes,0.05,EUR,usage,per minute,,false,false,false,false
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Pro calls beyond concurrency limit,0.1,EUR,usage,per minute,,false,false,false,false
+elbic (formerly KugelAudio),elbic,Spring 2026,https://elbic.com/pricing/,Pro elbic phone number,2,EUR,month,per phone number each month,,false,false,false,false
+GBrain,gbrain,Spring 2026,https://gbrain.io/pricing,Personal,49,USD,month,,,false,false,false,true
+GBrain,gbrain,Spring 2026,https://gbrain.io/pricing,Team,199,USD,month,,,false,false,false,true
+GBrain,gbrain,Spring 2026,https://gbrain.io/pricing,Enterprise,,,,,,false,false,true,true
+Harbor,runharbor,Spring 2026,https://runharbor.com/pricing,Academic & Non-Profit,0,USD,,,,true,false,false,true
+Harbor,runharbor,Spring 2026,https://runharbor.com/pricing,Commercial Study,2000,USD,month,,,false,false,false,true
+Harbor,runharbor,Spring 2026,https://runharbor.com/pricing,Enterprise / CRO,,,,,,false,false,true,true
+"HEVN, inc",hevn-inc,Spring 2026,https://gethevn.com/pricing,Basic Plan,25,USD,month,per month,,false,false,false,true
+"HEVN, inc",hevn-inc,Spring 2026,https://gethevn.com/pricing,HEVN Pro,89,USD,month,per month,,false,false,false,true
+"HEVN, inc",hevn-inc,Spring 2026,https://gethevn.com/pricing,Enterprise Plan,,,,,,false,false,true,true
+Hyper,hyper-4,Spring 2026,https://heyhyper.ai/pricing,Free,0,USD,,,,true,false,false,true
+Hyper,hyper-4,Spring 2026,https://heyhyper.ai/pricing,Snap,25,USD,month,,,false,false,false,true
+Hyper,hyper-4,Spring 2026,https://heyhyper.ai/pricing,Crackle,100,USD,month,,,false,false,false,true
+Hyper,hyper-4,Spring 2026,https://heyhyper.ai/pricing,Pop,225,USD,month,,,false,false,false,true
+Hyper,hyper-4,Spring 2026,https://heyhyper.ai/pricing,Enterprise,,,,,,false,false,true,true
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Free,0,USD,,,,true,false,false,true
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Pro,20,USD,month,,,false,false,false,true
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Builder,100,USD,month,,,false,false,false,true
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Team,500,USD,month,,,false,false,false,true
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Enterprise,,,,,,false,false,true,true
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,vCPU,0.004,USD,usage,vCPU / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Memory,0.0022,USD,usage,GiB / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Storage,0.0001,USD,usage,GiB / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Egress,0.02,USD,usage,GiB,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,NVIDIA H100 PCIe,3,USD,usage,GPU / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,NVIDIA RTX PRO 6000 Blackwell Server Edition,2.69,USD,usage,GPU / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,NVIDIA A100-SXM4-40GB,2.09,USD,usage,GPU / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,NVIDIA GeForce RTX 5090,0.99,USD,usage,GPU / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,NVIDIA L4,0.64,USD,usage,GPU / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Tesla T4,0.49,USD,usage,GPU / hour,,false,false,false,false
+InstaBox,instabox,Spring 2026,https://instabox.sh/pricing,Mac,0.5,USD,usage,Mac / hour,,false,false,false,false
+Interfaze,interfaze,Spring 2026,https://interfaze.ai/pricing,Interfaze 1 — Input,1.5,USD,usage,MTok,,false,false,false,true
+Interfaze,interfaze,Spring 2026,https://interfaze.ai/pricing,Interfaze 1 — Output,3.5,USD,usage,MTok,,false,false,false,true
+Interfaze,interfaze,Spring 2026,https://interfaze.ai/pricing,Interfaze 1.1 Lite — Input,0.85,USD,usage,MTok,,false,false,false,true
+Interfaze,interfaze,Spring 2026,https://interfaze.ai/pricing,Interfaze 1.1 Lite — Output,1.5,USD,usage,MTok,,false,false,false,true
+Interfaze,interfaze,Spring 2026,https://interfaze.ai/pricing,Enterprise,,,,,,false,false,true,true
+Inth,inth,Spring 2026,https://inth.com/pricing,Free,0,USD,month,per month,0,true,false,false,true
+Inth,inth,Spring 2026,https://inth.com/pricing,Starter,36,USD,month,per month,29,false,false,false,true
+Inth,inth,Spring 2026,https://inth.com/pricing,Pro,124,USD,month,per month,99,false,false,false,true
+Inth,inth,Spring 2026,https://inth.com/pricing,Business,624,USD,month,per month,499,false,false,false,true
+Inth,inth,Spring 2026,https://inth.com/pricing,Enterprise,,,,,,false,false,true,true
+Inth,inth,Spring 2026,https://inth.com/pricing,Starter extra consent sessions overage,10,USD,usage,"per 1,000 extra consent sessions",,false,false,false,false
+Inth,inth,Spring 2026,https://inth.com/pricing,Pro extra consent sessions overage,7,USD,usage,"per 1,000 extra consent sessions",,false,false,false,false
+Inth,inth,Spring 2026,https://inth.com/pricing,Business extra consent sessions overage,5,USD,usage,"per 1,000 extra consent sessions",,false,false,false,false
+Inth,inth,Spring 2026,https://inth.com/pricing,Additional AI Credits,0.1,USD,usage,per AI Credit,,false,false,false,false
+Keyframe Labs,keyframe-labs,Spring 2026,https://keyframelabs.com/pricing,Free,0,USD,month,per month,,true,false,false,true
+Keyframe Labs,keyframe-labs,Spring 2026,https://keyframelabs.com/pricing,Starter,50,USD,month,per month,,false,false,false,true
+Keyframe Labs,keyframe-labs,Spring 2026,https://keyframelabs.com/pricing,Growth,100,USD,month,per month,,false,false,false,true
+Keyframe Labs,keyframe-labs,Spring 2026,https://keyframelabs.com/pricing,Scale,300,USD,month,per month,,false,false,false,true
+Keyframe Labs,keyframe-labs,Spring 2026,https://keyframelabs.com/pricing,Enterprise,,,,,,false,false,true,true
+Keyframe Labs,keyframe-labs,Spring 2026,https://keyframelabs.com/pricing,Extra minutes (persona-1.5-live; from rate),0.06,USD,usage,per minute,,false,false,false,false
+LightSprint,lightsprint,Spring 2026,https://lightsprint.ai/pricing,Free,0,USD,month,,,true,false,false,true
+LightSprint,lightsprint,Spring 2026,https://lightsprint.ai/pricing,Pro,40,USD,month,seat,,false,false,false,true
+LightSprint,lightsprint,Spring 2026,https://lightsprint.ai/pricing,Enterprise,,,,,,false,false,true,true
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Trial,0,USD,,,,true,false,false,true
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry,16,USD,month,per month,192,false,false,false,true
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual,160,USD,month,per month,1920,false,false,false,true
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Company,,,,,,false,false,true,true
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Trial — iOS Simulator usage,0,USD,usage,per minute,,true,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Trial — Android Emulator usage,0,USD,usage,per minute,,true,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Trial — Xcode usage,0,USD,usage,per minute,,true,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Trial — Android Build usage,0,USD,usage,per minute,,true,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — iOS Simulator usage,0.064,USD,usage,per minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Android Emulator usage,0.032,USD,usage,per minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Xcode active usage,0.064,USD,usage,per active minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Xcode warm usage,0.0128,USD,usage,per warm minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Android Build active usage,0.032,USD,usage,per active minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Android Build warm usage,0.0064,USD,usage,per warm minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — iOS Simulator usage,0.064,USD,usage,per minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Android Emulator usage,0.032,USD,usage,per minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Xcode active usage,0.064,USD,usage,per active minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Xcode warm usage,0.0128,USD,usage,per warm minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Android Build active usage,0.032,USD,usage,per active minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Android Build warm usage,0.0064,USD,usage,per warm minute,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Company — iOS Simulator usage,,,,per minute,,false,false,true,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Company — Android Emulator usage,,,,per minute,,false,false,true,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Company — Xcode usage,,,,per minute,,false,false,true,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Company — Android Build usage,,,,per minute,,false,false,true,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — iOS Simulator overage,0.1,USD,usage,per minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Android Emulator overage,0.05,USD,usage,per minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Xcode active overage,0.1,USD,usage,per active minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Xcode warm overage,0.02,USD,usage,per warm minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Android Build active overage,0.05,USD,usage,per active minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Entry — Android Build warm overage,0.01,USD,usage,per warm minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — iOS Simulator overage,0.1,USD,usage,per minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Android Emulator overage,0.05,USD,usage,per minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Xcode active overage,0.1,USD,usage,per active minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Xcode warm overage,0.02,USD,usage,per warm minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Android Build active overage,0.05,USD,usage,per active minute overage,,false,false,false,false
+Limrun,limrun,Spring 2026,https://limrun.com/pricing,Individual — Android Build warm overage,0.01,USD,usage,per warm minute overage,,false,false,false,false
+Manicule,manicule,Spring 2026,https://manicule.com/pricing,Free (until February 1),0,USD,,,,true,false,false,true
+Manicule,manicule,Spring 2026,https://manicule.com/pricing,Enterprise (software),,,,,,false,false,true,true
+Manicule,manicule,Spring 2026,https://manicule.com/pricing,Starter,79,USD,month,,,false,false,false,true
+Manicule,manicule,Spring 2026,https://manicule.com/pricing,Pro,199,USD,month,,,false,false,false,true
+Manicule,manicule,Spring 2026,https://manicule.com/pricing,Max,449,USD,month,,,false,false,false,true
+Manicule,manicule,Spring 2026,https://manicule.com/pricing,Enterprise (done-for-you services),6999,USD,month,,,false,false,true,true
+Miso Labs,miso-labs,Spring 2026,https://www.misolabs.ai/pricing,Starter,20,USD,month,per month,,false,false,false,true
+Miso Labs,miso-labs,Spring 2026,https://www.misolabs.ai/pricing,Starter additional minute overage,0.15,USD,usage,per minute,,false,false,false,false
+Miso Labs,miso-labs,Spring 2026,https://www.misolabs.ai/pricing,Scale,100,USD,month,per month,,false,false,false,true
+Miso Labs,miso-labs,Spring 2026,https://www.misolabs.ai/pricing,Scale additional minute overage,0.1,USD,usage,per minute,,false,false,false,false
+Miso Labs,miso-labs,Spring 2026,https://www.misolabs.ai/pricing,Enterprise,,,,,,false,false,true,true
+Miso Labs,miso-labs,Spring 2026,https://www.misolabs.ai/pricing,Enterprise volume pricing (under $0.08/min),,USD,usage,per minute,,false,false,false,false
+Oddpool,oddpool,Spring 2026,https://www.oddpool.com/pricing,Free,0,USD,,,,true,false,false,true
+Oddpool,oddpool,Spring 2026,https://www.oddpool.com/pricing,Pro,30,USD,month,,,false,false,false,true
+Oddpool,oddpool,Spring 2026,https://www.oddpool.com/pricing,Premium,100,USD,month,,,false,false,false,true
+Oddpool,oddpool,Spring 2026,https://www.oddpool.com/pricing,Enterprise,,,,,,false,false,true,true
+OpenWork,openwork,Spring 2026,https://openworklabs.com/pricing,Free,0,USD,,up to 5 users,,true,false,false,true
+OpenWork,openwork,Spring 2026,https://openworklabs.com/pricing,Team,10,USD,month,per user,,false,false,false,true
+OpenWork,openwork,Spring 2026,https://openworklabs.com/pricing,Enterprise,,,,,,false,false,true,true
+OpenWork,openwork,Spring 2026,https://openworklabs.com/pricing,Add-on: OpenWork Cloud Computer,50,USD,month,per member,,false,false,false,false
+OpenWork,openwork,Spring 2026,https://openworklabs.com/pricing,Add-on: OpenWork models,10,USD,month,per user,,false,false,false,false
+Paradev (formerly Superset),paradev,Spring 2026,https://paradev.com/pricing,Free,0,USD,,user,,true,false,false,true
+Paradev (formerly Superset),paradev,Spring 2026,https://paradev.com/pricing,Pro,20,USD,month,user,192,false,false,false,true
+Paradev (formerly Superset),paradev,Spring 2026,https://paradev.com/pricing,Team,60,USD,month,user,648,false,false,false,true
+Paradev (formerly Superset),paradev,Spring 2026,https://paradev.com/pricing,Ultra,200,USD,month,user,2400,false,false,false,true
+Paradev (formerly Superset),paradev,Spring 2026,https://paradev.com/pricing,Enterprise,,,,,,false,false,true,true
+Paradev (formerly Superset),paradev,Spring 2026,https://paradev.com/pricing,Extra GB-hours (add-on),0.06,USD,usage,GB-hour,,false,false,false,false
+Pavoot,pavoot,Spring 2026,https://pavoot.com/pricing,Starter,49,USD,month,per month,588,false,false,false,true
+Pavoot,pavoot,Spring 2026,https://pavoot.com/pricing,Pro,95,USD,month,per month,1140,false,false,false,true
+Pavoot,pavoot,Spring 2026,https://pavoot.com/pricing,Business,145,USD,month,per month,1740,false,false,false,true
+Pavoot,pavoot,Spring 2026,https://pavoot.com/pricing,Event,1199,USD,month,per month,14388,false,false,false,true
+Pavoot,pavoot,Spring 2026,https://pavoot.com/pricing,Enterprise,,,,,,false,false,true,true
+Pavoot,pavoot,Spring 2026,https://pavoot.com/pricing,Event archive add-on,4,USD,month,per month (starting at),,false,false,false,false
+Ploy,ploy,Spring 2026,https://ploy.ai/pricing,Free,0,USD,,,,true,false,false,true
+Ploy,ploy,Spring 2026,https://ploy.ai/pricing,Starter,50,USD,month,,480,false,false,false,true
+Ploy,ploy,Spring 2026,https://ploy.ai/pricing,Pro,300,USD,month,,2880,false,false,false,true
+Ploy,ploy,Spring 2026,https://ploy.ai/pricing,Enterprise,,USD,,,,false,false,true,true
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Developer,0,USD,month,per month,,true,false,false,true
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Power,13,USD,month,per month,,false,false,false,true
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Platinum,299,USD,month,per month,,false,false,false,true
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Inbound email usage rate,1,USD,usage,per 43000 emails,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Outbound email usage rate,1,USD,usage,per 43000 emails,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Storage usage rate,0.03,USD,usage,per GB-month,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Function invocations usage rate,1,USD,usage,per 1250 invocations,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Function runtime usage rate,1.32,USD,usage,per runtime hour,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Memories reads usage rate,0.5,USD,usage,per 1000000 reads,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Memories writes usage rate,5,USD,usage,per 1000000 writes,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Memories storage usage rate,0.5,USD,usage,per GB-month,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Search embeddings usage rate,0.1,USD,usage,per 1000000 tokens,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Payloads (large-file) storage usage rate,0.03,USD,usage,per GB-month,,false,false,false,false
+primitive,primitive,Spring 2026,https://www.primitive.dev/pricing.md,Payloads transfer (download / egress) usage rate,0,USD,usage,"free, unlimited",,true,false,false,false
+Prism,tryprism,Spring 2026,https://tryprism.com/pricing,Success fee,15,USD,one-time,% of first-year base salary,,false,false,false,true
+Prism,tryprism,Spring 2026,https://tryprism.com/pricing,Monthly retainer,500,US$,month,,,false,false,false,true
+Probe,probe,Spring 2026,https://www.useprobe.ai/pricing,Tracking,0,USD,,,,true,false,false,true
+Probe,probe,Spring 2026,https://www.useprobe.ai/pricing,Pro,249,USD,month,per team,,false,false,false,true
+Probe,probe,Spring 2026,https://www.useprobe.ai/pricing,Enterprise,,,,,,false,false,true,true
+Probe,probe,Spring 2026,https://www.useprobe.ai/pricing,Extra storage,20,USD,usage,per extra TB per month,,false,false,false,false
+Probe,probe,Spring 2026,https://www.useprobe.ai/pricing,Pro extra AI credits,15,USD,usage,"per 1,000 extra AI credits",,false,false,false,false
+PumpGTM,pumpgtm,Spring 2026,https://pumpgtm.com/pricing,Starter,75,USD,month,per LinkedIn account,,false,true,false,true
+PumpGTM,pumpgtm,Spring 2026,https://pumpgtm.com/pricing,Outbound GTM,2980,USD,month,,,false,false,false,true
+PumpGTM,pumpgtm,Spring 2026,https://pumpgtm.com/pricing,Conversion GTM,5640,USD,month,,,false,false,false,true
+PumpGTM,pumpgtm,Spring 2026,https://pumpgtm.com/pricing,Asymmetric GTM,10840,USD,month,,,false,false,false,true
+PumpGTM,pumpgtm,Spring 2026,https://pumpgtm.com/pricing,Enterprise,,,,,,false,false,true,true
+Rainbrand,rainbrand,Spring 2026,https://www.rainbrand.com/pricing,Plus,20,USD,month,month,,false,false,false,true
+Rainbrand,rainbrand,Spring 2026,https://www.rainbrand.com/pricing,Pro,35,USD,month,month,,false,false,false,true
+Rainbrand,rainbrand,Spring 2026,https://www.rainbrand.com/pricing,Max,50,USD,month,month,,false,false,false,true
+Rainbrand,rainbrand,Spring 2026,https://www.rainbrand.com/pricing,Scale,65,USD,month,month,,false,false,false,true
+Rainbrand,rainbrand,Spring 2026,https://www.rainbrand.com/pricing,"Scale volume pricing (1,000 assets)",360,USD,month,month,,false,false,false,false
+Rainbrand,rainbrand,Spring 2026,https://www.rainbrand.com/pricing,"Custom (beyond 10,000 assets / 2,000 new brands)",,,,,,false,false,true,true
+Rainbrand,rainbrand,Spring 2026,https://www.rainbrand.com/pricing,Top-up credits (add-on),25,USD,usage,"5,000 credits",,false,false,false,false
+Rainbrand,rainbrand,Spring 2026,https://www.rainbrand.com/pricing,Manual top-up rate (add-on),0.5,USD,usage,100 credits,,false,false,false,false
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Free Trial,0,USD,,$100 of free usage,,true,true,false,false
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Developer,50,USD,month,,,false,false,false,true
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Team,200,USD,month,"$200+ per month, in $100 steps",,false,false,false,true
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Enterprise,,,,,,false,false,true,true
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Small workspace usage (included rate),0.004,USD,usage,per minute,,false,false,false,false
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Small workspace usage (after included usage),0.006,USD,usage,per minute,,false,false,false,false
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Large workspace usage (included rate),0.008,USD,usage,per minute,,false,false,false,false
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Large workspace usage (after included usage),0.012,USD,usage,per minute,,false,false,false,false
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Ultra workspace usage (included rate),0.016,USD,usage,per minute,,false,false,false,false
+Replicas,replicas,Spring 2026,https://replicas.dev/pricing,Ultra workspace usage (after included usage),0.024,USD,usage,per minute,,false,false,false,false
+Revnu,revnu,Spring 2026,https://revnu.com/pricing,Pro,99,USD,month,per month,,false,true,false,true
+Revnu,revnu,Spring 2026,https://revnu.com/pricing,Managed,,USD,,,,false,false,true,true
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Hobby,50,USD,month,per 30 days,,false,false,false,true
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Startup,200,USD,month,per 30 days,,false,false,false,true
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Growth,1000,USD,month,per 30 days,,false,false,false,true
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Enterprise,,,,,,false,false,true,true
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Additional issues (overage),4,USD,usage,per issue,,false,false,false,false
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Additional logs ingested (overage),0.1,USD,usage,per GB,,false,false,false,false
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Additional logs scanned (overage),0.1,USD,usage,per GB,,false,false,false,false
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Extra AI credits (overage),0.01,USD,usage,per credit,,false,false,false,false
+Sazabi,sazabi,Spring 2026,https://www.sazabi.com/pricing,Additional automation runs (overage),0.01,USD,usage,per run,,false,false,false,false
+Sherpa,sherpa,Spring 2026,https://www.withsherpa.ai/pricing,Pro,49,USD,month,,39,false,true,false,true
+Sherpa,sherpa,Spring 2026,https://www.withsherpa.ai/pricing,Growth,299,USD,month,,239,false,true,false,true
+Sherpa,sherpa,Spring 2026,https://www.withsherpa.ai/pricing,Scale,,,,,,false,false,true,true
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,standard,0,USD,month,,,true,false,false,true
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,pro,20,USD,month,+ usage,,false,false,false,true
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,startup,150,USD,month,+ usage,,false,false,false,true
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,enterprise,,,,,,false,false,true,true
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,Base (running machine),0.04,USD,usage,per machine-hour running (1-minute minimum),,false,false,false,false
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,Compute (active vCPU),0.05,USD,usage,per vCPU-hour consumed,,false,false,false,false
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,Memory (active RSS),0.0162,USD,usage,per GB-hour in use,,false,false,false,false
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,Disk (used),0.0001,USD,usage,per GB-hour used,,false,false,false,false
+smol machines,smol-machines,Spring 2026,https://smolmachines.com/pricing,Network egress,0.05,USD,usage,per GB out,,false,false,false,false
+Superlog,superlog,Spring 2026,https://superlog.sh/pricing,Pro,100,USD,month,per month,,false,false,false,true
+Superlog,superlog,Spring 2026,https://superlog.sh/pricing,Team,200,USD,month,per month,,false,false,false,true
+Superlog,superlog,Spring 2026,https://superlog.sh/pricing,Enterprise,,,,,,false,false,true,true
+Superlog,superlog,Spring 2026,https://superlog.sh/pricing,Pro extra finding overage,2.5,USD,usage,per finding,,false,false,false,false
+Superlog,superlog,Spring 2026,https://superlog.sh/pricing,Team extra finding overage,2.5,USD,usage,per finding,,false,false,false,false
+Tasklet,tasklet-2,Spring 2026,https://tasklet.ai/pricing,Try for free,0,USD,,,,true,false,false,true
+Tasklet,tasklet-2,Spring 2026,https://tasklet.ai/pricing,Starter,25,USD,month,,,false,false,false,true
+Tasklet,tasklet-2,Spring 2026,https://tasklet.ai/pricing,Pro,100,USD,month,,,false,false,false,true
+Tasklet,tasklet-2,Spring 2026,https://tasklet.ai/pricing,Custom,250,USD,month,,,false,false,false,true
+Tasklet,tasklet-2,Spring 2026,https://tasklet.ai/pricing,One-time credits (add-on; $25 minimum purchase),5,USD,one-time,"1,600 credits",,false,false,false,false
+tday.com,tdaycom,Spring 2026,https://tday.com/pricing,Free,0,USD,,,,true,false,false,true
+tday.com,tdaycom,Spring 2026,https://tday.com/pricing,Pro,39,USD,month,,,false,false,false,true
+tday.com,tdaycom,Spring 2026,https://tday.com/pricing,Growth,149,USD,month,,,false,true,false,true
+tday.com,tdaycom,Spring 2026,https://tday.com/pricing,Enterprise,,USD,,,,false,false,true,true
+Teaflask,teaflask,Spring 2026,https://teaflask.com/pricing,Free,0,USD,month,,,true,false,false,true
+Teaflask,teaflask,Spring 2026,https://teaflask.com/pricing,Enterprise,,,,,,false,false,true,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Standard (1–50 listings),25,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Standard (51–100 listings),22,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Standard (101+ listings),18,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Premium (1–50 listings),35,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Premium (51–100 listings),32,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Premium (101+ listings),28,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Ultra (1–50 listings),43,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Ultra (51–100 listings),40,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Ultra (101+ listings),36,USD,month,per listing,,false,true,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,"Trellis Sentinel (portfolio-size pricing: $65, $55, or $45 per listing)",,USD,,per listing,,false,false,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,Bring your own AI,10,USD,month,per listing,,false,false,false,true
+Trellis,trellistech,Spring 2026,https://www.trellistech.com/pricing,AI credit top-up (add-on),150,USD,usage,"per 5,000 credits",,false,false,false,false
+Userlens,userlens,Spring 2026,https://userlens.io/pricing,Free,0,USD,month,,,true,false,false,true
+Userlens,userlens,Spring 2026,https://userlens.io/pricing,Starter,100,USD,month,,,false,true,false,true
+Userlens,userlens,Spring 2026,https://userlens.io/pricing,Growth,1000,USD,month,,,false,true,false,true
+Userlens,userlens,Spring 2026,https://userlens.io/pricing,Enterprise,,,,,,false,false,true,true
+Wakeshift,wakeshift,Spring 2026,https://wakeshift.ai/pricing,Free,0,USD,,,,true,false,false,true
+Wakeshift,wakeshift,Spring 2026,https://wakeshift.ai/pricing,Starter,29,USD,month,organization,,false,false,false,true
+Wakeshift,wakeshift,Spring 2026,https://wakeshift.ai/pricing,Custom,,,,,,false,false,true,true
+Wakeshift,wakeshift,Spring 2026,https://wakeshift.ai/pricing,"Starter overage — per 1,000 deliveries past 50,000",0.1,USD,usage,"1,000 deliveries",,false,false,false,false
+YouArt,youart,Spring 2026,https://youart.ai/pricing,Free,,,,,,true,false,false,true
+YouArt,youart,Spring 2026,https://youart.ai/pricing,Basic,11,USD,month,,7.99,false,false,false,true
+YouArt,youart,Spring 2026,https://youart.ai/pricing,Pro,36,USD,month,,23.99,false,false,false,true
+YouArt,youart,Spring 2026,https://youart.ai/pricing,Max,198,USD,month,,119.99,false,false,false,true
+YouArt,youart,Spring 2026,https://youart.ai/pricing,Team,435,USD,month,,263.99,false,false,false,true
+YouArt,youart,Spring 2026,https://youart.ai/pricing,Enterprise,,,,,,false,false,true,true
+YouArt,youart,Spring 2026,https://youart.ai/pricing,Buy Credits (500 credits; add-on),5,USD,one-time,,,false,false,false,false
+Agentcard,agentcard,Summer 2026,https://agentcard.com/pricing,Vault Free,,,,"up to 5,000 users",,true,false,false,true
+Agentcard,agentcard,Summer 2026,https://agentcard.com/pricing,Vault Enterprise,,,,,,false,false,true,true
+Agentcard,agentcard,Summer 2026,https://agentcard.com/pricing,Issuing,5000,USD,month,,,false,false,false,true
+Agentcard,agentcard,Summer 2026,https://agentcard.com/pricing,Issuing Enterprise,,,,,,false,false,true,true
+Agentcard,agentcard,Summer 2026,https://agentcard.com/pricing,opencommerce Standard,1,USD,usage,% of each completed order,,false,false,false,true
+Agentcard,agentcard,Summer 2026,https://agentcard.com/pricing,opencommerce Enterprise,,,,,,false,false,true,true
+Agnost AI,agnost-ai,Summer 2026,https://agnost.ai/pricing/,Free,0,USD,,,,true,true,false,true
+Agnost AI,agnost-ai,Summer 2026,https://agnost.ai/pricing/,Pro,499,USD,month,,,false,true,false,true
+Agnost AI,agnost-ai,Summer 2026,https://agnost.ai/pricing/,Enterprise,,USD,,,,false,false,true,true
+Akon Labs,akon-labs,Summer 2026,https://www.akonlabs.com/pricing,GitNexus OSS,0,USD,,,,true,false,false,true
+Akon Labs,akon-labs,Summer 2026,https://www.akonlabs.com/pricing,Nexus Agent (Private beta),,,,,,false,false,false,true
+Akon Labs,akon-labs,Summer 2026,https://www.akonlabs.com/pricing,GitNexus Enterprise Managed SaaS,29,USD,custom,seat,,false,false,false,true
+Akon Labs,akon-labs,Summer 2026,https://www.akonlabs.com/pricing,Self-Hosted Enterprise,,,,,,false,false,true,true
+Almanac,almanac,Summer 2026,https://usealmanac.com/pricing,Almanac Pro,20,USD,month,,,false,true,false,true
+Billow AI Labs,billow-ai-labs,Summer 2026,https://thebillow.ai/pricing,Accounting pricing,,,,,,false,false,true,true
+Billow AI Labs,billow-ai-labs,Summer 2026,https://thebillow.ai/pricing,$1 bookkeeping offer,1,USD,custom,,,false,false,false,false
+CarSignal,carsignal,Summer 2026,https://trycarsignal.com/pricing,One plan,199,USD,month,per shop,179,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,Fully managed — 2 vCPU · 14 GiB (m5.xlarge),210,USD,month,enclave,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,Fully managed — 6 vCPU · 30 GiB (m5.2xlarge),420,USD,month,enclave,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,Fully managed — 14 vCPU · 62 GiB (m5.4xlarge),841,USD,month,enclave,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,Fully managed — 30 vCPU · 126 GiB (m5.8xlarge),1682,USD,month,enclave,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,Fully managed — build time (default 4 vCPU builder),0.26,USD,usage,hour,,false,false,false,false
+Caution,caution,Summer 2026,https://caution.co/pricing.html,Fully managed — outbound traffic,0.09,USD,usage,GB,,false,false,false,false
+Caution,caution,Summer 2026,https://caution.co/pricing.html,BYOC — 1 enclave,250,USD,month,enclave,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,BYOC — 2 enclaves,375,USD,month,plan,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,BYOC — 3 enclaves,500,USD,month,plan,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,BYOC — 4 enclaves,625,USD,month,plan,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,BYOC — 5 enclaves,750,USD,month,plan,,false,false,false,true
+Caution,caution,Summer 2026,https://caution.co/pricing.html,Enterprise,,,,,,false,false,true,true
+Click,click,Summer 2026,https://useclick.ai/pricing,Free,0,USD,month,,,true,false,false,true
+Click,click,Summer 2026,https://useclick.ai/pricing,Pro,199,USD,month,,,false,false,false,true
+Click,click,Summer 2026,https://useclick.ai/pricing,Enterprise,,,,,,false,false,true,true
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Pay as you go,0,USD,usage,credit,,true,false,false,true
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Team,499,USD,month,,,false,false,false,true
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Enterprise,,,,,,false,false,true,true
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Pay-as-you-go rate,0.05,USD,usage,credit,,false,false,false,false
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Log compaction metered rate,0.5,USD,usage,GB,,false,false,false,false
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Agent-context reduction (inference) metered rate,500,USD,usage,GB,,false,false,false,false
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Team overage,0.5,USD,usage,GB,,false,false,false,false
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Credit pack add-on (~1 GB / 10 credits),0.5,USD,one-time,,,false,false,false,false
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Credit pack add-on (~10 GB / 100 credits),5,USD,one-time,,,false,false,false,false
+Codag,codag,Summer 2026,https://codag.ai/pricing.html,Credit pack add-on (~50 GB / 500 credits),25,USD,one-time,,,false,false,false,false
+Computable,computable,Summer 2026,https://www.getcomputable.com/pricing,Start free,0,USD,,,,true,false,false,true
+Computable,computable,Summer 2026,https://www.getcomputable.com/pricing,Member,199,USD,month,,,false,true,false,true
+Computable,computable,Summer 2026,https://www.getcomputable.com/pricing,Member first-seat trial promotion (first 14 days),0,USD,one-time,,,false,true,false,false
+Computable,computable,Summer 2026,https://www.getcomputable.com/pricing,Member extra seat (add-on),99,USD,month,per extra seat,,false,false,false,false
+Computable,computable,Summer 2026,https://www.getcomputable.com/pricing,Selling capacity listing,0,USD,,,,true,false,false,true
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Free Tier,0,USD,month,plan,,true,false,false,true
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Developer,20,USD,month,plan,,false,false,false,true
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Developer overage,3,USD,usage,"per 1,000 credits",,false,false,false,false
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Pro,90,USD,month,plan,,false,false,false,true
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Pro overage,2,USD,usage,"per 1,000 credits",,false,false,false,false
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Growth,300,USD,month,plan,,false,false,false,true
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Growth overage,1.5,USD,usage,"per 1,000 credits",,false,false,false,false
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Scale,500,USD,month,plan,,false,false,false,true
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Scale overage,1,USD,usage,"per 1,000 credits",,false,false,false,false
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Scale 2.5M,950,USD,month,plan,,false,false,false,true
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Scale 2.5M Auto-Topup,0.75,USD,usage,"per 1,000 credits",,false,false,false,false
+Context.dev,contextdev,Summer 2026,https://www.context.dev/pricing,Enterprise,,,,plan,,false,false,true,true
+Dock,dock,Summer 2026,https://trydock.ai/pricing,Standard,100,USD,month,per person,,false,false,false,true
+Dock,dock,Summer 2026,https://trydock.ai/pricing,Scale,200,USD,month,per person,,false,false,false,true
+Dock,dock,Summer 2026,https://trydock.ai/pricing,Custom,,,,,,false,false,true,true
+Egoist Machines,egoist-machines,Summer 2026,https://ink.ego.ist/plans,Ink,19,USD,month,,190,false,true,false,true
+Egoist Machines,egoist-machines,Summer 2026,https://ink.ego.ist/plans,Ink Pro,39,USD,month,,390,false,true,false,true
+Egoist Machines,egoist-machines,Summer 2026,https://ink.ego.ist/plans,Enterprise,,,,,,false,false,true,true
+Egoist Machines,egoist-machines,Summer 2026,https://ink.ego.ist/plans,Free tries,0,USD,,up to 500 words per try; 3 tries per browser every 30 days,,true,false,false,true
+Executor,executor,Summer 2026,https://executor.sh/pricing,Free,0,USD,month,,,true,false,false,true
+Executor,executor,Summer 2026,https://executor.sh/pricing,Team,15,USD,month,member,,false,true,false,true
+Executor,executor,Summer 2026,https://executor.sh/pricing,Enterprise,,,,,,false,false,true,true
+Experiential Labs,experiential-labs,Summer 2026,https://www.experientiallabs.ai/pricing,Free,0,USD,month,month,,true,false,false,true
+Experiential Labs,experiential-labs,Summer 2026,https://www.experientiallabs.ai/pricing,Pro,20,USD,month,month,,false,false,false,true
+Experiential Labs,experiential-labs,Summer 2026,https://www.experientiallabs.ai/pricing,Max,200,USD,month,month,,false,false,false,true
+Experiential Labs,experiential-labs,Summer 2026,https://www.experientiallabs.ai/pricing,Ultra,2000,USD,month,month,,false,false,false,true
+Experiential Labs,experiential-labs,Summer 2026,https://www.experientiallabs.ai/pricing,Enterprise,,,,,,false,false,true,true
+Fabraix,fabraix,Summer 2026,https://fabraix.com/pricing,Free,0,USD,,,,true,false,false,true
+Fabraix,fabraix,Summer 2026,https://fabraix.com/pricing,One-off,,,,per agent,,false,false,true,false
+Fabraix,fabraix,Summer 2026,https://fabraix.com/pricing,Continuous,,,usage,Monthly · by usage,,false,false,true,true
+Fabraix,fabraix,Summer 2026,https://fabraix.com/pricing,Enterprise,,,,,,false,false,true,true
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Credits,20,USD,one-time,,,false,false,false,true
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Personal,200,USD,month,,,false,false,false,true
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Professional,1000,USD,month,,,false,false,false,true
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Credits — requests rate,20,USD,usage,1K requests,,false,false,false,false
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Personal — requests rate,2,USD,usage,1K requests,,false,false,false,false
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Professional — requests rate,1,USD,usage,1K requests,,false,false,false,false
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Personal — overage,10,USD,usage,1K requests,,false,false,false,false
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Professional — overage,5,USD,usage,1K requests,,false,false,false,false
+Financial Datasets,financial-datasets,Summer 2026,https://www.financialdatasets.ai/pricing,Enterprise,,,,,,false,false,true,true
+FlowManual,flowmanual,Summer 2026,https://flowmanual.com/pricing,Free,0,USD,,,,true,false,false,true
+FlowManual,flowmanual,Summer 2026,https://flowmanual.com/pricing,Pro,,,,,,false,true,true,true
+GitCafe,gitcafe,Summer 2026,https://git.cafe/pricing,Free,0,USD,month,,,true,false,false,true
+GitCafe,gitcafe,Summer 2026,https://git.cafe/pricing,Pro,20,USD,month,,,false,false,false,true
+GitCafe,gitcafe,Summer 2026,https://git.cafe/pricing,Team 5×,40,USD,month,per seat,,false,false,false,true
+GitCafe,gitcafe,Summer 2026,https://git.cafe/pricing,Enterprise,,,,,,false,false,true,true
+Graphify Labs,graphify-labs,Summer 2026,https://graphify.com/pricing,Free,0,USD,,,,true,false,false,true
+Graphify Labs,graphify-labs,Summer 2026,https://graphify.com/pricing,Pro,15,USD,month,per developer/month,10,false,true,false,true
+Graphify Labs,graphify-labs,Summer 2026,https://graphify.com/pricing,Teams (first 100 teams),29,USD,month,per seat/month,20,false,true,false,true
+Graphify Labs,graphify-labs,Summer 2026,https://graphify.com/pricing,Teams (after first 100 teams),40,USD,month,per seat/month,28,false,true,false,true
+Graphify Labs,graphify-labs,Summer 2026,https://graphify.com/pricing,Enterprise,,,,,,false,false,true,true
+Hoplite,hoplite,Summer 2026,https://hoplite.sh/pricing,Free,0,USD,,,,true,false,false,true
+Hoplite,hoplite,Summer 2026,https://hoplite.sh/pricing,Plus,20,USD,month,per seat,200,false,false,false,true
+Hoplite,hoplite,Summer 2026,https://hoplite.sh/pricing,Team,60,USD,month,per seat,600,false,false,false,true
+Hoplite,hoplite,Summer 2026,https://hoplite.sh/pricing,Enterprise,,,,,,false,false,true,true
+HyperProbe,hyperprobe,Summer 2026,https://www.hyperprobe.co/pricing,Free,0,USD,,service,,true,false,false,true
+HyperProbe,hyperprobe,Summer 2026,https://www.hyperprobe.co/pricing,Professional,99,USD,month,per service,79,false,false,false,true
+HyperProbe,hyperprobe,Summer 2026,https://www.hyperprobe.co/pricing,Enterprise,,,,,,false,false,true,true
+Illume Labs,illume-labs,Summer 2026,https://www.illumelabs.ai/pricing,Limited,,,,,,true,false,false,true
+Illume Labs,illume-labs,Summer 2026,https://www.illumelabs.ai/pricing,Free trial,0,USD,,7 days,,true,true,false,true
+Illume Labs,illume-labs,Summer 2026,https://www.illumelabs.ai/pricing,Illume Membership,10,USD,month,,100,false,true,false,true
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Free,0,USD,month,,,true,false,false,true
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Developer,30,USD,month,,300,false,false,false,true
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Startup,200,USD,month,,2000,false,false,false,true
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Enterprise,,,,,,false,false,true,true
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Overage: Additional SMS/MMS (U.S. and Canada),0.03,USD,usage,message,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,"Overage: Additional SMS/MMS (U.S. and Canada, on your own 10DLC campaign)",0.02,USD,usage,message,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Overage: Additional call minutes (U.S. and Canada),0.03,USD,usage,minute,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,"Overage: International VoIP phone numbers, SMS, and calling",,,,per country,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Overage: Additional hosted computer time,0.16,USD,usage,Small computer-hour,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Overage: Additional hosted computer data sent,0.15,USD,usage,GB,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Overage: Additional hosted computer data received,0.05,USD,usage,GB,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Add-on: 100 additional identities,100,USD,month,,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Add-on: Voice call minute pack (250 minutes),7,USD,month,,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,"Add-on: Voice call minute pack (2,000 minutes)",50,USD,month,,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Add-on: Additional calling countries,,,,per country,,false,false,false,false
+Inkbox,inkbox,Summer 2026,https://inkbox.ai/pricing,Add-on: 10DLC campaign,20,USD,month,active campaign,,false,false,false,false
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Free,0,USD,,,,true,false,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Hosted-model plan — $10/month,10,USD,month,month,,false,false,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Hosted-model plan — $20/month,20,USD,month,month,,false,true,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Hosted-model plan — $50/month,50,USD,month,month,,false,false,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Hosted-model plan — $100/month,100,USD,month,month,,false,false,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Hosted-model plan — $200/month,200,USD,month,month,,false,false,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Hosted-model plan — $300/month,300,USD,month,month,,false,false,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Hosted-model plan — $500/month,500,USD,month,month,,false,false,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,"Hosted-model plan — $1,000/month",1000,USD,month,month,,false,false,false,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Enterprise,,USD,,,,false,false,true,true
+Jcode,jcode,Summer 2026,https://jcode.sh/pricing,Remote Rust builds — paid extra build,0.01,USD,usage,build,,false,false,false,false
+LemonLime,lemonlime,Summer 2026,https://lemonlime.com/pricing,Business,999,USD,month,per business,,false,false,false,true
+LemonLime,lemonlime,Summer 2026,https://lemonlime.com/pricing,Portfolio,2499,USD,month,per account,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — small,0.013,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — medium,0.034,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — large,0.052,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — xl,0.104,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — xxl,0.208,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — large-nvme,0.061,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — xl-nvme,0.121,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — xxl-nvme,0.243,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — xl-premium,0.236,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — xxl-premium,0.473,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — xxxl,0.825,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — 4xl,1.98,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — 5xl,2.97,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,CPU VM — 6xl,3.714,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-4000ada-1,0.836,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-l40s-1,1.727,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-6000ada-1,1.727,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-mi300x-1,2.849,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-h100-1,4.851,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-h200-1,4.917,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-mi300x-8,22.792,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-h100-8,38.808,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,GPU VM — gpu-h200-8,39.336,USD,usage,per hour,,false,false,false,true
+machine0,machine0,Summer 2026,https://machine0.io/pricing,Add-on — images and snapshots,0.078,USD,usage,per GB per month (about),,false,false,false,false
+machine0,machine0,Summer 2026,https://machine0.io/pricing,Add-on — persistent disks,0.1667,USD,usage,per GB per month (about),,false,false,false,false
+machine0,machine0,Summer 2026,https://machine0.io/pricing,Add-on — bandwidth beyond free allowance,0.01,USD,usage,per GiB,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Free,0,USD,,,,true,false,false,true
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Build,49,USD,month,month,,false,false,false,true
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Growth,199,USD,month,month,,false,false,false,true
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Search — Free rate,0.2,USD,usage,per page of up to 100 results,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Search — Build rate,0.18,USD,usage,per page of up to 100 results,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Search — Growth rate,0.15,USD,usage,per page of up to 100 results,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Enrich — Free rate,0.02,USD,usage,per property,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Enrich — Build rate,0.018,USD,usage,per property,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Enrich — Growth rate,0.015,USD,usage,per property,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Permits — Free rate,0.012,USD,usage,per permit,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Permits — Build rate,0.0086,USD,usage,per permit,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Permits — Growth rate,0.0072,USD,usage,per permit,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Permit history — Free rate,0.036,USD,usage,per property,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Permit history — Build rate,0.026,USD,usage,per property,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Permit history — Growth rate,0.0216,USD,usage,per property,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Proximity — Free rate,0.004,USD,usage,per drive time,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Proximity — Build rate,0.0036,USD,usage,per drive time,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Proximity — Growth rate,0.003,USD,usage,per drive time,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Nearest by drive time — Free rate,0.02,USD,usage,per place found,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Nearest by drive time — Build rate,0.018,USD,usage,per place found,,false,false,false,false
+Mireye,mireye,Summer 2026,https://www.mireye.com/pricing,Nearest by drive time — Growth rate,0.015,USD,usage,per place found,,false,false,false,false
+Nex,nex,Summer 2026,https://nex.ai/pricing,Custom agents,,,,,,false,false,true,true
+Nex,nex,Summer 2026,https://nex.ai/pricing,Agent Builder Pro,49,USD,month,per month + usage,,false,true,false,true
+OneCLI,onecli,Summer 2026,https://onecli.sh/pricing,Free,0,USD,,,,true,false,false,true
+OneCLI,onecli,Summer 2026,https://onecli.sh/pricing,Developer,20,USD,month,,,false,false,false,true
+OneCLI,onecli,Summer 2026,https://onecli.sh/pricing,Pro,90,USD,month,,,false,false,false,true
+OneCLI,onecli,Summer 2026,https://onecli.sh/pricing,Enterprise,,,,,,false,false,true,true
+OneCLI,onecli,Summer 2026,https://onecli.sh/pricing,Developer extra credits,3,USD,usage,"per 5,000 credits",,false,false,false,false
+OneCLI,onecli,Summer 2026,https://onecli.sh/pricing,Pro extra credits,2,USD,usage,"per 5,000 credits",,false,false,false,false
+OpenRelay,openrelay,Summer 2026,https://openrelay.inc/sandbox-pricing,CPU,0.0594,USD,usage,per vCPU-hour,,false,false,false,true
+OpenRelay,openrelay,Summer 2026,https://openrelay.inc/sandbox-pricing,Memory,0.0198,USD,usage,per GiB-hour,,false,false,false,true
+OpenTag,opentag,Summer 2026,https://www.tryopentag.com/pricing,Trial,0,USD,,,,true,true,false,true
+OpenTag,opentag,Summer 2026,https://www.tryopentag.com/pricing,"Team — 10,000 credits monthly",50,USD,month,workspace,,false,false,false,true
+OpenTag,opentag,Summer 2026,https://www.tryopentag.com/pricing,"Team — 20,000 credits monthly",100,USD,month,workspace,,false,false,false,true
+OpenTag,opentag,Summer 2026,https://www.tryopentag.com/pricing,"Team — 40,000 credits monthly",200,USD,month,workspace,,false,false,false,true
+OpenTag,opentag,Summer 2026,https://www.tryopentag.com/pricing,"Team — 110,000 credits monthly",500,USD,month,workspace,5000,false,false,false,true
+OpenTag,opentag,Summer 2026,https://www.tryopentag.com/pricing,"Team — 230,000 credits monthly",1000,USD,month,workspace,,false,false,false,true
+OpenTag,opentag,Summer 2026,https://www.tryopentag.com/pricing,"Team — 480,000 credits monthly",2000,USD,month,workspace,,false,false,false,true
+OpenTag,opentag,Summer 2026,https://www.tryopentag.com/pricing,Enterprise,,,,,,false,false,true,true
+Osmaura,osmaura,Summer 2026,https://osmaura.com/pricing,Starter,,,,,,false,false,true,true
+Osmaura,osmaura,Summer 2026,https://osmaura.com/pricing,Growth,,,,,,false,false,true,true
+Osmaura,osmaura,Summer 2026,https://osmaura.com/pricing,Enterprise,,,,,,false,false,true,true
+Pango,pango,Summer 2026,https://pango.ai/pricing,Custom pricing,,,,,,false,false,true,true
+Poth Labs,poth-labs,Summer 2026,https://pothlabs.com/pricing,Free,,,,,,true,false,false,true
+Poth Labs,poth-labs,Summer 2026,https://pothlabs.com/pricing,Team,,,,,,false,false,true,true
+Prized,prized,Summer 2026,https://prized.dev/pricing,Nano,10,USD,month,month,,false,false,false,true
+Prized,prized,Summer 2026,https://prized.dev/pricing,Micro,25,USD,month,month,,false,false,false,true
+Prized,prized,Summer 2026,https://prized.dev/pricing,Extra Small,50,USD,month,month,,false,false,false,true
+Prized,prized,Summer 2026,https://prized.dev/pricing,Small,100,USD,month,month,,false,false,false,true
+Prized,prized,Summer 2026,https://prized.dev/pricing,Medium,250,USD,month,month,,false,false,false,true
+Prized,prized,Summer 2026,https://prized.dev/pricing,Large,500,USD,month,month,,false,false,false,true
+Prized,prized,Summer 2026,https://prized.dev/pricing,Extra Large,1000,USD,month,month,,false,false,false,true
+Prized,prized,Summer 2026,https://prized.dev/pricing,Sandbox compute — per vCPU-hour,0.04,USD,usage,vCPU-hour,,false,false,false,false
+Prized,prized,Summer 2026,https://prized.dev/pricing,Sandbox memory — per GB-hour,0.0125,USD,usage,GB-hour,,false,false,false,false
+Prized,prized,Summer 2026,https://prized.dev/pricing,Sandbox disk — per GB-hour,0.0001,USD,usage,GB-hour,,false,false,false,false
+Prized,prized,Summer 2026,https://prized.dev/pricing,Infinite storage beyond size’s disk — per GB-month,0.05,USD,usage,GB-month,,false,false,false,false
+Prized,prized,Summer 2026,https://prized.dev/pricing,GPU L4 awake,1.25,USD,usage,hour,,false,false,false,false
+Prized,prized,Summer 2026,https://prized.dev/pricing,GPU box asleep (500 GB disk),0.05,USD,usage,hour,,false,false,false,false
+Prized,prized,Summer 2026,https://prized.dev/pricing,"For more than $1,000 a month, or a deal for your team",,USD,,,,false,false,true,false
+Rational,rational,Summer 2026,https://rational.to/ai-accounting-pricing.html,For startups,399,USD,month,,4788,false,false,false,true
+Rational,rational,Summer 2026,https://rational.to/ai-accounting-pricing.html,For enterprises,,,,,,false,false,true,true
+Rex,rex-inc,Summer 2026,https://www.rex.inc/pricing,Rex for your operation — Custom,,,,,,false,false,true,true
+Speko,speko,Summer 2026,https://speko.com/pricing,Router,,,usage,provider's published rate + 5%,,false,false,false,true
+Speko,speko,Summer 2026,https://speko.com/pricing,Speko infra,0.09,USD,usage,per minute,,false,false,false,true
+Speko,speko,Summer 2026,https://speko.com/pricing,Enterprise,,,,,,false,false,true,true
+Speko,speko,Summer 2026,https://speko.com/pricing,Phone calls on Speko numbers — carrier charges plus 20% (inbound),0.01,USD,usage,per minute minimum,,false,false,false,false
+Speko,speko,Summer 2026,https://speko.com/pricing,Phone calls on Speko numbers — carrier charges plus 20% (outbound),0.015,USD,usage,per minute minimum,,false,false,false,false
+Speko,speko,Summer 2026,https://speko.com/pricing,Speko phone number — setup,1,USD,one-time,per number,,false,false,false,false
+Speko,speko,Summer 2026,https://speko.com/pricing,Speko phone number — monthly fee,2,USD,month,per number,,false,false,false,false
+Sunflower,sunflower,Summer 2026,https://sunflowerclinic.com/pricing,Online assessment,20,USD,one-time,,,false,false,false,false
+Sunflower,sunflower,Summer 2026,https://sunflowerclinic.com/pricing,Naltrexone — Quarterly,89,USD,month,,,false,false,false,true
+Sunflower,sunflower,Summer 2026,https://sunflowerclinic.com/pricing,Naltrexone — Annual,64,USD,month,,,false,false,false,true
+Sunflower,sunflower,Summer 2026,https://sunflowerclinic.com/pricing,Varenicline — Quarterly,89,USD,month,,,false,false,false,true
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Free,0,USD,,,,true,false,false,true
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Starter,150,USD,month,month,,false,false,false,true
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Growth,500,USD,month,month,,false,false,false,true
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Enterprise,,,,,,false,false,true,true
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Entry pipeline base,2,USD,usage,line,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Entry add-on: classification,4,USD,usage,line,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Entry add-on: PGA requirements,1,USD,usage,line,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Entry add-on: tariff rates and duty,0.05,USD,usage,line,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Entry add-on: AD/CVD screening,0.05,USD,usage,line,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Entry add-on: country of origin,5,USD,usage,line,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Entry filed with CBP,6,USD,usage,entry transaction,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,HTS classification,5,USD,usage,product × destination,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Export control (ECCN),5,USD,usage,product × jurisdiction,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Country of origin,5,USD,usage,product,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,FDA product code (per product),2,USD,usage,product,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,PGA applicability,1,USD,usage,product,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Shipment tracking lookup,0.25,USD,usage,shipment,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Tariff rate lookup,0.05,USD,usage,line,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,AD/CVD screen,0.05,USD,usage,line,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,"E-commerce listing (every stage, per row)",0.05,USD,usage,row,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Quick HTS classification (fast model),0.01,USD,usage,item,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,"Bulk HTS classification (fast model, per row)",0.01,USD,usage,row,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,PGA flags (per row),0.01,USD,usage,row,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Supplier screening (per row),0.01,USD,usage,row,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,Valuation risk (per row),0.01,USD,usage,row,,false,false,false,false
+Tarifflo Inc.,tarifflo-inc,Summer 2026,https://www.tarifflo.com/pricing,"AI model usage (chat and agents, per token)",0.01,USD,usage,cent of model usage,,false,false,false,false
+Traceforce,traceforce,Summer 2026,https://www.traceforce.ai/pricing,Free Trial,0,USD,,"10 devices, up to 30 days",,true,true,false,true
+Traceforce,traceforce,Summer 2026,https://www.traceforce.ai/pricing,Enterprise Plan,,,,,,false,false,true,true
+Tsenta,tsenta,Summer 2026,https://tsenta.com/pricing,Free,0,USD,,one-time 25 applications,,true,false,false,true
+Tsenta,tsenta,Summer 2026,https://tsenta.com/pricing,Starter,19,USD,month,600 applications per 30-day cycle,,false,false,false,true
+Tsenta,tsenta,Summer 2026,https://tsenta.com/pricing,Pro,39,USD,month,"1,500 applications per 30-day cycle",,false,false,false,true
+Tsenta,tsenta,Summer 2026,https://tsenta.com/pricing,Power,99,USD,month,"4,500 applications per 30-day cycle",,false,false,false,true
+Vestris,vestris,Summer 2026,https://score.vestris.ai/pricing,Score,200,USD,one-time,per home,,false,false,false,true
+Vestris,vestris,Summer 2026,https://score.vestris.ai/pricing,Attorney-reviewed,,USD,,per home,,false,false,false,true
+Vestris,vestris,Summer 2026,https://score.vestris.ai/pricing,Enterprise,,,,,,false,false,true,true
+Adside.ai,adsideai,Fall 2026,https://www.adside.ai/pricing,AI Agency,990,USD,month,per brand,490,false,false,false,true
+Adside.ai,adsideai,Fall 2026,https://www.adside.ai/pricing,Managed service,2500,USD,month,starting price; monthly minimum,,false,false,false,true
+Adside.ai,adsideai,Fall 2026,https://www.adside.ai/pricing,Managed service,10,USD,usage,percent of ad spend,,false,false,false,true
+Agent 37,agent-37,Fall 2026,https://www.agent37.com/pricing,"2 vCPU 4 GB, 4 GB disk, 730 running hours",4.76,USD,usage,per 730 running hours,,false,false,false,true
+Agent 37,agent-37,Fall 2026,https://www.agent37.com/pricing,"4 vCPU 8 GB, 6 GB disk, 730 running hours",9.34,USD,usage,per 730 running hours,,false,false,false,true
+Agent 37,agent-37,Fall 2026,https://www.agent37.com/pricing,"4 vCPU 16 GB, 12 GB disk, 730 running hours",15.48,USD,usage,per 730 running hours,,false,false,false,true
+Agent 37,agent-37,Fall 2026,https://www.agent37.com/pricing,vCPU,0.8,USD,usage,per vCPU per 730-hour month,,false,false,false,true
+Agent 37,agent-37,Fall 2026,https://www.agent37.com/pricing,Memory,0.7,USD,usage,per GB per 730-hour month,,false,false,false,true
+Agent 37,agent-37,Fall 2026,https://www.agent37.com/pricing,Disk,0.09,USD,usage,per GB per 730-hour month,,false,false,false,true
+Alkera AI,alkera-ai,Fall 2026,https://www.alkera.ai/pricing/,Free,0,USD,,,,true,false,false,true
+Alkera AI,alkera-ai,Fall 2026,https://www.alkera.ai/pricing/,Plus,50,USD,month,flat,,false,false,false,true
+Alkera AI,alkera-ai,Fall 2026,https://www.alkera.ai/pricing/,Pro,200,USD,month,flat,,false,false,false,true
+Alkera AI,alkera-ai,Fall 2026,https://www.alkera.ai/pricing/,Enterprise,,,,,,false,false,true,true
+Ample Computer,ample-computer,Fall 2026,https://ample.computer/pricing,Free,0,USD,,,,true,false,false,true
+Ample Computer,ample-computer,Fall 2026,https://ample.computer/pricing,Pro,20,USD,month,flat,,false,false,false,true
+Ample Computer,ample-computer,Fall 2026,https://ample.computer/pricing,Scale,99,USD,month,flat,,false,false,false,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,$20/mo,20,USD,month,per seat,,false,true,false,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,$100/mo,100,USD,month,per seat,,false,false,false,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,$500/mo,500,USD,month,per seat,,false,false,false,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,$2000/mo,2000,USD,month,per seat,,false,false,false,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,Custom plan above $2000/mo,,USD,,per seat,,false,false,true,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,small sandbox,0.018,USD,usage,per hour,,false,false,false,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,default sandbox,0.036,USD,usage,per hour,,false,false,false,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,large sandbox,0.072,USD,usage,per hour,,false,false,false,true
+Boat,boat,Fall 2026,https://docs.boat.dev/pricing,xlarge sandbox,0.2,USD,usage,per hour,,false,false,false,true
+Boxes.dev,boxesdev,Fall 2026,https://boxes.dev/pricing,Trial,0,USD,,,,true,false,false,true
+Boxes.dev,boxesdev,Fall 2026,https://boxes.dev/pricing,Starter,19,USD,month,per user,,false,false,false,true
+Boxes.dev,boxesdev,Fall 2026,https://boxes.dev/pricing,Pro,99,USD,month,per user,,false,false,false,true
+Boxes.dev,boxesdev,Fall 2026,https://boxes.dev/pricing,Max,249,USD,month,per user,,false,false,false,true
+Boxes.dev,boxesdev,Fall 2026,https://boxes.dev/pricing,Teams,,,,,,false,false,true,true
+Boxes.dev,boxesdev,Fall 2026,https://boxes.dev/pricing,Extra usage,0.4,USD,usage,per box-hour,,false,false,false,true
+ByteAsk,byteask,Fall 2026,https://byteask.ai/pricing,Free,0,USD,,per workspace,,true,false,false,true
+ByteAsk,byteask,Fall 2026,https://byteask.ai/pricing,Pro,20,USD,month,per workspace,200,false,false,false,true
+ByteAsk,byteask,Fall 2026,https://byteask.ai/pricing,Max,100,USD,month,per workspace,1000,false,false,false,true
+ByteAsk,byteask,Fall 2026,https://byteask.ai/pricing,Ultra,200,USD,month,per workspace,2000,false,false,false,true
+ByteAsk,byteask,Fall 2026,https://byteask.ai/pricing,Enterprise,,,,per workspace,,false,false,true,true
+ByteAsk,byteask,Fall 2026,https://byteask.ai/pricing,Cloud sandbox,0.4,USD,usage,"per hour, billed per minute",,false,false,false,true
+Capveon,capveon,Fall 2026,https://capveon.ai/pricing,Plus,,,,,,false,true,false,true
+Capveon,capveon,Fall 2026,https://capveon.ai/pricing,Pro,,,,,,false,false,true,true
+Capveon,capveon,Fall 2026,https://capveon.ai/pricing,Max,,,,,,false,false,true,true
+Capveon,capveon,Fall 2026,https://capveon.ai/pricing,Enterprise,,,,,,false,false,true,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Hobby,0,USD,month,flat,,true,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Pro,25,USD,month,flat,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Scale,300,USD,month,flat,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Business,750,USD,month,flat,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Enterprise,,,,,,false,false,true,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Free,0,USD,,flat,,true,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Pro (Caveman Code),20,USD,month,flat,16,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Pro $60 (Caveman Code),60,USD,month,flat,48,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Max $100 (Caveman Code),100,USD,month,flat,80,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Max $200 (Caveman Code),200,USD,month,flat,160,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Awake CPU,0.01,USD,usage,per vCPU-hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Awake RAM,0.0025,USD,usage,per GiB-hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Snapshots,0.0002,USD,usage,per GiB-hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,2x4 sandbox,0.03,USD,usage,per hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,2x8 sandbox,0.04,USD,usage,per hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,4x16 sandbox,0.08,USD,usage,per hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,8x32 sandbox,0.16,USD,usage,per hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,16x64 sandbox,0.32,USD,usage,per hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Hosted Agent Harness,0.08,USD,usage,per hour,,false,false,false,true
+Caveman,caveman,Fall 2026,https://caveman.so/pricing,Persistent Drives,0.05,USD,usage,per GB-month,,false,false,false,true
+Confetti,confetti,Fall 2026,https://confetti.build/pricing,Free,0,USD,,,,true,false,false,true
+Confetti,confetti,Fall 2026,https://confetti.build/pricing,Maker,29,USD,month,,,false,false,false,true
+Confetti,confetti,Fall 2026,https://confetti.build/pricing,Studio,79,USD,month,,,false,false,false,true
+Confetti,confetti,Fall 2026,https://confetti.build/pricing,Pro,199,USD,month,,,false,false,false,true
+Confetti,confetti,Fall 2026,https://confetti.build/pricing,Enterprise,,,,,,false,false,true,true
+Confetti,confetti,Fall 2026,https://confetti.build/pricing,60 credits,12,USD,one-time,,,false,false,false,true
+Confetti,confetti,Fall 2026,https://confetti.build/pricing,150 credits,29,USD,one-time,,,false,false,false,true
+Confetti,confetti,Fall 2026,https://confetti.build/pricing,300 credits,55,USD,one-time,,,false,false,false,true
+CONUS,conus,Fall 2026,https://conus-med.com/en/pricing,Free,0,USD,,,,true,false,false,true
+CONUS,conus,Fall 2026,https://conus-med.com/en/pricing,Basic,,,,per user,,false,false,false,true
+CONUS,conus,Fall 2026,https://conus-med.com/en/pricing,Plus,,,,per user,,false,false,false,true
+CONUS,conus,Fall 2026,https://conus-med.com/en/pricing,Pro,,,,per user,,false,false,false,true
+CONUS,conus,Fall 2026,https://conus-med.com/en/pricing,Enterprise,,,,,,false,false,true,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Free,0,USD,,flat,,true,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Hobby,9.99,USD,month,flat,,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Pro,49.99,USD,month,flat,,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Business,299,USD,month,flat,,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Scale,799,USD,month,flat,,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Enterprise,,,,,,false,false,true,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Hobby event overage,0.035,USD,usage,"per 1,000 events",,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Pro event overage,0.035,USD,usage,"per 1,000 events",,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Business event overage,0.03,USD,usage,"per 1,000 events",,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Business additional investigation,1,USD,usage,per additional investigation,,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Business session recording overage,5,USD,usage,"per 1,000 session recordings",,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Scale event overage,0.03,USD,usage,"per 1,000 events",,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Scale additional investigation,1,USD,usage,per additional investigation,,false,false,false,true
+Databuddy,databuddy,Fall 2026,https://www.databuddy.cc/pricing,Scale session recording overage,5,USD,usage,"per 1,000 session recordings",,false,false,false,true
+EveryApp,everyapp,Fall 2026,https://everyapp.com/pricing,EveryApp,0,USD,,,,true,false,false,true
+EveryApp,everyapp,Fall 2026,https://everyapp.com/pricing,Cloudflare's Workers Paid plan,5,USD,month,,,false,false,false,false
+EveryApp,everyapp,Fall 2026,https://everyapp.com/pricing,A .com domain,10,USD,year,,,false,false,false,false
+EveryApp,everyapp,Fall 2026,https://everyapp.com/pricing,A .dev or .app domain (first year),1,USD,year,,,false,false,false,false
+FlashDrive,flashdrive,Fall 2026,https://flashdrive.com/pricing/,Free,0,USD,,flat,,true,false,false,true
+FlashDrive,flashdrive,Fall 2026,https://flashdrive.com/pricing/,Personal,20,USD,month,flat,,false,false,false,true
+FlashDrive,flashdrive,Fall 2026,https://flashdrive.com/pricing/,Team,50,USD,month,per paid seat,,false,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,"5,000 free minutes a month",,,,"5,000 minutes per month",,true,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,graphide-small,0.004,USD,usage,per minute,,false,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,graphide-medium,0.016,USD,usage,per minute,,false,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,graphide-large,0.032,USD,usage,per minute,,false,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,graphide-xlarge,0.064,USD,usage,per minute,,false,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,graphide-xxlarge,0.128,USD,usage,per minute,,false,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,Billed vCPU minute,0.002,USD,usage,per billed vCPU minute,,false,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,Effective vCPU minute,0.0005,USD,usage,per effective vCPU minute,,false,false,false,true
+Graphide,graphide,Fall 2026,https://graphide.com/pricing,Enterprise and heavy CI,,,,flat monthly price,,false,false,true,true
+Grep AI,grep-ai,Fall 2026,https://grep.ai/pricing,Free Trial,0,USD,,,,true,false,false,true
+Grep AI,grep-ai,Fall 2026,https://grep.ai/pricing,Pay As You Go,,USD,usage,wallet-funded,,false,false,false,true
+Grep AI,grep-ai,Fall 2026,https://grep.ai/pricing,Pro,200,USD,month,,167,false,false,false,true
+Grep AI,grep-ai,Fall 2026,https://grep.ai/pricing,Ultra,500,USD,month,,417,false,false,false,true
+Grep AI,grep-ai,Fall 2026,https://grep.ai/pricing,Team Plans,,,,,,false,false,true,true
+Jinko,jinko,Fall 2026,https://gojinko.com/pricing,Pay as you go,,,usage,,,false,false,false,true
+Jinko,jinko,Fall 2026,https://gojinko.com/pricing,Enterprise,,,,,,false,false,true,true
+Jinko,jinko,Fall 2026,https://gojinko.com/pricing,Discovery APIs,0,USD,,all requests,,true,false,false,true
+Jinko,jinko,Fall 2026,https://gojinko.com/pricing,Flight bookings,1,USD,usage,percent of booking value,,false,false,false,true
+Jinko,jinko,Fall 2026,https://gojinko.com/pricing,Excess search fee,0.005,USD,usage,per excess search,,false,false,false,true
+Jinko,jinko,Fall 2026,https://gojinko.com/pricing,Hotels Revenue Share,4,USD,usage,minimum percent commission per completed stay,,false,false,true,true
+Jinko,jinko,Fall 2026,https://gojinko.com/pricing,Car Rentals Revenue Share,4,USD,usage,minimum percent commission per completed rental,,false,false,true,true
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Free,0,USD,,,,true,false,false,true
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Pro,299,USD,month,flat,2990,false,false,false,true
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Team,1499,USD,month,flat,14990,false,false,false,true
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Enterprise,,,,,,false,false,true,true
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Run it in your cloud (add-on),1500,USD,month,in addition to Team,,false,false,false,false
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Weekly calibration (add-on),99,USD,month,in addition to Pro,,false,false,false,false
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Pro usage overage,1,USD,usage,"per 1,000 scored answers",,false,false,false,true
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Team usage overage,0.6,USD,usage,"per 1,000 scored answers",,false,false,false,true
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Judge analyses of flags (Pro and Team over allowance),0.1,USD,usage,per analysis,,false,false,false,true
+Latent,trylatent,Fall 2026,https://runlatent.ai/pricing,Calibration run,25,USD,usage,per run,,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Basic,100,USD,month,flat,,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Starter,250,USD,month,flat,,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Pro,500,USD,month,flat,,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Growth,1000,USD,month,flat,,false,false,true,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Scale,2500,USD,month,flat,,false,false,true,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Enterprise,,,,,,false,false,true,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Basic — tokens,10,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Basic — extra tokens,25,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Starter — tokens,10,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Starter — extra tokens,25,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Pro — tokens,10,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Pro — extra tokens,25,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Growth — tokens,7.69,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Growth — extra tokens,19.23,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Scale — tokens,6.25,USD,usage,"per 1,000 tokens",,false,false,false,true
+Letter,letter-dev,Fall 2026,https://letter.dev/pricing,Scale — extra tokens,15.63,USD,usage,"per 1,000 tokens",,false,false,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Starter,20,USD,month,flat,,false,true,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Growth,100,USD,month,flat,,false,false,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Scale,500,USD,month,flat,,false,false,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Dedicated,5000,USD,month,flat,,false,false,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Agent box,1,USD,month,per agent,,false,false,false,false
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Virtual machines,0.011,USD,usage,per vCPU and 2 GB per hour,,false,false,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Swarm server,1,USD,usage,per minute per swarm server,,false,false,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Linux Desktops,0.12,USD,usage,per hour awake,,false,false,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Windows Desktops,0.18,USD,usage,per hour awake,,false,false,false,true
+Maritime,maritime,Fall 2026,https://maritime.sh/pricing,Android Phones,0.15,USD,usage,per hour awake,,false,false,false,true
+Mirrors,mirrors,Fall 2026,https://mirrors.dev/pricing,Hobby,0,USD,,flat,,true,false,false,true
+Mirrors,mirrors,Fall 2026,https://mirrors.dev/pricing,Growth,299,USD,month,flat,,false,false,false,true
+Mirrors,mirrors,Fall 2026,https://mirrors.dev/pricing,Enterprise,,,,,,false,false,true,true
+Mirrors,mirrors,Fall 2026,https://mirrors.dev/pricing,Growth per turn,0.005,USD,usage,per turn,,false,false,false,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Free,0,USD,,,,true,false,false,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Pay as you go,,,usage,per token,,false,false,false,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Committed spend,,,,,,false,false,true,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Trial,0,USD,,,,true,true,false,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Starter,15,USD,month,flat,,false,false,false,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Pro,95,USD,month,flat,,false,false,false,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Scale,495,USD,month,flat,,false,false,false,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Fleet,1995,USD,month,flat,,false,false,false,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Enterprise,,,,,,false,false,true,true
+Munito AI,munito-ai,Fall 2026,https://munito.ai/pricing,Sandbox runtime,0.018,USD,usage,per hour for 2 vCPUs and 4 GiB,,false,false,false,true
+Native,native,Fall 2026,https://native.no/pricing,Free,0,USD,,,,true,false,false,true
+Native,native,Fall 2026,https://native.no/pricing,Pro,79,USD,month,,,false,false,false,true
+Native,native,Fall 2026,https://native.no/pricing,Max,249,USD,month,,,false,false,false,true
+Native,native,Fall 2026,https://native.no/pricing,Agency,499,USD,month,,,false,false,false,true
+Native,native,Fall 2026,https://native.no/pricing,Enterprise,,,,,,false,false,true,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,H100 SXM — Modal,3.949,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,A100 80 GB — Nodus supply,1.09,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,A100 80 GB — Modal,2.498,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,L40S — Nodus supply,0.793,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,L40S — Modal,1.951,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,H200 SXM — Nodus supply,3.593,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,RTX PRO 6000 — Nodus supply,1.35,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,RTX PRO 6000 — Modal,3.031,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,A100 40 GB — Nodus supply,0.904,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,A100 40 GB — Modal,2.099,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,L4 — Modal,0.799,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,RTX A6000 — Nodus supply,0.333,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,RTX 6000 Ada — Nodus supply,0.743,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,RTX A4000 — Nodus supply,0.173,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,RTX 3070 — Nodus supply,0.133,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,B300 — Nodus supply,6.943,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,B300 — Modal,7.099,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"1 vCPU, 1 GiB RAM — Nodus supply",0.0075,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"1 vCPU, 1 GiB RAM — Modal standard",0.0316,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"1 vCPU, 2 GiB RAM — Nodus supply",0.0179,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"1 vCPU, 2 GiB RAM — Modal standard",0.0396,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"2 vCPU, 4 GiB RAM — Nodus supply",0.0357,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"2 vCPU, 4 GiB RAM — Modal standard",0.0791,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"4 vCPU, 8 GiB RAM — Nodus supply",0.0714,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"4 vCPU, 8 GiB RAM — Modal standard",0.1583,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"4 vCPU, 8 GiB RAM — Modal sandboxes",0.4759,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"2 vCPU, 8 GiB RAM — Nodus supply",0.0558,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"2 vCPU, 8 GiB RAM — Modal standard",0.1111,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"4 vCPU, 16 GiB RAM — Nodus supply",0.1054,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"4 vCPU, 16 GiB RAM — Modal standard",0.2222,USD,usage,per hour,,false,false,false,true
+Nodus Compute,nodus-compute,Fall 2026,https://nodus-compute.ai/pricing/,"4 vCPU, 16 GiB RAM — Modal sandboxes",0.668,USD,usage,per hour,,false,false,false,true
+ObsessionDB,obsessiondb,Fall 2026,https://obsessiondb.com/pricing,Free developer tier,,,,,,true,false,false,true
+ObsessionDB,obsessiondb,Fall 2026,https://obsessiondb.com/pricing,BYOC,,,,,,false,false,true,true
+OpenHack,openhack,Fall 2026,https://openhack.com/pricing,Free (Pay as you go),0,USD,,flat,,true,false,false,true
+OpenHack,openhack,Fall 2026,https://openhack.com/pricing,Enterprise,,USD,,flat,,false,false,true,true
+OpenScaffold,openscaffold,Fall 2026,https://openscaffold.ai/pricing,Free,0,USD,,,,true,false,false,true
+Papaya,papaya,Fall 2026,https://papaya.fyi/pricing,Developer,0,USD,,,,true,false,false,true
+Papaya,papaya,Fall 2026,https://papaya.fyi/pricing,Business,500,USD,month,,,false,false,false,true
+Papaya,papaya,Fall 2026,https://papaya.fyi/pricing,Enterprise,,,,,,false,false,true,true
+Perit.AI,peritai,Fall 2026,https://perit.ai/pricing,Contact for pricing,,,,,,false,false,true,true
+Ploid,ploid,Fall 2026,https://ploid.com/pricing,Growth,200,USD,month,per workspace,,false,false,false,true
+Ploid,ploid,Fall 2026,https://ploid.com/pricing,Scale,600,USD,month,per workspace,,false,false,false,true
+Ploid,ploid,Fall 2026,https://ploid.com/pricing,Custom,,,,per workspace,,false,false,true,true
+Ploid,ploid,Fall 2026,https://ploid.com/pricing,Growth price per credit,0.2,USD,usage,per credit,,false,false,false,true
+Ploid,ploid,Fall 2026,https://ploid.com/pricing,Scale price per credit,0.15,USD,usage,per credit,,false,false,false,true
+Primordiant,primordiant,Fall 2026,https://www.primordiant.com/pricing,Starter,0,USD,,,,true,false,false,true
+Primordiant,primordiant,Fall 2026,https://www.primordiant.com/pricing,Individual,20,USD,month,,,false,false,false,true
+Primordiant,primordiant,Fall 2026,https://www.primordiant.com/pricing,Teams,40,USD,month,per user,,false,false,false,true
+Primordiant,primordiant,Fall 2026,https://www.primordiant.com/pricing,Enterprise,,,,,,false,false,true,true
+Quivly AI,quivly-ai,Fall 2026,https://www.quivly.ai/pricing,Starter,500,USD,month,flat,,false,false,false,true
+Quivly AI,quivly-ai,Fall 2026,https://www.quivly.ai/pricing,Growth,1000,USD,month,flat,,false,false,false,true
+Quivly AI,quivly-ai,Fall 2026,https://www.quivly.ai/pricing,Enterprise,,,,flat,,false,true,true,true
+Reason,reason,Fall 2026,https://reason.bot/pricing,Free,0,USD,,,,true,true,false,true
+Reason,reason,Fall 2026,https://reason.bot/pricing,Pro,40,USD,month,per seat,,false,true,false,true
+Reason,reason,Fall 2026,https://reason.bot/pricing,Max,200,USD,month,per seat,,false,true,false,true
+Rezora IO,rezora-io,Fall 2026,https://rezora.io/pricing,AI receptionist,589,USD,month,flat,,false,false,false,true
+Rezora IO,rezora-io,Fall 2026,https://rezora.io/pricing,Outbound agent,289,USD,month,flat,,false,false,false,true
+Rezora IO,rezora-io,Fall 2026,https://rezora.io/pricing,Conversational minute after included minutes,0.2,USD,usage,per conversational minute,,false,false,false,true
+River,rivereditor,Fall 2026,https://meetriver.com/pricing,Basic,14,USD,month,per person,,false,false,false,true
+River,rivereditor,Fall 2026,https://meetriver.com/pricing,Standard,36,USD,month,per person,,false,false,false,true
+River,rivereditor,Fall 2026,https://meetriver.com/pricing,Premium,100,USD,month,per person,,false,false,false,true
+River,rivereditor,Fall 2026,https://meetriver.com/pricing,Free,0,USD,,,,true,false,false,true
+River,rivereditor,Fall 2026,https://meetriver.com/pricing,Pay as you go,,USD,usage,,,false,false,false,true
+Rystic,rystic,Fall 2026,https://www.rystic.ai/pricing,Free,0,USD,,,,true,false,false,true
+Rystic,rystic,Fall 2026,https://www.rystic.ai/pricing,Pro,89.99,USD,month,per seat,,false,true,false,true
+Rystic,rystic,Fall 2026,https://www.rystic.ai/pricing,Enterprise,,,,,,false,true,true,true
+Rystic,rystic,Fall 2026,https://www.rystic.ai/pricing,Simulator-minute usage,0.012,USD,usage,per simulator-minute,,false,false,false,true
+Simantic,simantic,Fall 2026,https://simantic.com/pricing,Community,0,USD,,,,true,false,false,true
+Simantic,simantic,Fall 2026,https://simantic.com/pricing,Developer,100,USD,month,per month,83.33,false,false,false,true
+Simantic,simantic,Fall 2026,https://simantic.com/pricing,Enterprise,,,,,,false,false,true,true
+Simulithic,simulithic,Fall 2026,https://www.simulithic.com/pricing,Starter,,,,,,false,false,true,true
+Simulithic,simulithic,Fall 2026,https://www.simulithic.com/pricing,Team,,,,,,false,false,true,true
+Simulithic,simulithic,Fall 2026,https://www.simulithic.com/pricing,Enterprise,,,,,,false,false,true,true
+Spacesheep,spacesheep,Fall 2026,https://spacesheep.dev/plans,Free,0,USD,,flat,,true,false,false,true
+Spacesheep,spacesheep,Fall 2026,https://spacesheep.dev/plans,Pro,4.5,USD,month,flat,,false,false,false,true
+Spacesheep,spacesheep,Fall 2026,https://spacesheep.dev/plans,Max,9,USD,month,flat,,false,false,false,true
+Spacesheep,spacesheep,Fall 2026,https://spacesheep.dev/plans,Team,10,USD,month,per member,,false,false,false,true
+Spacesheep,spacesheep,Fall 2026,https://spacesheep.dev/plans,Enterprise,,,,,,false,false,true,true
+Stacktrace,stacktrace,Fall 2026,https://stacktrace.ai/pricing/,Team · Local + remote,0,USD,,per org,,true,false,false,true
+Stacktrace,stacktrace,Fall 2026,https://stacktrace.ai/pricing/,Enterprise,,,,per org,,false,false,true,true
+Stacktrace,stacktrace,Fall 2026,https://stacktrace.ai/pricing/,Gateway,,,,per company,,false,false,true,true
+Summer Engine,summer-engine,Fall 2026,https://www.summerengine.com/pricing,Free App,0,USD,,,,true,false,false,true
+Summer Engine,summer-engine,Fall 2026,https://www.summerengine.com/pricing,Pro,20,USD,month,,,false,false,false,true
+Summer Engine,summer-engine,Fall 2026,https://www.summerengine.com/pricing,Pro+,60,USD,month,,,false,false,false,true
+Summer Engine,summer-engine,Fall 2026,https://www.summerengine.com/pricing,Ultra,200,USD,month,,,false,false,false,true
+Superserve,superserve,Fall 2026,https://www.superserve.ai/pricing/,Developer,20,USD,month,flat,,false,true,false,true
+Superserve,superserve,Fall 2026,https://www.superserve.ai/pricing/,Pro,250,USD,month,flat,,false,true,false,true
+Superserve,superserve,Fall 2026,https://www.superserve.ai/pricing/,Enterprise,,,,,,false,false,true,true
+Superserve,superserve,Fall 2026,https://www.superserve.ai/pricing/,Compute,0.0504,USD,usage,per vCPU-hour,,false,false,false,true
+Superserve,superserve,Fall 2026,https://www.superserve.ai/pricing/,Memory,0.0162,USD,usage,per GiB-hour,,false,false,false,true
+Superserve,superserve,Fall 2026,https://www.superserve.ai/pricing/,Storage,0.0001,USD,usage,per GiB-hour,,false,false,false,true
+Taan.ai,taanai,Fall 2026,https://taan.ai/pricing,Creator,15,USD,month,flat,,false,false,false,true
+Taan.ai,taanai,Fall 2026,https://taan.ai/pricing,Agency,45,USD,month,flat,,false,false,false,true
+Taan.ai,taanai,Fall 2026,https://taan.ai/pricing,Enterprise,,,,,,false,false,true,true
+Terse,useterse,Fall 2026,https://www.useterse.ai/pricing,CPU,0,USD,usage,per CPU per second,,false,false,false,true
+Terse,useterse,Fall 2026,https://www.useterse.ai/pricing,Memory,0,USD,usage,per GiB per second,,false,false,false,true
+Theo,theo,Fall 2026,https://theo.site/pricing,Basic,29.99,USD,month,flat,,false,false,false,true
+Theo,theo,Fall 2026,https://theo.site/pricing,Starter,69.99,USD,month,flat,,false,true,false,true
+Theo,theo,Fall 2026,https://theo.site/pricing,Pro,129.99,USD,month,flat,,false,false,false,true
+Theo,theo,Fall 2026,https://theo.site/pricing,Enterprise,,,,,,false,false,true,true
+Tilion,tilion,Fall 2026,https://tilion.com/pricing,Free,0,USD,month,flat,,true,false,false,true
+Tilion,tilion,Fall 2026,https://tilion.com/pricing,Developer,40,USD,month,flat,,false,false,false,true
+Tilion,tilion,Fall 2026,https://tilion.com/pricing,Team,400,USD,month,flat,,false,false,false,true
+Tilion,tilion,Fall 2026,https://tilion.com/pricing,Enterprise,,,,,,false,false,true,true
+Tilion,tilion,Fall 2026,https://tilion.com/pricing,Browser time,0.03,USD,usage,per hour,,false,false,false,true
+Tilion,tilion,Fall 2026,https://tilion.com/pricing,Premium proxy,5,USD,usage,per GB,,false,false,false,true
+Tilion,tilion,Fall 2026,https://tilion.com/pricing,Datacenter egress,0.1,USD,usage,per GB,,false,false,false,true
+Tilion,tilion,Fall 2026,https://tilion.com/pricing,Your own proxy,0.2,USD,usage,per GB,,false,false,false,true
+UXDuck,uxduck,Fall 2026,https://uxduck.com/pricing,Free,0,USD,,,,true,false,false,true
+UXDuck,uxduck,Fall 2026,https://uxduck.com/pricing,Teams,,,,,,false,false,true,true
+UXDuck,uxduck,Fall 2026,https://uxduck.com/pricing,Private deployment,,,,,,false,false,true,true
+Vorflux,vorflux,Fall 2026,https://vorflux.com/pricing,"Small machine (2 vCPU, 8 GiB)",0.2117,USD,usage,per hour,,false,false,false,true
+Vorflux,vorflux,Fall 2026,https://vorflux.com/pricing,"Medium machine (4 vCPU, 16 GiB)",0.4234,USD,usage,per hour,,false,false,false,true
+Vorflux,vorflux,Fall 2026,https://vorflux.com/pricing,"Large machine (8 vCPU, 32 GiB)",0.8468,USD,usage,per hour,,false,false,false,true
+Vorflux,vorflux,Fall 2026,https://vorflux.com/pricing,"Ultra machine (16 vCPU, 64 GiB)",1.6934,USD,usage,per hour,,false,false,false,true
+Vorflux,vorflux,Fall 2026,https://vorflux.com/pricing,"Hyper machine (32 vCPU, 128 GiB)",3.3868,USD,usage,per hour,,false,false,false,true
+Vorflux,vorflux,Fall 2026,https://vorflux.com/pricing,White Glove,,,,,,false,false,true,true
+Vorflux,vorflux,Fall 2026,https://vorflux.com/pricing,Free credits,0,USD,,$70 in credits,,true,false,false,true
+Voyager,voyager,Fall 2026,https://voyager.so/pricing,Free,0,USD,,flat,,true,false,false,true
+Voyager,voyager,Fall 2026,https://voyager.so/pricing,Starter,19,USD,month,flat,,false,false,false,true
+Voyager,voyager,Fall 2026,https://voyager.so/pricing,Creator,49,USD,month,flat,41.65,false,false,false,true
+Voyager,voyager,Fall 2026,https://voyager.so/pricing,Ultra,149,USD,month,flat,,false,false,false,true
+Voyager,voyager,Fall 2026,https://voyager.so/pricing,GigaMax™,500,USD,month,flat,,false,false,false,true
+Voyager,voyager,Fall 2026,https://voyager.so/pricing,Enterprise,,,,,,false,false,true,true
+Vyra,vyra,Fall 2026,https://www.usevyra.com/pricing,MCP Starter,24,USD,month,flat,,false,true,false,true
+Vyra,vyra,Fall 2026,https://www.usevyra.com/pricing,MCP Pro,65,USD,month,flat,,false,true,false,true
+Vyra,vyra,Fall 2026,https://www.usevyra.com/pricing,Vyra AI Starter,54,USD,month,flat,,false,true,false,true
+Vyra,vyra,Fall 2026,https://www.usevyra.com/pricing,Vyra AI Pro,129,USD,month,flat,,false,true,false,true
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,Free,0,USD,,,,true,false,false,true
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,200 Yam (first buy only),0.99,USD,one-time,per pack,,false,false,false,true
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,100 Yam,0.99,USD,one-time,per pack,,false,false,false,true
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,600 Yam,4.99,USD,one-time,per pack,,false,false,false,true
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,"1,300 Yam",9.99,USD,one-time,per pack,,false,false,false,true
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,"2,800 Yam",19.99,USD,one-time,per pack,,false,false,false,true
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,First month,4.99,USD,month,per month,,false,false,false,false
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,Yam Plus,9.99,USD,month,per month,,false,false,false,true
+Yam,yam,Fall 2026,https://www.hiyam.ai/pricing,Yam Plus+,19.99,USD,month,per month,,false,false,false,true
