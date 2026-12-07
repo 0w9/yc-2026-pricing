@@ -16,7 +16,13 @@ This dataset goes with the study [How 2026 YC startups price their products](htt
 data/companies.csv    All 853 companies, one row each
 data/plans.csv        All 1,071 extracted plans, one row each
 data/companies.json   The same data as one JSON file, with each company's plans nested inside
+batches/winter-2026/  Winter 2026, one Markdown file per company
+batches/spring-2026/  Spring 2026, one Markdown file per company
+batches/summer-2026/  Summer 2026, one Markdown file per company
+batches/fall-2026/    Fall 2026, one Markdown file per company
 ```
+
+Each batch folder has one `<company-slug>.md` file per company. It lists the company's details, pricing status, entry price, flags, and a table of its plans. Each folder also has a short README.md that lists its companies by entry price.
 
 To filter the data, open a CSV on GitHub and use **Search this file**. You can also load the files in Python, R, or a spreadsheet.
 
@@ -24,10 +30,10 @@ To filter the data, open a CSV on GitHub and use **Search this file**. You can a
 
 | Batch | Companies | Public pricing | Median entry |
 | --- | ---: | ---: | ---: |
-| Winter 2026 | 197 | 28 (14.2%) | $99/mo |
-| Spring 2026 | 191 | 49 (25.7%) | $33/mo |
-| Summer 2026 | 226 | 39 (17.3%) | $49/mo |
-| Fall 2026 | 239 | 48 (20.1%) | $24/mo |
+| [Winter 2026](batches/winter-2026/README.md) | 197 | 28 (14.2%) | $99/mo |
+| [Spring 2026](batches/spring-2026/README.md) | 191 | 49 (25.7%) | $33/mo |
+| [Summer 2026](batches/summer-2026/README.md) | 226 | 39 (17.3%) | $49/mo |
+| [Fall 2026](batches/fall-2026/README.md) | 239 | 48 (20.1%) | $24/mo |
 
 ## Company columns
 
